@@ -5,8 +5,8 @@
     "SP500_change": "0.65",
     "NASDAQ_price": "24479.21",
     "NASDAQ_change": "1.45",
-    "VIX_price": "21.28",
-    "VIX_change": "-2.96",
+    "VIX_price": "21.18",
+    "VIX_change": "-3.42",
     "VIX_Status": "恐惧上升",
     "VIX_Tip": "加大定投，分批建仓",
     "FG_Score": "29",
@@ -17,23 +17,23 @@
     "JNK_change": "0.04",
     "TNX_price": "4.923%",
     "TNX_change": "-0.26",
-    "GOLD_price": "3675.70",
-    "GOLD_change": "0.31",
+    "GOLD_price": "3682.90",
+    "GOLD_change": "0.39",
     "DXY_price": "104.19",
-    "DXY_change": "-0.17",
+    "DXY_change": "-0.18",
     "decision_summary": {
         "headline": "震荡观察，等待趋势和信用信号共振",
         "score": "5.5",
         "bias": "中性震荡",
         "allocation": "3-4成",
         "primary_driver": "标普当日收涨 +0.65%；高收益债同步企稳，信用环境尚可",
-        "primary_risk": "VIX 21.3 上破 20，恐慌升温；十年期美债 4.92% 高于 4.7%，估值压力较大",
+        "primary_risk": "VIX 21.2 上破 20，恐慌升温；十年期美债 4.92% 高于 4.7%，估值压力较大",
         "logic_breakdown": [
             "指数：标普 +0.65%、纳指 +1.45%，成长相对占优。",
-            "波动率：VIX 21.3，高于 20，波动风险需要提高警惕。",
+            "波动率：VIX 21.2，高于 20，波动风险需要提高警惕。",
             "信用：HYG/JNK 平均 +0.02%，信用环境暂未恶化。",
             "利率：十年期美债 4.92%，仍在中高位，对成长估值有压制。",
-            "美元/黄金：美元 -0.17%、黄金 +0.31%，用于观察避险与宏观压力是否升温。"
+            "美元/黄金：美元 -0.18%、黄金 +0.39%，用于观察避险与宏观压力是否升温。"
         ],
         "risk_summary": {
             "level": "中等",
@@ -94,29 +94,29 @@
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
-            "previous": "7297.49",
+            "previous": "7344.73",
             "current": "7344.73",
-            "delta": "+47.24",
-            "direction": "up",
-            "tone": "positive"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
-            "previous": "24129.50",
+            "previous": "24479.21",
             "current": "24479.21",
-            "delta": "+349.71",
-            "direction": "up",
-            "tone": "positive"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "23.81",
-            "current": "21.28",
-            "delta": "-2.53",
+            "previous": "21.28",
+            "current": "21.18",
+            "delta": "-0.10",
             "direction": "down",
             "tone": "positive"
         },
@@ -124,21 +124,21 @@
             "key": "FG_Score",
             "label": "恐惧贪婪",
             "unit": "情绪分数",
-            "previous": "25.00",
+            "previous": "29.00",
             "current": "29.00",
-            "delta": "+4.00",
-            "direction": "up",
+            "delta": "+0.00",
+            "direction": "flat",
             "tone": "neutral"
         },
         {
             "key": "TNX_price",
             "label": "十年期美债",
             "unit": "收益率",
-            "previous": "4.94",
+            "previous": "4.92",
             "current": "4.92",
-            "delta": "-0.01",
-            "direction": "down",
-            "tone": "positive"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         }
     ],
     "watchlist_triggers": [
@@ -304,9 +304,9 @@
             "change_pct": 1.54,
             "tone": "strong_up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.72)",
+            "heatmap_color": "rgba(22, 163, 74, 0.90)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.755
+            "heatmap_intensity": 1.0
         },
         {
             "symbol": "XLI",
@@ -322,9 +322,9 @@
             "change_pct": 0.66,
             "tone": "up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.41)",
+            "heatmap_color": "rgba(22, 163, 74, 0.49)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.324
+            "heatmap_intensity": 0.429
         },
         {
             "symbol": "TAN",
@@ -378,57 +378,6 @@
             "heatmap_intensity": 0.185
         },
         {
-            "symbol": "ITA",
-            "name": "航空航天防务",
-            "full_name": "Aerospace & Defense",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "GE",
-                    "name": "GE Aerospace"
-                },
-                {
-                    "symbol": "RTX",
-                    "name": "RTX"
-                },
-                {
-                    "symbol": "LMT",
-                    "name": "Lockheed Martin"
-                },
-                {
-                    "symbol": "NOC",
-                    "name": "Northrop Grumman"
-                },
-                {
-                    "symbol": "GD",
-                    "name": "General Dynamics"
-                },
-                {
-                    "symbol": "BA",
-                    "name": "Boeing"
-                },
-                {
-                    "symbol": "TDG",
-                    "name": "TransDigm"
-                },
-                {
-                    "symbol": "HWM",
-                    "name": "Howmet Aerospace"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "71.19",
-            "change": "+0.55%",
-            "change_pct": 0.55,
-            "tone": "up",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.30)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.172
-        },
-        {
             "symbol": "XLE",
             "name": "能源",
             "full_name": "Energy",
@@ -442,9 +391,63 @@
             "change_pct": 0.29,
             "tone": "up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.28)",
+            "heatmap_color": "rgba(22, 163, 74, 0.32)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.142
+            "heatmap_intensity": 0.188
+        },
+        {
+            "symbol": "XLRE",
+            "name": "房地产",
+            "full_name": "Real Estate",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "43.69",
+            "change": "+0.07%",
+            "change_pct": 0.07,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.21)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.045
+        },
+        {
+            "symbol": "XLY",
+            "name": "可选消费",
+            "full_name": "Consumer Discretionary",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "120.29",
+            "change": "+0.04%",
+            "change_pct": 0.04,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.20)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.026
+        },
+        {
+            "symbol": "XLP",
+            "name": "必需消费",
+            "full_name": "Consumer Staples",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "91.21",
+            "change": "+0.01%",
+            "change_pct": 0.01,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.18)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.006
         },
         {
             "symbol": "IGV",
@@ -498,22 +501,142 @@
             "heatmap_intensity": 0.003
         },
         {
-            "symbol": "XLY",
-            "name": "可选消费",
-            "full_name": "Consumer Discretionary",
+            "symbol": "KRE",
+            "name": "区域银行",
+            "full_name": "Regional Banks",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "HBAN",
+                    "name": "Huntington Bancshares"
+                },
+                {
+                    "symbol": "RF",
+                    "name": "Regions Financial"
+                },
+                {
+                    "symbol": "CFG",
+                    "name": "Citizens Financial"
+                },
+                {
+                    "symbol": "KEY",
+                    "name": "KeyCorp"
+                },
+                {
+                    "symbol": "FITB",
+                    "name": "Fifth Third Bancorp"
+                },
+                {
+                    "symbol": "MTB",
+                    "name": "M&T Bank"
+                },
+                {
+                    "symbol": "ZION",
+                    "name": "Zions Bancorp"
+                },
+                {
+                    "symbol": "WAL",
+                    "name": "Western Alliance"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "69.42",
+            "change": "-0.01%",
+            "change_pct": -0.01,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(220, 38, 38, 0.18)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.003
+        },
+        {
+            "symbol": "ITA",
+            "name": "航空航天防务",
+            "full_name": "Aerospace & Defense",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "GE",
+                    "name": "GE Aerospace"
+                },
+                {
+                    "symbol": "RTX",
+                    "name": "RTX"
+                },
+                {
+                    "symbol": "LMT",
+                    "name": "Lockheed Martin"
+                },
+                {
+                    "symbol": "NOC",
+                    "name": "Northrop Grumman"
+                },
+                {
+                    "symbol": "GD",
+                    "name": "General Dynamics"
+                },
+                {
+                    "symbol": "BA",
+                    "name": "Boeing"
+                },
+                {
+                    "symbol": "TDG",
+                    "name": "TransDigm"
+                },
+                {
+                    "symbol": "HWM",
+                    "name": "Howmet Aerospace"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "71.19",
+            "change": "-0.01%",
+            "change_pct": -0.01,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(220, 38, 38, 0.18)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.003
+        },
+        {
+            "symbol": "XLU",
+            "name": "公用事业",
+            "full_name": "Utilities",
             "category": "板块",
             "group": "sector",
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "120.29",
+            "price": "43.56",
             "change": "-0.04%",
             "change_pct": -0.04,
             "tone": "flat",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.19)",
+            "heatmap_color": "rgba(220, 38, 38, 0.20)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.02
+            "heatmap_intensity": 0.026
+        },
+        {
+            "symbol": "XLF",
+            "name": "金融",
+            "full_name": "Financials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "56.87",
+            "change": "-0.08%",
+            "change_pct": -0.08,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.22)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.052
         },
         {
             "symbol": "XLK",
@@ -529,9 +652,9 @@
             "change_pct": -0.19,
             "tone": "flat",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.25)",
+            "heatmap_color": "rgba(220, 38, 38, 0.27)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.093
+            "heatmap_intensity": 0.123
         },
         {
             "symbol": "XBI",
@@ -687,24 +810,6 @@
             "heatmap_intensity": 0.188
         },
         {
-            "symbol": "XLU",
-            "name": "公用事业",
-            "full_name": "Utilities",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "43.56",
-            "change": "-0.75%",
-            "change_pct": -0.75,
-            "tone": "down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.44)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.368
-        },
-        {
             "symbol": "XLV",
             "name": "医疗保健",
             "full_name": "Health Care",
@@ -718,27 +823,9 @@
             "change_pct": -0.98,
             "tone": "down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.53)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.48
-        },
-        {
-            "symbol": "XLF",
-            "name": "金融",
-            "full_name": "Financials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "56.87",
-            "change": "-1.06%",
-            "change_pct": -1.06,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.55)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.52
+            "heatmap_color": "rgba(220, 38, 38, 0.64)",
+            "heatmap_text_color": "#ffffff",
+            "heatmap_intensity": 0.636
         },
         {
             "symbol": "XLB",
@@ -754,78 +841,9 @@
             "change_pct": -1.07,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.56)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.525
-        },
-        {
-            "symbol": "XLRE",
-            "name": "房地产",
-            "full_name": "Real Estate",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "43.69",
-            "change": "-1.58%",
-            "change_pct": -1.58,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.74)",
+            "heatmap_color": "rgba(220, 38, 38, 0.68)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.775
-        },
-        {
-            "symbol": "KRE",
-            "name": "区域银行",
-            "full_name": "Regional Banks",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "HBAN",
-                    "name": "Huntington Bancshares"
-                },
-                {
-                    "symbol": "RF",
-                    "name": "Regions Financial"
-                },
-                {
-                    "symbol": "CFG",
-                    "name": "Citizens Financial"
-                },
-                {
-                    "symbol": "KEY",
-                    "name": "KeyCorp"
-                },
-                {
-                    "symbol": "FITB",
-                    "name": "Fifth Third Bancorp"
-                },
-                {
-                    "symbol": "MTB",
-                    "name": "M&T Bank"
-                },
-                {
-                    "symbol": "ZION",
-                    "name": "Zions Bancorp"
-                },
-                {
-                    "symbol": "WAL",
-                    "name": "Western Alliance"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "69.42",
-            "change": "-1.78%",
-            "change_pct": -1.78,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.58)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.558
+            "heatmap_intensity": 0.695
         },
         {
             "symbol": "XRT",
@@ -928,37 +946,19 @@
             "heatmap_color": "rgba(220, 38, 38, 0.62)",
             "heatmap_text_color": "#ffffff",
             "heatmap_intensity": 0.614
-        },
-        {
-            "symbol": "XLP",
-            "name": "必需消费",
-            "full_name": "Consumer Staples",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "91.21",
-            "change": "-2.04%",
-            "change_pct": -2.04,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.90)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 1.0
         }
     ],
     "market_breadth": {
-        "overall": "窄幅上涨",
+        "overall": "宽度中性",
         "items": [
             {
                 "label": "等权标普 vs 标普",
                 "symbols": "RSP/SPY",
-                "left_change": "-0.76%",
+                "left_change": "-0.14%",
                 "right_change": "-0.12%",
-                "spread": "-0.64%",
-                "tone": "negative",
-                "note": "市值加权跑赢，说明行情更集中在大市值权重。"
+                "spread": "-0.02%",
+                "tone": "neutral",
+                "note": "差异不大，市场内部扩散程度中性。"
             },
             {
                 "label": "等权纳指 vs 纳指",
@@ -972,14 +972,14 @@
             {
                 "label": "小盘股 vs 标普",
                 "symbols": "IWM/SPY",
-                "left_change": "-0.53%",
+                "left_change": "-0.18%",
                 "right_change": "-0.12%",
-                "spread": "-0.41%",
-                "tone": "negative",
-                "note": "小盘落后，资金仍偏向大盘核心资产。"
+                "spread": "-0.07%",
+                "tone": "neutral",
+                "note": "差异不大，市场内部扩散程度中性。"
             }
         ],
-        "summary": "上涨主要集中在大权重或少数主题，追高要更克制。"
+        "summary": "内部宽度信号混合，暂不能确认全面扩散。"
     },
     "style_factors": {
         "items": [
@@ -996,6 +996,13 @@
                 "change": "+1.82%",
                 "change_pct": 1.82,
                 "tone": "strong_up"
+            },
+            {
+                "symbol": "IWM",
+                "name": "小盘",
+                "change": "-0.18%",
+                "change_pct": -0.18,
+                "tone": "flat"
             },
             {
                 "symbol": "QUAL",
@@ -1016,13 +1023,6 @@
                 "name": "高股息",
                 "change": "-0.44%",
                 "change_pct": -0.44,
-                "tone": "down"
-            },
-            {
-                "symbol": "IWM",
-                "name": "小盘",
-                "change": "-0.53%",
-                "change_pct": -0.53,
                 "tone": "down"
             },
             {
@@ -1049,8 +1049,8 @@
                 "tone": "strong_up"
             },
             {
-                "symbol": "QUAL",
-                "name": "质量",
+                "symbol": "IWM",
+                "name": "小盘",
                 "change": "-0.18%",
                 "change_pct": -0.18,
                 "tone": "flat"
@@ -1084,7 +1084,7 @@
         "summary": "趋势信号分化，等待方向确认。"
     },
     "risk_score_breakdown": {
-        "total": 5.1,
+        "total": 5.6,
         "components": [
             {
                 "name": "大盘趋势",
@@ -1096,7 +1096,7 @@
                 "name": "情绪/VIX",
                 "score": 1.0,
                 "max": 2.0,
-                "detail": "VIX 21.3，恐惧贪婪 29。"
+                "detail": "VIX 21.2，恐惧贪婪 29。"
             },
             {
                 "name": "信用环境",
@@ -1108,16 +1108,16 @@
                 "name": "利率美元",
                 "score": 0.8,
                 "max": 1.5,
-                "detail": "TNX 4.92%，DXY -0.17%。"
+                "detail": "TNX 4.92%，DXY -0.18%。"
             },
             {
                 "name": "市场宽度",
-                "score": 0.3,
+                "score": 0.8,
                 "max": 1.5,
-                "detail": "宽度判断：窄幅上涨。"
+                "detail": "宽度判断：宽度中性。"
             }
         ],
-        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 5.1/10。"
+        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 5.6/10。"
     },
     "strategy_guide": {
         "verdict": {
@@ -1134,13 +1134,13 @@
             },
             {
                 "group": "市场宽度",
-                "stance": "窄幅上涨",
-                "detail": "上涨主要集中在大权重或少数主题，追高要更克制。"
+                "stance": "宽度中性",
+                "detail": "内部宽度信号混合，暂不能确认全面扩散。"
             },
             {
                 "group": "风格因子",
                 "stance": "成长/动量占优",
-                "detail": "领涨风格：动量(MTUM) +2.26%、成长(IWF) +1.82%、质量(QUAL) -0.18%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
+                "detail": "领涨风格：动量(MTUM) +2.26%、成长(IWF) +1.82%、小盘(IWM) -0.18%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
             },
             {
                 "group": "板块/行业轮动",
@@ -1154,8 +1154,8 @@
             },
             {
                 "group": "评分拆解",
-                "stance": "5.1/10",
-                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 5.1/10。"
+                "stance": "5.6/10",
+                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 5.6/10。"
             }
         ],
         "allocation_plan": [
@@ -1165,15 +1165,11 @@
             },
             {
                 "title": "进攻配置",
-                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：通信服务(XLC) +1.54%、工业(XLI) +0.66%、能源(XLE) +0.29%；细分行业重点观察 网络安全(HACK) +3.19%、云计算(SKYY) +2.06%、太阳能(TAN) +0.59%；风格上参考 动量(MTUM) +2.26%、成长(IWF) +1.82%、质量(QUAL) -0.18%。"
+                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：通信服务(XLC) +1.54%、工业(XLI) +0.66%、能源(XLE) +0.29%；细分行业重点观察 网络安全(HACK) +3.19%、云计算(SKYY) +2.06%、太阳能(TAN) +0.59%；风格上参考 动量(MTUM) +2.26%、成长(IWF) +1.82%、小盘(IWM) -0.18%。"
             },
             {
                 "title": "防御配置",
                 "detail": "保留现金/短债机动仓；若市场宽度继续窄、利率美元压制增强，降低高估值和高波动敞口。"
-            },
-            {
-                "title": "追高限制",
-                "detail": "市场宽度偏窄时，不把少数权重股上涨误判为全面牛市；新增仓位采用回调分批。"
             }
         ],
         "risk_controls": [
@@ -1356,10 +1352,10 @@
     ],
     "strategies": [
         "📊 大盘走势：今日标普500 +0.65%，五日 近期上涨 1.5%，月内 近期下跌 2.6%，多空信号交织，市场处于震荡整理阶段。",
-        "😰 情绪研判（VIX + F&G）：VIX 21.3，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 五日持续回落 24.3%，市场情绪明显修复，风险资产配置可以积极一些。 恐惧贪婪指数 29（fear），市场情绪偏悲观。历史回测显示，在该区间分批建仓标普500指数基金，12个月平均回报率显著优于随机时机。",
+        "😰 情绪研判（VIX + F&G）：VIX 21.2，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 五日持续回落 24.6%，市场情绪明显修复，风险资产配置可以积极一些。 恐惧贪婪指数 29（fear），市场情绪偏悲观。历史回测显示，在该区间分批建仓标普500指数基金，12个月平均回报率显著优于随机时机。",
         "💧 信用市场（中性）：高收益债 HYG（+0.00%）/ JNK（+0.04%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 0.4%，信用环境持续收紧，需保持谨慎。",
         "🏦 利率环境（TNX 4.923%）：十年期美债收益率高企于 4.923%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期下跌 0.1%，月内 近期下跌 0.1%，利率处于区间震荡状态。",
-        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（+0.31%），避险情绪无明显异动。 月内黄金跌 7.4%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY -0.17%），对跨资产影响中性。 月内美元走强 2.4%，美元震荡，跨资产影响有限。",
+        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（+0.39%），避险情绪无明显异动。 月内黄金跌 7.2%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY -0.18%），对跨资产影响中性。 月内美元走强 2.4%，美元震荡，跨资产影响有限。",
         "⚪ 综合研判（评分 5.5/10 · 中性震荡）：综合评分 5.5/10，多空信号相互抵消，市场方向不明朗，处于震荡寻方向阶段。贸然追涨追跌均风险较大。 操作建议：维持三至四成防御性仓位，以现金和短债为主。等待明确的方向性突破信号再行动——具体而言，若标普500站稳近期高点且 VIX 持续回落，则加仓；若信用利差走阔且大盘破位下行，则进一步减仓。当前不宜新建大仓位。"
     ],
     "charts": {
@@ -2672,6 +2668,34 @@
                 {
                     "t": "03:55",
                     "v": 21.27
+                },
+                {
+                    "t": "04:00",
+                    "v": 21.28
+                },
+                {
+                    "t": "04:05",
+                    "v": 21.27
+                },
+                {
+                    "t": "04:10",
+                    "v": 21.22
+                },
+                {
+                    "t": "04:15",
+                    "v": 21.29
+                },
+                {
+                    "t": "04:20",
+                    "v": 21.3
+                },
+                {
+                    "t": "04:25",
+                    "v": 21.19
+                },
+                {
+                    "t": "04:30",
+                    "v": 21.19
                 }
             ],
             "5d": [
@@ -3054,6 +3078,14 @@
                 {
                     "t": "12/01 03:30",
                     "v": 21.27
+                },
+                {
+                    "t": "12/01 04:00",
+                    "v": 21.19
+                },
+                {
+                    "t": "12/01 04:30",
+                    "v": 21.19
                 }
             ],
             "1mo": [
@@ -3143,7 +3175,7 @@
                 },
                 {
                     "t": "12/01",
-                    "v": 21.27
+                    "v": 21.19
                 }
             ]
         },
@@ -5087,11 +5119,11 @@
             "intraday": [
                 {
                     "t": "00:00",
-                    "v": 3663.5
+                    "v": 3663.8
                 },
                 {
                     "t": "00:05",
-                    "v": 3662.5
+                    "v": 3662.3999
                 },
                 {
                     "t": "00:10",
@@ -5131,7 +5163,7 @@
                 },
                 {
                     "t": "00:55",
-                    "v": 3659.5
+                    "v": 3659.3999
                 },
                 {
                     "t": "01:00",
@@ -5155,7 +5187,7 @@
                 },
                 {
                     "t": "01:25",
-                    "v": 3662.5
+                    "v": 3662.1001
                 },
                 {
                     "t": "01:30",
@@ -5191,7 +5223,7 @@
                 },
                 {
                     "t": "02:10",
-                    "v": 3670.1001
+                    "v": 3669.8
                 },
                 {
                     "t": "02:15",
@@ -5271,7 +5303,7 @@
                 },
                 {
                     "t": "03:50",
-                    "v": 3680.0
+                    "v": 3679.8999
                 },
                 {
                     "t": "03:55",
@@ -5279,13 +5311,41 @@
                 },
                 {
                     "t": "04:00",
-                    "v": 3675.3
+                    "v": 3681.0
+                },
+                {
+                    "t": "04:05",
+                    "v": 3680.8
+                },
+                {
+                    "t": "04:10",
+                    "v": 3681.3
+                },
+                {
+                    "t": "04:15",
+                    "v": 3680.8
+                },
+                {
+                    "t": "04:20",
+                    "v": 3679.5
+                },
+                {
+                    "t": "04:25",
+                    "v": 3683.5
+                },
+                {
+                    "t": "04:30",
+                    "v": 3684.0
+                },
+                {
+                    "t": "04:35",
+                    "v": 3682.2
                 }
             ],
             "5d": [
                 {
                     "t": "11/25 00:00",
-                    "v": 3538.7
+                    "v": 3538.6001
                 },
                 {
                     "t": "11/25 00:30",
@@ -5317,11 +5377,11 @@
                 },
                 {
                     "t": "11/25 04:00",
-                    "v": 3552.2
+                    "v": 3552.3
                 },
                 {
                     "t": "11/25 04:30",
-                    "v": 3557.0
+                    "v": 3556.6001
                 },
                 {
                     "t": "11/25 05:00",
@@ -5345,7 +5405,7 @@
                 },
                 {
                     "t": "11/25 07:30",
-                    "v": 3549.2
+                    "v": 3549.1001
                 },
                 {
                     "t": "11/25 08:00",
@@ -5353,11 +5413,11 @@
                 },
                 {
                     "t": "11/25 08:30",
-                    "v": 3503.7
+                    "v": 3503.1001
                 },
                 {
                     "t": "11/25 09:00",
-                    "v": 3497.7
+                    "v": 3498.0
                 },
                 {
                     "t": "11/25 09:30",
@@ -5377,7 +5437,7 @@
                 },
                 {
                     "t": "11/25 11:30",
-                    "v": 3494.3
+                    "v": 3494.7
                 },
                 {
                     "t": "11/25 12:00",
@@ -5409,7 +5469,7 @@
                 },
                 {
                     "t": "11/25 15:30",
-                    "v": 3602.6001
+                    "v": 3602.7
                 },
                 {
                     "t": "11/25 16:00",
@@ -5437,11 +5497,11 @@
                 },
                 {
                     "t": "11/25 20:00",
-                    "v": 3596.5
+                    "v": 3596.6001
                 },
                 {
                     "t": "11/25 20:30",
-                    "v": 3597.3999
+                    "v": 3597.8
                 },
                 {
                     "t": "11/25 21:00",
@@ -5461,7 +5521,7 @@
                 },
                 {
                     "t": "11/25 23:00",
-                    "v": 3617.5
+                    "v": 3617.6001
                 },
                 {
                     "t": "11/25 23:30",
@@ -5493,7 +5553,7 @@
                 },
                 {
                     "t": "11/27 12:30",
-                    "v": 3674.6001
+                    "v": 3674.7
                 },
                 {
                     "t": "11/29 18:00",
@@ -5545,7 +5605,7 @@
                 },
                 {
                     "t": "11/30 00:00",
-                    "v": 3686.7
+                    "v": 3686.8
                 },
                 {
                     "t": "11/30 00:30",
@@ -5613,15 +5673,15 @@
                 },
                 {
                     "t": "11/30 08:30",
-                    "v": 3653.0
+                    "v": 3653.2
                 },
                 {
                     "t": "11/30 09:00",
-                    "v": 3641.3999
+                    "v": 3641.8
                 },
                 {
                     "t": "11/30 09:30",
-                    "v": 3679.8
+                    "v": 3680.0
                 },
                 {
                     "t": "11/30 10:00",
@@ -5645,7 +5705,7 @@
                 },
                 {
                     "t": "11/30 12:30",
-                    "v": 3669.1001
+                    "v": 3669.3
                 },
                 {
                     "t": "11/30 13:00",
@@ -5661,7 +5721,7 @@
                 },
                 {
                     "t": "11/30 14:30",
-                    "v": 3656.3999
+                    "v": 3656.2
                 },
                 {
                     "t": "11/30 15:00",
@@ -5669,7 +5729,7 @@
                 },
                 {
                     "t": "11/30 15:30",
-                    "v": 3651.6001
+                    "v": 3651.7
                 },
                 {
                     "t": "11/30 16:00",
@@ -5685,7 +5745,7 @@
                 },
                 {
                     "t": "11/30 18:30",
-                    "v": 3644.7
+                    "v": 3644.8
                 },
                 {
                     "t": "11/30 19:00",
@@ -5725,7 +5785,7 @@
                 },
                 {
                     "t": "11/30 23:30",
-                    "v": 3664.3
+                    "v": 3668.7
                 },
                 {
                     "t": "12/01 00:00",
@@ -5733,11 +5793,11 @@
                 },
                 {
                     "t": "12/01 00:30",
-                    "v": 3659.5
+                    "v": 3659.3999
                 },
                 {
                     "t": "12/01 01:00",
-                    "v": 3662.5
+                    "v": 3662.1001
                 },
                 {
                     "t": "12/01 01:30",
@@ -5761,7 +5821,11 @@
                 },
                 {
                     "t": "12/01 04:00",
-                    "v": 3675.3
+                    "v": 3683.5
+                },
+                {
+                    "t": "12/01 04:30",
+                    "v": 3682.2
                 }
             ],
             "1mo": [
@@ -5847,7 +5911,7 @@
                 },
                 {
                     "t": "12/01",
-                    "v": 3675.5
+                    "v": 3682.2
                 }
             ]
         },
@@ -6047,6 +6111,34 @@
                 },
                 {
                     "t": "04:00",
+                    "v": 104.183
+                },
+                {
+                    "t": "04:05",
+                    "v": 104.198
+                },
+                {
+                    "t": "04:10",
+                    "v": 104.214
+                },
+                {
+                    "t": "04:15",
+                    "v": 104.172
+                },
+                {
+                    "t": "04:20",
+                    "v": 104.183
+                },
+                {
+                    "t": "04:25",
+                    "v": 104.196
+                },
+                {
+                    "t": "04:30",
+                    "v": 104.19
+                },
+                {
+                    "t": "04:35",
                     "v": 104.187
                 }
             ],
@@ -6497,7 +6589,7 @@
                 },
                 {
                     "t": "11/30 23:30",
-                    "v": 104.365
+                    "v": 104.376
                 },
                 {
                     "t": "12/01 00:00",
@@ -6533,6 +6625,10 @@
                 },
                 {
                     "t": "12/01 04:00",
+                    "v": 104.196
+                },
+                {
+                    "t": "12/01 04:30",
                     "v": 104.187
                 }
             ],
