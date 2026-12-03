@@ -1,39 +1,39 @@
 {
     "date": "2026年12月03日 16:00 ET",
     "date_iso": "2026-12-03",
-    "SP500_price": "7404.34",
-    "SP500_change": "0.02",
-    "NASDAQ_price": "24765.82",
-    "NASDAQ_change": "0.30",
-    "VIX_price": "18.66",
-    "VIX_change": "1.47",
+    "SP500_price": "7405.98",
+    "SP500_change": "0.05",
+    "NASDAQ_price": "24773.02",
+    "NASDAQ_change": "0.33",
+    "VIX_price": "18.40",
+    "VIX_change": "0.05",
     "VIX_Status": "正常区间",
     "VIX_Tip": "常规定投，持股待涨",
     "FG_Score": "47",
     "FG_Status": "neutral",
-    "HYG_price": "76.34",
-    "HYG_change": "0.17",
-    "JNK_price": "91.54",
+    "HYG_price": "76.33",
+    "HYG_change": "0.16",
+    "JNK_price": "91.53",
     "JNK_change": "0.04",
     "TNX_price": "5.076%",
     "TNX_change": "0.00",
-    "GOLD_price": "3772.40",
-    "GOLD_change": "2.57",
-    "DXY_price": "105.09",
-    "DXY_change": "0.02",
+    "GOLD_price": "3765.60",
+    "GOLD_change": "2.38",
+    "DXY_price": "105.06",
+    "DXY_change": "-0.01",
     "decision_summary": {
         "headline": "震荡观察，等待趋势和信用信号共振",
         "score": "5.5",
         "bias": "中性震荡",
         "allocation": "3-4成",
-        "primary_driver": "标普当日收涨 +0.02%；高收益债同步企稳，信用环境尚可",
+        "primary_driver": "标普当日收涨 +0.05%；高收益债同步企稳，信用环境尚可",
         "primary_risk": "十年期美债 5.08% 高于 4.7%，估值压力较大",
         "logic_breakdown": [
-            "指数：标普 +0.02%、纳指 +0.30%，宽基与成长接近。",
-            "波动率：VIX 18.7，低于 20，短线恐慌未升温。",
+            "指数：标普 +0.05%、纳指 +0.33%，宽基与成长接近。",
+            "波动率：VIX 18.4，低于 20，短线恐慌未升温。",
             "信用：HYG/JNK 平均 +0.10%，信用环境暂未恶化。",
             "利率：十年期美债 5.08%，仍在中高位，对成长估值有压制。",
-            "美元/黄金：美元 +0.02%、黄金 +2.57%，用于观察避险与宏观压力是否升温。"
+            "美元/黄金：美元 -0.01%、黄金 +2.38%，用于观察避险与宏观压力是否升温。"
         ],
         "risk_summary": {
             "level": "中等",
@@ -45,34 +45,34 @@
                 {
                     "symbol": "XLK",
                     "name": "科技",
-                    "change": "+2.70%"
+                    "change": "+2.81%"
                 },
                 {
                     "symbol": "XLB",
                     "name": "材料",
-                    "change": "+1.26%"
+                    "change": "+1.24%"
                 },
                 {
                     "symbol": "XLI",
                     "name": "工业",
-                    "change": "+0.68%"
+                    "change": "+0.62%"
                 }
             ],
             "industry_leaders": [
                 {
                     "symbol": "HACK",
                     "name": "网络安全",
-                    "change": "+9.35%"
+                    "change": "+9.25%"
                 },
                 {
                     "symbol": "SMH",
                     "name": "半导体",
-                    "change": "+4.00%"
+                    "change": "+4.28%"
                 },
                 {
                     "symbol": "IGV",
                     "name": "软件",
-                    "change": "+3.19%"
+                    "change": "+3.04%"
                 }
             ],
             "interpretation": "强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
@@ -94,9 +94,9 @@
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
-            "previous": "7400.02",
-            "current": "7404.34",
-            "delta": "+4.32",
+            "previous": "7404.34",
+            "current": "7405.98",
+            "delta": "+1.64",
             "direction": "up",
             "tone": "positive"
         },
@@ -104,9 +104,9 @@
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
-            "previous": "24751.88",
-            "current": "24765.82",
-            "delta": "+13.94",
+            "previous": "24765.82",
+            "current": "24773.02",
+            "delta": "+7.20",
             "direction": "up",
             "tone": "positive"
         },
@@ -114,9 +114,9 @@
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "18.96",
-            "current": "18.66",
-            "delta": "-0.30",
+            "previous": "18.66",
+            "current": "18.40",
+            "delta": "-0.26",
             "direction": "down",
             "tone": "positive"
         },
@@ -230,9 +230,9 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "141.51",
-            "change": "+9.35%",
-            "change_pct": 9.35,
+            "price": "141.38",
+            "change": "+9.25%",
+            "change_pct": 9.25,
             "tone": "strong_up",
             "heatmap_scale": "industry",
             "heatmap_color": "rgba(22, 163, 74, 0.90)",
@@ -281,14 +281,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "467.88",
-            "change": "+4.00%",
-            "change_pct": 4.0,
+            "price": "469.17",
+            "change": "+4.28%",
+            "change_pct": 4.28,
             "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.49)",
+            "heatmap_color": "rgba(22, 163, 74, 0.51)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.428
+            "heatmap_intensity": 0.463
         },
         {
             "symbol": "IGV",
@@ -332,14 +332,32 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "102.39",
-            "change": "+3.19%",
-            "change_pct": 3.19,
+            "price": "102.25",
+            "change": "+3.04%",
+            "change_pct": 3.04,
             "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.43)",
+            "heatmap_color": "rgba(22, 163, 74, 0.42)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.341
+            "heatmap_intensity": 0.329
+        },
+        {
+            "symbol": "XLK",
+            "name": "科技",
+            "full_name": "Technology",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "167.09",
+            "change": "+2.81%",
+            "change_pct": 2.81,
+            "tone": "strong_up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.90)",
+            "heatmap_text_color": "#ffffff",
+            "heatmap_intensity": 1.0
         },
         {
             "symbol": "SKYY",
@@ -383,32 +401,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "154.84",
-            "change": "+2.74%",
-            "change_pct": 2.74,
+            "price": "154.82",
+            "change": "+2.73%",
+            "change_pct": 2.73,
             "tone": "strong_up",
             "heatmap_scale": "industry",
             "heatmap_color": "rgba(22, 163, 74, 0.39)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.293
-        },
-        {
-            "symbol": "XLK",
-            "name": "科技",
-            "full_name": "Technology",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "166.90",
-            "change": "+2.70%",
-            "change_pct": 2.7,
-            "tone": "strong_up",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.90)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 1.0
+            "heatmap_intensity": 0.295
         },
         {
             "symbol": "TAN",
@@ -452,14 +452,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "39.40",
-            "change": "+2.17%",
-            "change_pct": 2.17,
+            "price": "39.35",
+            "change": "+2.05%",
+            "change_pct": 2.05,
             "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.35)",
+            "heatmap_color": "rgba(22, 163, 74, 0.34)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.232
+            "heatmap_intensity": 0.222
         },
         {
             "symbol": "ITA",
@@ -503,14 +503,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "73.79",
-            "change": "+1.65%",
-            "change_pct": 1.65,
+            "price": "73.74",
+            "change": "+1.57%",
+            "change_pct": 1.57,
             "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.31)",
+            "heatmap_color": "rgba(22, 163, 74, 0.30)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.176
+            "heatmap_intensity": 0.17
         },
         {
             "symbol": "XLB",
@@ -521,14 +521,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "52.21",
-            "change": "+1.26%",
-            "change_pct": 1.26,
+            "price": "52.20",
+            "change": "+1.24%",
+            "change_pct": 1.24,
             "tone": "strong_up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.52)",
+            "heatmap_color": "rgba(22, 163, 74, 0.50)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.467
+            "heatmap_intensity": 0.441
         },
         {
             "symbol": "IYT",
@@ -572,32 +572,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "84.46",
-            "change": "+1.15%",
-            "change_pct": 1.15,
+            "price": "84.41",
+            "change": "+1.09%",
+            "change_pct": 1.09,
             "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.27)",
+            "heatmap_color": "rgba(22, 163, 74, 0.26)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.123
-        },
-        {
-            "symbol": "XLI",
-            "name": "工业",
-            "full_name": "Industrials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "172.39",
-            "change": "+0.68%",
-            "change_pct": 0.68,
-            "tone": "up",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.36)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.252
+            "heatmap_intensity": 0.118
         },
         {
             "symbol": "XHB",
@@ -641,14 +623,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "103.01",
-            "change": "+0.68%",
-            "change_pct": 0.68,
+            "price": "103.04",
+            "change": "+0.95%",
+            "change_pct": 0.95,
             "tone": "up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.23)",
+            "heatmap_color": "rgba(22, 163, 74, 0.25)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.073
+            "heatmap_intensity": 0.103
         },
         {
             "symbol": "XBI",
@@ -692,14 +674,32 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "164.37",
-            "change": "+0.49%",
-            "change_pct": 0.49,
+            "price": "164.62",
+            "change": "+0.64%",
+            "change_pct": 0.64,
             "tone": "up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.22)",
+            "heatmap_color": "rgba(22, 163, 74, 0.23)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.052
+            "heatmap_intensity": 0.069
+        },
+        {
+            "symbol": "XLI",
+            "name": "工业",
+            "full_name": "Industrials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "172.30",
+            "change": "+0.62%",
+            "change_pct": 0.62,
+            "tone": "up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.34)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.221
         },
         {
             "symbol": "XLU",
@@ -710,14 +710,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "44.62",
-            "change": "+0.28%",
-            "change_pct": 0.28,
+            "price": "44.65",
+            "change": "+0.34%",
+            "change_pct": 0.34,
             "tone": "up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.25)",
+            "heatmap_color": "rgba(22, 163, 74, 0.27)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.104
+            "heatmap_intensity": 0.121
         },
         {
             "symbol": "XLRE",
@@ -728,14 +728,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "43.90",
-            "change": "-0.03%",
-            "change_pct": -0.03,
+            "price": "43.89",
+            "change": "-0.07%",
+            "change_pct": -0.07,
             "tone": "flat",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.19)",
+            "heatmap_color": "rgba(220, 38, 38, 0.20)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.011
+            "heatmap_intensity": 0.025
         },
         {
             "symbol": "XLP",
@@ -746,14 +746,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "91.76",
-            "change": "-0.04%",
-            "change_pct": -0.04,
+            "price": "91.70",
+            "change": "-0.11%",
+            "change_pct": -0.11,
             "tone": "flat",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.19)",
+            "heatmap_color": "rgba(220, 38, 38, 0.21)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.015
+            "heatmap_intensity": 0.039
         },
         {
             "symbol": "XLY",
@@ -764,14 +764,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "120.81",
-            "change": "-0.45%",
-            "change_pct": -0.45,
+            "price": "120.77",
+            "change": "-0.49%",
+            "change_pct": -0.49,
             "tone": "down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.30)",
+            "heatmap_color": "rgba(220, 38, 38, 0.31)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.167
+            "heatmap_intensity": 0.174
         },
         {
             "symbol": "XLV",
@@ -782,14 +782,32 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "182.57",
-            "change": "-0.74%",
-            "change_pct": -0.74,
+            "price": "182.52",
+            "change": "-0.76%",
+            "change_pct": -0.76,
             "tone": "down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.38)",
+            "heatmap_color": "rgba(220, 38, 38, 0.37)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.274
+            "heatmap_intensity": 0.27
+        },
+        {
+            "symbol": "XLF",
+            "name": "金融",
+            "full_name": "Financials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "56.60",
+            "change": "-1.00%",
+            "change_pct": -1.0,
+            "tone": "strong_down",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.44)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.356
         },
         {
             "symbol": "XRT",
@@ -833,32 +851,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "87.14",
-            "change": "-0.99%",
-            "change_pct": -0.99,
-            "tone": "down",
+            "price": "87.09",
+            "change": "-1.05%",
+            "change_pct": -1.05,
+            "tone": "strong_down",
             "heatmap_scale": "industry",
             "heatmap_color": "rgba(220, 38, 38, 0.26)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.106
-        },
-        {
-            "symbol": "XLF",
-            "name": "金融",
-            "full_name": "Financials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "56.60",
-            "change": "-1.00%",
-            "change_pct": -1.0,
-            "tone": "down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.45)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.37
+            "heatmap_intensity": 0.114
         },
         {
             "symbol": "XLC",
@@ -869,14 +869,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "108.70",
-            "change": "-1.18%",
-            "change_pct": -1.18,
+            "price": "108.63",
+            "change": "-1.25%",
+            "change_pct": -1.25,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.49)",
+            "heatmap_color": "rgba(220, 38, 38, 0.50)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.437
+            "heatmap_intensity": 0.445
         },
         {
             "symbol": "XLE",
@@ -887,14 +887,14 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "62.85",
-            "change": "-1.34%",
-            "change_pct": -1.34,
+            "price": "62.82",
+            "change": "-1.38%",
+            "change_pct": -1.38,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.54)",
+            "heatmap_color": "rgba(220, 38, 38, 0.53)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.496
+            "heatmap_intensity": 0.491
         },
         {
             "symbol": "KRE",
@@ -938,14 +938,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "66.95",
-            "change": "-2.19%",
-            "change_pct": -2.19,
+            "price": "67.02",
+            "change": "-2.09%",
+            "change_pct": -2.09,
             "tone": "strong_down",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.35)",
+            "heatmap_color": "rgba(220, 38, 38, 0.34)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.234
+            "heatmap_intensity": 0.226
         }
     ],
     "market_breadth": {
@@ -954,9 +954,9 @@
             {
                 "label": "等权标普 vs 标普",
                 "symbols": "RSP/SPY",
-                "left_change": "+0.51%",
-                "right_change": "+0.52%",
-                "spread": "-0.01%",
+                "left_change": "+0.46%",
+                "right_change": "+0.58%",
+                "spread": "-0.11%",
                 "tone": "neutral",
                 "note": "差异不大，市场内部扩散程度中性。"
             },
@@ -964,17 +964,17 @@
                 "label": "等权纳指 vs 纳指",
                 "symbols": "QQQE/QQQ",
                 "left_change": "+0.59%",
-                "right_change": "+1.56%",
-                "spread": "-0.97%",
+                "right_change": "+1.66%",
+                "spread": "-1.07%",
                 "tone": "negative",
                 "note": "纳指上涨集中在少数大权重科技股。"
             },
             {
                 "label": "小盘股 vs 标普",
                 "symbols": "IWM/SPY",
-                "left_change": "+0.22%",
-                "right_change": "+0.52%",
-                "spread": "-0.30%",
+                "left_change": "+0.29%",
+                "right_change": "+0.58%",
+                "spread": "-0.29%",
                 "tone": "neutral",
                 "note": "差异不大，市场内部扩散程度中性。"
             }
@@ -986,29 +986,36 @@
             {
                 "symbol": "MTUM",
                 "name": "动量",
-                "change": "+1.65%",
-                "change_pct": 1.65,
+                "change": "+1.61%",
+                "change_pct": 1.61,
                 "tone": "strong_up"
             },
             {
                 "symbol": "IWD",
                 "name": "价值",
-                "change": "+0.52%",
-                "change_pct": 0.52,
+                "change": "+0.51%",
+                "change_pct": 0.51,
                 "tone": "up"
             },
             {
                 "symbol": "IWF",
                 "name": "成长",
-                "change": "+0.41%",
-                "change_pct": 0.41,
+                "change": "+0.47%",
+                "change_pct": 0.47,
+                "tone": "up"
+            },
+            {
+                "symbol": "IWM",
+                "name": "小盘",
+                "change": "+0.29%",
+                "change_pct": 0.29,
                 "tone": "up"
             },
             {
                 "symbol": "USMV",
                 "name": "低波动",
-                "change": "+0.34%",
-                "change_pct": 0.34,
+                "change": "+0.29%",
+                "change_pct": 0.29,
                 "tone": "up"
             },
             {
@@ -1021,13 +1028,6 @@
             {
                 "symbol": "QUAL",
                 "name": "质量",
-                "change": "+0.26%",
-                "change_pct": 0.26,
-                "tone": "up"
-            },
-            {
-                "symbol": "IWM",
-                "name": "小盘",
                 "change": "+0.22%",
                 "change_pct": 0.22,
                 "tone": "flat"
@@ -1037,22 +1037,22 @@
             {
                 "symbol": "MTUM",
                 "name": "动量",
-                "change": "+1.65%",
-                "change_pct": 1.65,
+                "change": "+1.61%",
+                "change_pct": 1.61,
                 "tone": "strong_up"
             },
             {
                 "symbol": "IWD",
                 "name": "价值",
-                "change": "+0.52%",
-                "change_pct": 0.52,
+                "change": "+0.51%",
+                "change_pct": 0.51,
                 "tone": "up"
             },
             {
                 "symbol": "IWF",
                 "name": "成长",
-                "change": "+0.41%",
-                "change_pct": 0.41,
+                "change": "+0.47%",
+                "change_pct": 0.47,
                 "tone": "up"
             }
         ],
@@ -1066,18 +1066,18 @@
                 "key": "SP500",
                 "label": "标普500",
                 "state": "震荡",
-                "today": "+0.02%",
-                "five_day": "+2.61%",
-                "one_month": "-2.18%",
+                "today": "+0.05%",
+                "five_day": "+2.64%",
+                "one_month": "-3.68%",
                 "momentum": "decelerating"
             },
             {
                 "key": "NASDAQ",
                 "label": "纳斯达克",
                 "state": "震荡",
-                "today": "+0.30%",
-                "five_day": "+4.42%",
-                "one_month": "-2.39%",
+                "today": "+0.33%",
+                "five_day": "+4.49%",
+                "one_month": "-3.74%",
                 "momentum": "decelerating"
             }
         ],
@@ -1090,13 +1090,13 @@
                 "name": "大盘趋势",
                 "score": 1.5,
                 "max": 2.5,
-                "detail": "趋势状态：震荡；标普 +0.02%、纳指 +0.30%。"
+                "detail": "趋势状态：震荡；标普 +0.05%、纳指 +0.33%。"
             },
             {
                 "name": "情绪/VIX",
                 "score": 2.0,
                 "max": 2.0,
-                "detail": "VIX 18.7，恐惧贪婪 47。"
+                "detail": "VIX 18.4，恐惧贪婪 47。"
             },
             {
                 "name": "信用环境",
@@ -1108,7 +1108,7 @@
                 "name": "利率美元",
                 "score": 0.8,
                 "max": 1.5,
-                "detail": "TNX 5.08%，DXY +0.02%。"
+                "detail": "TNX 5.08%，DXY -0.01%。"
             },
             {
                 "name": "市场宽度",
@@ -1140,12 +1140,12 @@
             {
                 "group": "风格因子",
                 "stance": "成长/动量占优",
-                "detail": "领涨风格：动量(MTUM) +1.65%、价值(IWD) +0.52%、成长(IWF) +0.41%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
+                "detail": "领涨风格：动量(MTUM) +1.61%、价值(IWD) +0.51%、成长(IWF) +0.47%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
             },
             {
                 "group": "板块/行业轮动",
                 "stance": "轮动观察",
-                "detail": "板块：科技(XLK) +2.70%、材料(XLB) +1.26%、工业(XLI) +0.68%；行业：网络安全(HACK) +9.35%、半导体(SMH) +4.00%、软件(IGV) +3.19%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
+                "detail": "板块：科技(XLK) +2.81%、材料(XLB) +1.24%、工业(XLI) +0.62%；行业：网络安全(HACK) +9.25%、半导体(SMH) +4.28%、软件(IGV) +3.04%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
             },
             {
                 "group": "风险触发",
@@ -1165,7 +1165,7 @@
             },
             {
                 "title": "进攻配置",
-                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：科技(XLK) +2.70%、材料(XLB) +1.26%、工业(XLI) +0.68%；细分行业重点观察 网络安全(HACK) +9.35%、半导体(SMH) +4.00%、软件(IGV) +3.19%；风格上参考 动量(MTUM) +1.65%、价值(IWD) +0.52%、成长(IWF) +0.41%。"
+                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：科技(XLK) +2.81%、材料(XLB) +1.24%、工业(XLI) +0.62%；细分行业重点观察 网络安全(HACK) +9.25%、半导体(SMH) +4.28%、软件(IGV) +3.04%；风格上参考 动量(MTUM) +1.61%、价值(IWD) +0.51%、成长(IWF) +0.47%。"
             },
             {
                 "title": "防御配置",
@@ -1351,11 +1351,11 @@
         }
     ],
     "strategies": [
-        "📊 大盘走势：今日标普500 +0.02%，五日 近期上涨 2.6%，月内 近期下跌 2.2%，多空信号交织，市场处于震荡整理阶段。",
-        "😰 情绪研判（VIX + F&G）：VIX 18.7，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 五日持续回落 25.1%，市场情绪明显修复，风险资产配置可以积极一些。 恐惧贪婪指数 47（neutral），情绪处于中性区间，市场参与者分歧较大，方向选择更多依赖基本面和技术面的共振信号。",
-        "💧 信用市场（中性）：高收益债 HYG（+0.17%）/ JNK（+0.04%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 0.8%，信用环境持续收紧，需保持谨慎。",
+        "📊 大盘走势：今日标普500 +0.05%，五日 近期上涨 2.6%，月内 近期下跌 3.7%，多空信号交织，市场处于震荡整理阶段。",
+        "😰 情绪研判（VIX + F&G）：VIX 18.4，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 五日持续回落 26.1%，市场情绪明显修复，风险资产配置可以积极一些。 恐惧贪婪指数 47（neutral），情绪处于中性区间，市场参与者分歧较大，方向选择更多依赖基本面和技术面的共振信号。",
+        "💧 信用市场（中性）：高收益债 HYG（+0.16%）/ JNK（+0.04%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 1.5%，信用环境持续收紧，需保持谨慎。",
         "🏦 利率环境（TNX 5.076%）：十年期美债收益率高企于 5.076%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期上涨 3.3%，月内 近期上涨 2.5%，利率处于区间震荡状态。",
-        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（+2.57%），避险情绪无明显异动。 月内黄金跌 4.3%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY +0.02%），对跨资产影响中性。 月内美元走强 3.2%，持续强势美元将对非美资产和商品形成中期压制。",
+        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（+2.38%），避险情绪无明显异动。 月内黄金跌 4.4%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY -0.01%），对跨资产影响中性。 月内美元走强 3.1%，持续强势美元将对非美资产和商品形成中期压制。",
         "⚪ 综合研判（评分 5.5/10 · 中性震荡）：综合评分 5.5/10，多空信号相互抵消，市场方向不明朗，处于震荡寻方向阶段。贸然追涨追跌均风险较大。 操作建议：维持三至四成防御性仓位，以现金和短债为主。等待明确的方向性突破信号再行动——具体而言，若标普500站稳近期高点且 VIX 持续回落，则加仓；若信用利差走阔且大盘破位下行，则进一步减仓。当前不宜新建大仓位。"
     ],
     "charts": {
@@ -1671,7 +1671,7 @@
                 },
                 {
                     "t": "15:55",
-                    "v": 7404.3701
+                    "v": 7406.4102
                 }
             ],
             "5d": [
@@ -1909,14 +1909,10 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 7404.1401
+                    "v": 7406.4102
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/03",
-                    "v": 7568.9199
-                },
                 {
                     "t": "11/04",
                     "v": 7688.6201
@@ -1999,7 +1995,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 7404.1401
+                    "v": 7405.98
                 }
             ]
         },
@@ -2315,7 +2311,7 @@
                 },
                 {
                     "t": "15:55",
-                    "v": 24764.8945
+                    "v": 24780.2129
                 }
             ],
             "5d": [
@@ -2553,14 +2549,10 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 24764.8945
+                    "v": 24780.2129
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/03",
-                    "v": 25372.0098
-                },
                 {
                     "t": "11/04",
                     "v": 25736.5098
@@ -2643,7 +2635,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 24764.8945
+                    "v": 24773.0195
                 }
             ]
         },
@@ -3247,7 +3239,23 @@
                 },
                 {
                     "t": "15:40",
-                    "v": 18.67
+                    "v": 18.68
+                },
+                {
+                    "t": "15:45",
+                    "v": 18.6
+                },
+                {
+                    "t": "15:50",
+                    "v": 18.57
+                },
+                {
+                    "t": "15:55",
+                    "v": 18.41
+                },
+                {
+                    "t": "16:00",
+                    "v": 18.42
                 }
             ],
             "5d": [
@@ -3761,7 +3769,11 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 18.67
+                    "v": 18.41
+                },
+                {
+                    "t": "12/03 16:00",
+                    "v": 18.42
                 }
             ],
             "1mo": [
@@ -3855,7 +3867,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 18.67
+                    "v": 18.4
                 }
             ]
         },
@@ -4171,7 +4183,7 @@
                 },
                 {
                     "t": "15:55",
-                    "v": 76.335
+                    "v": 76.34
                 }
             ],
             "5d": [
@@ -4409,14 +4421,10 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 76.335
+                    "v": 76.34
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/03",
-                    "v": 76.98
-                },
                 {
                     "t": "11/04",
                     "v": 77.52
@@ -4499,7 +4507,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 76.335
+                    "v": 76.33
                 }
             ]
         },
@@ -4807,7 +4815,7 @@
                 },
                 {
                     "t": "15:45",
-                    "v": 91.545
+                    "v": 91.54
                 },
                 {
                     "t": "15:50",
@@ -4815,7 +4823,7 @@
                 },
                 {
                     "t": "15:55",
-                    "v": 91.545
+                    "v": 91.53
                 }
             ],
             "5d": [
@@ -5053,14 +5061,10 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 91.545
+                    "v": 91.53
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/03",
-                    "v": 92.36
-                },
                 {
                     "t": "11/04",
                     "v": 93.03
@@ -5143,7 +5147,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 91.545
+                    "v": 91.53
                 }
             ]
         },
@@ -6575,7 +6579,23 @@
                 },
                 {
                     "t": "15:45",
-                    "v": 3772.8999
+                    "v": 3769.5
+                },
+                {
+                    "t": "15:50",
+                    "v": 3764.7
+                },
+                {
+                    "t": "15:55",
+                    "v": 3767.2
+                },
+                {
+                    "t": "16:00",
+                    "v": 3765.5
+                },
+                {
+                    "t": "16:05",
+                    "v": 3765.6001
                 }
             ],
             "5d": [
@@ -7305,7 +7325,11 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 3772.8999
+                    "v": 3767.2
+                },
+                {
+                    "t": "12/03 16:00",
+                    "v": 3765.8
                 }
             ],
             "1mo": [
@@ -7395,7 +7419,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 3772.8999
+                    "v": 3765.8
                 }
             ]
         },
@@ -8159,7 +8183,23 @@
                 },
                 {
                     "t": "15:45",
-                    "v": 105.086
+                    "v": 105.065
+                },
+                {
+                    "t": "15:50",
+                    "v": 105.071
+                },
+                {
+                    "t": "15:55",
+                    "v": 105.083
+                },
+                {
+                    "t": "16:00",
+                    "v": 105.06
+                },
+                {
+                    "t": "16:05",
+                    "v": 105.061
                 }
             ],
             "5d": [
@@ -8893,7 +8933,11 @@
                 },
                 {
                     "t": "12/03 15:30",
-                    "v": 105.086
+                    "v": 105.083
+                },
+                {
+                    "t": "12/03 16:00",
+                    "v": 105.061
                 }
             ],
             "1mo": [
@@ -8983,7 +9027,7 @@
                 },
                 {
                     "t": "12/03",
-                    "v": 105.086
+                    "v": 105.061
                 }
             ]
         }
