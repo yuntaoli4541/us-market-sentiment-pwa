@@ -5,8 +5,8 @@
     "SP500_change": "-2.91",
     "NASDAQ_price": "23334.34",
     "NASDAQ_change": "-3.03",
-    "VIX_price": "27.06",
-    "VIX_change": "3.09",
+    "VIX_price": "26.04",
+    "VIX_change": "-0.80",
     "VIX_Status": "恐惧上升",
     "VIX_Tip": "加大定投，分批建仓",
     "FG_Score": "24",
@@ -17,23 +17,23 @@
     "JNK_change": "0.01",
     "TNX_price": "4.929%",
     "TNX_change": "-0.16",
-    "GOLD_price": "3749.20",
-    "GOLD_change": "2.09",
-    "DXY_price": "105.09",
-    "DXY_change": "-0.52",
+    "GOLD_price": "3749.50",
+    "GOLD_change": "2.10",
+    "DXY_price": "105.07",
+    "DXY_change": "-0.54",
     "decision_summary": {
         "headline": "风险释放中，现金和防守优先",
         "score": "2.0",
         "bias": "强烈偏空",
         "allocation": "现金为主",
         "primary_driver": "暂无明显单一驱动，等待更多确认",
-        "primary_risk": "标普当日回落 -2.91%；VIX 27.1 上破 20，恐慌升温",
+        "primary_risk": "标普当日回落 -2.91%；VIX 26.0 上破 20，恐慌升温",
         "logic_breakdown": [
             "指数：标普 -2.91%、纳指 -3.03%，宽基与成长接近。",
-            "波动率：VIX 27.1，高于 20，波动风险需要提高警惕。",
+            "波动率：VIX 26.0，高于 20，波动风险需要提高警惕。",
             "信用：HYG/JNK 平均 -0.01%，信用环境暂未恶化。",
             "利率：十年期美债 4.93%，仍在中高位，对成长估值有压制。",
-            "美元/黄金：美元 -0.52%、黄金 +2.09%，用于观察避险与宏观压力是否升温。"
+            "美元/黄金：美元 -0.54%、黄金 +2.10%，用于观察避险与宏观压力是否升温。"
         ],
         "risk_summary": {
             "level": "高",
@@ -60,19 +60,19 @@
             ],
             "industry_leaders": [
                 {
+                    "symbol": "HACK",
+                    "name": "网络安全",
+                    "change": "+1.45%"
+                },
+                {
+                    "symbol": "IGV",
+                    "name": "软件",
+                    "change": "+1.23%"
+                },
+                {
                     "symbol": "SMH",
                     "name": "半导体",
                     "change": "+0.36%"
-                },
-                {
-                    "symbol": "XBI",
-                    "name": "生物科技",
-                    "change": "+0.29%"
-                },
-                {
-                    "symbol": "KRE",
-                    "name": "区域银行",
-                    "change": "+0.17%"
                 }
             ],
             "interpretation": "强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
@@ -94,51 +94,51 @@
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
-            "previous": "7258.07",
+            "previous": "7046.57",
             "current": "7046.57",
-            "delta": "-211.50",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
-            "previous": "24063.38",
+            "previous": "23334.34",
             "current": "23334.34",
-            "delta": "-729.04",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "21.43",
-            "current": "27.06",
-            "delta": "+5.63",
-            "direction": "up",
-            "tone": "negative"
+            "previous": "27.06",
+            "current": "26.04",
+            "delta": "-1.02",
+            "direction": "down",
+            "tone": "positive"
         },
         {
             "key": "FG_Score",
             "label": "恐惧贪婪",
             "unit": "情绪分数",
-            "previous": "29.00",
+            "previous": "24.00",
             "current": "24.00",
-            "delta": "-5.00",
-            "direction": "down",
+            "delta": "+0.00",
+            "direction": "flat",
             "tone": "negative"
         },
         {
             "key": "TNX_price",
             "label": "十年期美债",
             "unit": "收益率",
-            "previous": "4.94",
+            "previous": "4.93",
             "current": "4.93",
-            "delta": "-0.01",
-            "direction": "down",
-            "tone": "positive"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         }
     ],
     "watchlist_triggers": [
@@ -188,6 +188,108 @@
         ]
     },
     "sector_heatmap": [
+        {
+            "symbol": "HACK",
+            "name": "网络安全",
+            "full_name": "Cybersecurity",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "PANW",
+                    "name": "Palo Alto Networks"
+                },
+                {
+                    "symbol": "CRWD",
+                    "name": "CrowdStrike"
+                },
+                {
+                    "symbol": "FTNT",
+                    "name": "Fortinet"
+                },
+                {
+                    "symbol": "ZS",
+                    "name": "Zscaler"
+                },
+                {
+                    "symbol": "OKTA",
+                    "name": "Okta"
+                },
+                {
+                    "symbol": "GEN",
+                    "name": "Gen Digital"
+                },
+                {
+                    "symbol": "CHKP",
+                    "name": "Check Point"
+                },
+                {
+                    "symbol": "CYBR",
+                    "name": "CyberArk"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "135.93",
+            "change": "+1.45%",
+            "change_pct": 1.45,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.43)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.347
+        },
+        {
+            "symbol": "IGV",
+            "name": "软件",
+            "full_name": "Software",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "MSFT",
+                    "name": "Microsoft"
+                },
+                {
+                    "symbol": "CRM",
+                    "name": "Salesforce"
+                },
+                {
+                    "symbol": "ORCL",
+                    "name": "Oracle"
+                },
+                {
+                    "symbol": "ADBE",
+                    "name": "Adobe"
+                },
+                {
+                    "symbol": "NOW",
+                    "name": "ServiceNow"
+                },
+                {
+                    "symbol": "INTU",
+                    "name": "Intuit"
+                },
+                {
+                    "symbol": "PANW",
+                    "name": "Palo Alto Networks"
+                },
+                {
+                    "symbol": "CRWD",
+                    "name": "CrowdStrike"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "97.73",
+            "change": "+1.23%",
+            "change_pct": 1.23,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.39)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.294
+        },
         {
             "symbol": "XLC",
             "name": "通信服务",
@@ -624,57 +726,6 @@
             "heatmap_intensity": 0.512
         },
         {
-            "symbol": "HACK",
-            "name": "网络安全",
-            "full_name": "Cybersecurity",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "PANW",
-                    "name": "Palo Alto Networks"
-                },
-                {
-                    "symbol": "CRWD",
-                    "name": "CrowdStrike"
-                },
-                {
-                    "symbol": "FTNT",
-                    "name": "Fortinet"
-                },
-                {
-                    "symbol": "ZS",
-                    "name": "Zscaler"
-                },
-                {
-                    "symbol": "OKTA",
-                    "name": "Okta"
-                },
-                {
-                    "symbol": "GEN",
-                    "name": "Gen Digital"
-                },
-                {
-                    "symbol": "CHKP",
-                    "name": "Check Point"
-                },
-                {
-                    "symbol": "CYBR",
-                    "name": "CyberArk"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "135.93",
-            "change": "-2.81%",
-            "change_pct": -2.81,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.66)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.672
-        },
-        {
             "symbol": "IYT",
             "name": "运输",
             "full_name": "Transportation",
@@ -724,57 +775,6 @@
             "heatmap_color": "rgba(220, 38, 38, 0.74)",
             "heatmap_text_color": "#ffffff",
             "heatmap_intensity": 0.778
-        },
-        {
-            "symbol": "IGV",
-            "name": "软件",
-            "full_name": "Software",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "MSFT",
-                    "name": "Microsoft"
-                },
-                {
-                    "symbol": "CRM",
-                    "name": "Salesforce"
-                },
-                {
-                    "symbol": "ORCL",
-                    "name": "Oracle"
-                },
-                {
-                    "symbol": "ADBE",
-                    "name": "Adobe"
-                },
-                {
-                    "symbol": "NOW",
-                    "name": "ServiceNow"
-                },
-                {
-                    "symbol": "INTU",
-                    "name": "Intuit"
-                },
-                {
-                    "symbol": "PANW",
-                    "name": "Palo Alto Networks"
-                },
-                {
-                    "symbol": "CRWD",
-                    "name": "CrowdStrike"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "97.73",
-            "change": "-3.71%",
-            "change_pct": -3.71,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.82)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.888
         },
         {
             "symbol": "XHB",
@@ -1096,7 +1096,7 @@
                 "name": "情绪/VIX",
                 "score": 0.5,
                 "max": 2.0,
-                "detail": "VIX 27.1，恐惧贪婪 24。"
+                "detail": "VIX 26.0，恐惧贪婪 24。"
             },
             {
                 "name": "信用环境",
@@ -1108,7 +1108,7 @@
                 "name": "利率美元",
                 "score": 0.8,
                 "max": 1.5,
-                "detail": "TNX 4.93%，DXY -0.52%。"
+                "detail": "TNX 4.93%，DXY -0.54%。"
             },
             {
                 "name": "市场宽度",
@@ -1145,7 +1145,7 @@
             {
                 "group": "板块/行业轮动",
                 "stance": "轮动观察",
-                "detail": "板块：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；行业：半导体(SMH) +0.36%、生物科技(XBI) +0.29%、区域银行(KRE) +0.17%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
+                "detail": "板块：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；行业：网络安全(HACK) +1.45%、软件(IGV) +1.23%、半导体(SMH) +0.36%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
             },
             {
                 "group": "风险触发",
@@ -1165,7 +1165,7 @@
             },
             {
                 "title": "进攻配置",
-                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；细分行业重点观察 半导体(SMH) +0.36%、生物科技(XBI) +0.29%、区域银行(KRE) +0.17%；风格上参考 小盘(IWM) +0.09%、低波动(USMV) -1.95%、价值(IWD) -2.65%。"
+                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；细分行业重点观察 网络安全(HACK) +1.45%、软件(IGV) +1.23%、半导体(SMH) +0.36%；风格上参考 小盘(IWM) +0.09%、低波动(USMV) -1.95%、价值(IWD) -2.65%。"
             },
             {
                 "title": "防御配置",
@@ -1352,10 +1352,10 @@
     ],
     "strategies": [
         "📊 大盘走势：今日收跌 2.91%，五日跌 3.9%，月内跌 7.5%，三周期空头排列，趋势性下行压力较大，应控制仓位。",
-        "😰 情绪研判（VIX + F&G）：VIX 27.1，市场进入高恐慌区间。历史数据显示，VIX 25-35 区间往往对应阶段性底部附近，此时反向布局的胜率显著提升。 五日累计上升 21.8%，恐慌情绪持续累积，建议分批而非一次性建仓。 恐惧贪婪指数极低至 24（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
+        "😰 情绪研判（VIX + F&G）：VIX 26.0，市场进入高恐慌区间。历史数据显示，VIX 25-35 区间往往对应阶段性底部附近，此时反向布局的胜率显著提升。 近五日 VIX 变动 +17.2%，情绪整体稳定。 恐惧贪婪指数极低至 24（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
         "💧 信用市场（中性）：高收益债 HYG（-0.04%）/ JNK（+0.01%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 1.3%，信用环境持续收紧，需保持谨慎。",
         "🏦 利率环境（TNX 4.929%）：十年期美债收益率高企于 4.929%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期下跌 1.9%，月内 近期下跌 1.1%，利率处于区间震荡状态。",
-        "🥇 跨资产信号（黄金 + 美元）：今日黄金上涨 2.09% 而股市下跌，经典的'避险流入'结构。资金正在离开风险资产寻求安全港，市场对宏观不确定性的担忧在升温。 月内黄金跌 6.3%，持续下跌显示风险偏好的中期修复。 美元走弱（DXY -0.52%），有利于大宗商品、黄金以及新兴市场资产，同时利好美国跨国公司的海外收入换算。 月内美元走强 2.1%，美元震荡，跨资产影响有限。",
+        "🥇 跨资产信号（黄金 + 美元）：今日黄金上涨 2.10% 而股市下跌，经典的'避险流入'结构。资金正在离开风险资产寻求安全港，市场对宏观不确定性的担忧在升温。 月内黄金跌 6.3%，持续下跌显示风险偏好的中期修复。 美元走弱（DXY -0.54%），有利于大宗商品、黄金以及新兴市场资产，同时利好美国跨国公司的海外收入换算。 月内美元走强 2.1%，美元震荡，跨资产影响有限。",
         "🔴 综合研判（评分 2.0/10 · 强烈偏空）：综合评分 2.0/10，市场处于明显的风险释放阶段，多个预警信号同时亮起。历史上相似的信号组合往往对应较大幅度的下跌过程。 操作建议：清仓或接近清仓，全部转为现金或短期美债。极端恐慌阶段不排除出现情绪性超跌——若 VIX 短期内冲高至 40 以上后快速回落，且信用市场企稳，可以小仓（5-10%）试探性做多，并严格设定止损。保护现有资产比追求潜在收益更重要。"
     ],
     "charts": {
@@ -2759,7 +2759,47 @@
                 },
                 {
                     "t": "04:40",
-                    "v": 27.06
+                    "v": 27.09
+                },
+                {
+                    "t": "04:45",
+                    "v": 26.94
+                },
+                {
+                    "t": "04:50",
+                    "v": 26.77
+                },
+                {
+                    "t": "04:55",
+                    "v": 26.79
+                },
+                {
+                    "t": "05:00",
+                    "v": 26.9
+                },
+                {
+                    "t": "05:05",
+                    "v": 26.72
+                },
+                {
+                    "t": "05:10",
+                    "v": 26.47
+                },
+                {
+                    "t": "05:15",
+                    "v": 26.25
+                },
+                {
+                    "t": "05:20",
+                    "v": 25.94
+                },
+                {
+                    "t": "05:25",
+                    "v": 26.0
+                },
+                {
+                    "t": "05:30",
+                    "v": 26.03
                 }
             ],
             "5d": [
@@ -3209,7 +3249,15 @@
                 },
                 {
                     "t": "12/11 04:30",
-                    "v": 27.06
+                    "v": 26.79
+                },
+                {
+                    "t": "12/11 05:00",
+                    "v": 26.0
+                },
+                {
+                    "t": "12/11 05:30",
+                    "v": 26.03
                 }
             ],
             "1mo": [
@@ -3303,7 +3351,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 27.06
+                    "v": 26.03
                 }
             ]
         },
@@ -5563,7 +5611,47 @@
                 },
                 {
                     "t": "04:45",
-                    "v": 3749.1001
+                    "v": 3753.6001
+                },
+                {
+                    "t": "04:50",
+                    "v": 3751.8999
+                },
+                {
+                    "t": "04:55",
+                    "v": 3752.3999
+                },
+                {
+                    "t": "05:00",
+                    "v": 3754.8
+                },
+                {
+                    "t": "05:05",
+                    "v": 3753.6001
+                },
+                {
+                    "t": "05:10",
+                    "v": 3748.5
+                },
+                {
+                    "t": "05:15",
+                    "v": 3743.3999
+                },
+                {
+                    "t": "05:20",
+                    "v": 3743.3999
+                },
+                {
+                    "t": "05:25",
+                    "v": 3744.2
+                },
+                {
+                    "t": "05:30",
+                    "v": 3750.2
+                },
+                {
+                    "t": "05:35",
+                    "v": 3749.7
                 }
             ],
             "5d": [
@@ -6341,7 +6429,15 @@
                 },
                 {
                     "t": "12/11 04:30",
-                    "v": 3749.1001
+                    "v": 3752.3999
+                },
+                {
+                    "t": "12/11 05:00",
+                    "v": 3744.2
+                },
+                {
+                    "t": "12/11 05:30",
+                    "v": 3749.7
                 }
             ],
             "1mo": [
@@ -6431,7 +6527,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 3749.1001
+                    "v": 3749.7
                 }
             ]
         },
@@ -6667,7 +6763,47 @@
                 },
                 {
                     "t": "04:45",
-                    "v": 105.085
+                    "v": 105.081
+                },
+                {
+                    "t": "04:50",
+                    "v": 105.088
+                },
+                {
+                    "t": "04:55",
+                    "v": 105.058
+                },
+                {
+                    "t": "05:00",
+                    "v": 105.005
+                },
+                {
+                    "t": "05:05",
+                    "v": 104.986
+                },
+                {
+                    "t": "05:10",
+                    "v": 105.041
+                },
+                {
+                    "t": "05:15",
+                    "v": 105.064
+                },
+                {
+                    "t": "05:20",
+                    "v": 105.097
+                },
+                {
+                    "t": "05:25",
+                    "v": 105.098
+                },
+                {
+                    "t": "05:30",
+                    "v": 105.078
+                },
+                {
+                    "t": "05:35",
+                    "v": 105.07
                 }
             ],
             "5d": [
@@ -7445,7 +7581,15 @@
                 },
                 {
                     "t": "12/11 04:30",
-                    "v": 105.085
+                    "v": 105.058
+                },
+                {
+                    "t": "12/11 05:00",
+                    "v": 105.098
+                },
+                {
+                    "t": "12/11 05:30",
+                    "v": 105.07
                 }
             ],
             "1mo": [
@@ -7535,7 +7679,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 105.083
+                    "v": 105.07
                 }
             ]
         }
