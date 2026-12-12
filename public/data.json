@@ -1,78 +1,78 @@
 {
-    "date": "2026年12月10日 16:00 ET",
-    "date_iso": "2026-12-10",
-    "SP500_price": "7046.57",
-    "SP500_change": "-2.91",
-    "NASDAQ_price": "23334.34",
-    "NASDAQ_change": "-3.03",
-    "VIX_price": "25.81",
-    "VIX_change": "-1.68",
+    "date": "2026年12月11日 16:00 ET",
+    "date_iso": "2026-12-11",
+    "SP500_price": "7066.17",
+    "SP500_change": "0.29",
+    "NASDAQ_price": "23587.96",
+    "NASDAQ_change": "1.06",
+    "VIX_price": "23.25",
+    "VIX_change": "-11.43",
     "VIX_Status": "恐惧上升",
     "VIX_Tip": "加大定投，分批建仓",
     "FG_Score": "24",
     "FG_Status": "extreme fear",
-    "HYG_price": "75.95",
-    "HYG_change": "-0.04",
-    "JNK_price": "90.92",
-    "JNK_change": "0.01",
-    "TNX_price": "4.929%",
-    "TNX_change": "-0.16",
-    "GOLD_price": "3756.10",
-    "GOLD_change": "2.28",
-    "DXY_price": "105.13",
-    "DXY_change": "-0.48",
+    "HYG_price": "76.12",
+    "HYG_change": "0.15",
+    "JNK_price": "91.11",
+    "JNK_change": "0.22",
+    "TNX_price": "4.883%",
+    "TNX_change": "-0.93",
+    "GOLD_price": "3743.70",
+    "GOLD_change": "1.94",
+    "DXY_price": "105.51",
+    "DXY_change": "-0.12",
     "decision_summary": {
-        "headline": "风险释放中，现金和防守优先",
-        "score": "2.0",
-        "bias": "强烈偏空",
-        "allocation": "现金为主",
-        "primary_driver": "暂无明显单一驱动，等待更多确认",
-        "primary_risk": "标普当日回落 -2.91%；VIX 25.8 上破 20，恐慌升温",
+        "headline": "震荡观察，等待趋势和信用信号共振",
+        "score": "5.0",
+        "bias": "中性震荡",
+        "allocation": "3-4成",
+        "primary_driver": "标普当日收涨 +0.29%；高收益债同步企稳，信用环境尚可",
+        "primary_risk": "VIX 23.2 上破 20，恐慌升温；十年期美债 4.88% 高于 4.7%，估值压力较大",
         "logic_breakdown": [
-            "指数：标普 -2.91%、纳指 -3.03%，宽基与成长接近。",
-            "波动率：VIX 25.8，高于 20，波动风险需要提高警惕。",
-            "信用：HYG/JNK 平均 -0.01%，信用环境暂未恶化。",
-            "利率：十年期美债 4.93%，仍在中高位，对成长估值有压制。",
-            "美元/黄金：美元 -0.48%、黄金 +2.28%，用于观察避险与宏观压力是否升温。"
+            "指数：标普 +0.29%、纳指 +1.06%，成长相对占优。",
+            "波动率：VIX 23.2，高于 20，波动风险需要提高警惕。",
+            "信用：HYG/JNK 平均 +0.18%，信用环境暂未恶化。",
+            "利率：十年期美债 4.88%，仍在中高位，对成长估值有压制。",
+            "美元/黄金：美元 -0.12%、黄金 +1.94%，用于观察避险与宏观压力是否升温。"
         ],
         "risk_summary": {
-            "level": "高",
-            "summary": "当前触发 4 项观察阈值；主要关注 VIX 上破 20、TNX 上破 4.7%、大盘指数同步走弱。",
+            "level": "偏高",
+            "summary": "当前触发 3 项观察阈值；主要关注 VIX 上破 20、TNX 上破 4.7%、黄金避险走强。",
             "action": "若 VIX 上破 20 且信用债同步走弱，优先降低追高和高杠杆；若风险未扩散，可保持分批执行。"
         },
         "rotation_summary": {
             "sector_leaders": [
                 {
-                    "symbol": "XLC",
-                    "name": "通信服务",
-                    "change": "+0.44%"
-                },
-                {
                     "symbol": "XLK",
                     "name": "科技",
-                    "change": "+0.33%"
+                    "change": "+1.85%"
+                },
+                {
+                    "symbol": "XLC",
+                    "name": "通信服务",
+                    "change": "+1.77%"
                 },
                 {
                     "symbol": "XLY",
                     "name": "可选消费",
-                    "change": "+0.26%"
+                    "change": "+1.06%"
                 }
             ],
             "industry_leaders": [
                 {
-                    "symbol": "HACK",
-                    "name": "网络安全",
-                    "change": "+1.45%"
-                },
-                {
-                    "symbol": "IGV",
-                    "name": "软件",
-                    "change": "+1.23%"
-                },
-                {
                     "symbol": "SMH",
                     "name": "半导体",
-                    "change": "+0.36%"
+                    "change": "+3.86%"
+                },
+                {
+                    "symbol": "TAN",
+                    "name": "太阳能",
+                    "change": "+1.61%"
+                },
+                {
+                    "symbol": "IYT",
+                    "name": "运输",
+                    "change": "+1.59%"
                 }
             ],
             "interpretation": "强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
@@ -85,38 +85,38 @@
             "美元和黄金是否同步走强，若同步走强需警惕避险升温。"
         ]
     },
-    "score": "2.0",
-    "bias": "强烈偏空",
-    "bias_icon": "🔴",
-    "action_plan": "操作建议：清仓或接近清仓，全部转为现金或短期美债。极端恐慌阶段不排除出现情绪性超跌——若 VIX 短期内冲高至 40 以上后快速回落，且信用市场企稳，可以小仓（5-10%）试探性做多，并严格设定止损。保护现有资产比追求潜在收益更重要。",
+    "score": "5.0",
+    "bias": "中性震荡",
+    "bias_icon": "⚪",
+    "action_plan": "操作建议：维持三至四成防御性仓位，以现金和短债为主。等待明确的方向性突破信号再行动——具体而言，若标普500站稳近期高点且 VIX 持续回落，则加仓；若信用利差走阔且大盘破位下行，则进一步减仓。当前不宜新建大仓位。",
     "daily_changes": [
         {
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
             "previous": "7046.57",
-            "current": "7046.57",
-            "delta": "+0.00",
-            "direction": "flat",
-            "tone": "neutral"
+            "current": "7066.17",
+            "delta": "+19.60",
+            "direction": "up",
+            "tone": "positive"
         },
         {
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
             "previous": "23334.34",
-            "current": "23334.34",
-            "delta": "+0.00",
-            "direction": "flat",
-            "tone": "neutral"
+            "current": "23587.96",
+            "delta": "+253.62",
+            "direction": "up",
+            "tone": "positive"
         },
         {
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "26.04",
-            "current": "25.81",
-            "delta": "-0.23",
+            "previous": "25.81",
+            "current": "23.25",
+            "delta": "-2.56",
             "direction": "down",
             "tone": "positive"
         },
@@ -135,10 +135,10 @@
             "label": "十年期美债",
             "unit": "收益率",
             "previous": "4.93",
-            "current": "4.93",
-            "delta": "+0.00",
-            "direction": "flat",
-            "tone": "neutral"
+            "current": "4.88",
+            "delta": "-0.05",
+            "direction": "down",
+            "tone": "positive"
         }
     ],
     "watchlist_triggers": [
@@ -164,7 +164,7 @@
         },
         {
             "label": "大盘指数同步走弱",
-            "active": true,
+            "active": false,
             "detail": "标普与纳指同时回落，说明风险偏好从局部扩散到大盘层面。"
         },
         {
@@ -179,135 +179,15 @@
         }
     ],
     "sector_rotation": {
-        "leadership": "科技与大盘表现接近",
-        "growth_gap": "-0.12%",
-        "credit_tone": "信用环境偏谨慎",
+        "leadership": "成长/科技相对占优",
+        "growth_gap": "+0.77%",
+        "credit_tone": "信用环境支撑风险资产",
         "notes": [
-            "纳指相对标普：-0.12%",
-            "高收益债平均表现：-0.01%"
+            "纳指相对标普：+0.77%",
+            "高收益债平均表现：+0.18%"
         ]
     },
     "sector_heatmap": [
-        {
-            "symbol": "HACK",
-            "name": "网络安全",
-            "full_name": "Cybersecurity",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "PANW",
-                    "name": "Palo Alto Networks"
-                },
-                {
-                    "symbol": "CRWD",
-                    "name": "CrowdStrike"
-                },
-                {
-                    "symbol": "FTNT",
-                    "name": "Fortinet"
-                },
-                {
-                    "symbol": "ZS",
-                    "name": "Zscaler"
-                },
-                {
-                    "symbol": "OKTA",
-                    "name": "Okta"
-                },
-                {
-                    "symbol": "GEN",
-                    "name": "Gen Digital"
-                },
-                {
-                    "symbol": "CHKP",
-                    "name": "Check Point"
-                },
-                {
-                    "symbol": "CYBR",
-                    "name": "CyberArk"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "135.93",
-            "change": "+1.45%",
-            "change_pct": 1.45,
-            "tone": "strong_up",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.43)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.347
-        },
-        {
-            "symbol": "IGV",
-            "name": "软件",
-            "full_name": "Software",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "MSFT",
-                    "name": "Microsoft"
-                },
-                {
-                    "symbol": "CRM",
-                    "name": "Salesforce"
-                },
-                {
-                    "symbol": "ORCL",
-                    "name": "Oracle"
-                },
-                {
-                    "symbol": "ADBE",
-                    "name": "Adobe"
-                },
-                {
-                    "symbol": "NOW",
-                    "name": "ServiceNow"
-                },
-                {
-                    "symbol": "INTU",
-                    "name": "Intuit"
-                },
-                {
-                    "symbol": "PANW",
-                    "name": "Palo Alto Networks"
-                },
-                {
-                    "symbol": "CRWD",
-                    "name": "CrowdStrike"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "97.73",
-            "change": "+1.23%",
-            "change_pct": 1.23,
-            "tone": "strong_up",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.39)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.294
-        },
-        {
-            "symbol": "XLC",
-            "name": "通信服务",
-            "full_name": "Communication Services",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "109.53",
-            "change": "+0.44%",
-            "change_pct": 0.44,
-            "tone": "up",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.26)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.107
-        },
         {
             "symbol": "SMH",
             "name": "半导体",
@@ -350,14 +230,14 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "413.49",
-            "change": "+0.36%",
-            "change_pct": 0.36,
-            "tone": "up",
+            "price": "427.03",
+            "change": "+3.86%",
+            "change_pct": 3.86,
+            "tone": "strong_up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.24)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.086
+            "heatmap_color": "rgba(22, 163, 74, 0.90)",
+            "heatmap_text_color": "#ffffff",
+            "heatmap_intensity": 1.0
         },
         {
             "symbol": "XLK",
@@ -368,533 +248,32 @@
             "holdings": [],
             "holding_scope": "none",
             "holding_note": "",
-            "price": "154.20",
-            "change": "+0.33%",
-            "change_pct": 0.33,
-            "tone": "up",
+            "price": "156.07",
+            "change": "+1.85%",
+            "change_pct": 1.85,
+            "tone": "strong_up",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.24)",
+            "heatmap_color": "rgba(22, 163, 74, 0.46)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.08
+            "heatmap_intensity": 0.384
         },
         {
-            "symbol": "XBI",
-            "name": "生物科技",
-            "full_name": "Biotech",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "VRTX",
-                    "name": "Vertex"
-                },
-                {
-                    "symbol": "REGN",
-                    "name": "Regeneron"
-                },
-                {
-                    "symbol": "MRNA",
-                    "name": "Moderna"
-                },
-                {
-                    "symbol": "BIIB",
-                    "name": "Biogen"
-                },
-                {
-                    "symbol": "GILD",
-                    "name": "Gilead"
-                },
-                {
-                    "symbol": "ALNY",
-                    "name": "Alnylam"
-                },
-                {
-                    "symbol": "INCY",
-                    "name": "Incyte"
-                },
-                {
-                    "symbol": "EXEL",
-                    "name": "Exelixis"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "156.48",
-            "change": "+0.29%",
-            "change_pct": 0.29,
-            "tone": "up",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.23)",
+            "symbol": "XLC",
+            "name": "通信服务",
+            "full_name": "Communication Services",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "110.98",
+            "change": "+1.77%",
+            "change_pct": 1.77,
+            "tone": "strong_up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.44)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.069
-        },
-        {
-            "symbol": "XLY",
-            "name": "可选消费",
-            "full_name": "Consumer Discretionary",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "114.36",
-            "change": "+0.26%",
-            "change_pct": 0.26,
-            "tone": "up",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.23)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.063
-        },
-        {
-            "symbol": "KRE",
-            "name": "区域银行",
-            "full_name": "Regional Banks",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "HBAN",
-                    "name": "Huntington Bancshares"
-                },
-                {
-                    "symbol": "RF",
-                    "name": "Regions Financial"
-                },
-                {
-                    "symbol": "CFG",
-                    "name": "Citizens Financial"
-                },
-                {
-                    "symbol": "KEY",
-                    "name": "KeyCorp"
-                },
-                {
-                    "symbol": "FITB",
-                    "name": "Fifth Third Bancorp"
-                },
-                {
-                    "symbol": "MTB",
-                    "name": "M&T Bank"
-                },
-                {
-                    "symbol": "ZION",
-                    "name": "Zions Bancorp"
-                },
-                {
-                    "symbol": "WAL",
-                    "name": "Western Alliance"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "63.75",
-            "change": "+0.17%",
-            "change_pct": 0.17,
-            "tone": "flat",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.21)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.041
-        },
-        {
-            "symbol": "XLP",
-            "name": "必需消费",
-            "full_name": "Consumer Staples",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "89.91",
-            "change": "+0.12%",
-            "change_pct": 0.12,
-            "tone": "flat",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(22, 163, 74, 0.20)",
-            "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.029
-        },
-        {
-            "symbol": "XLE",
-            "name": "能源",
-            "full_name": "Energy",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "61.79",
-            "change": "-0.08%",
-            "change_pct": -0.08,
-            "tone": "flat",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.19)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.019
-        },
-        {
-            "symbol": "XLU",
-            "name": "公用事业",
-            "full_name": "Utilities",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "42.88",
-            "change": "-0.14%",
-            "change_pct": -0.14,
-            "tone": "flat",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.20)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.034
-        },
-        {
-            "symbol": "XLF",
-            "name": "金融",
-            "full_name": "Financials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "54.67",
-            "change": "-0.16%",
-            "change_pct": -0.16,
-            "tone": "flat",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.21)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.039
-        },
-        {
-            "symbol": "XLV",
-            "name": "医疗保健",
-            "full_name": "Health Care",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "179.64",
-            "change": "-0.17%",
-            "change_pct": -0.17,
-            "tone": "flat",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.21)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.041
-        },
-        {
-            "symbol": "XLI",
-            "name": "工业",
-            "full_name": "Industrials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "162.46",
-            "change": "-0.31%",
-            "change_pct": -0.31,
-            "tone": "down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.23)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.075
-        },
-        {
-            "symbol": "XRT",
-            "name": "零售",
-            "full_name": "Retail",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "ANF",
-                    "name": "Abercrombie & Fitch"
-                },
-                {
-                    "symbol": "GPS",
-                    "name": "Gap"
-                },
-                {
-                    "symbol": "COST",
-                    "name": "Costco"
-                },
-                {
-                    "symbol": "WMT",
-                    "name": "Walmart"
-                },
-                {
-                    "symbol": "TGT",
-                    "name": "Target"
-                },
-                {
-                    "symbol": "TJX",
-                    "name": "TJX"
-                },
-                {
-                    "symbol": "HD",
-                    "name": "Home Depot"
-                },
-                {
-                    "symbol": "LOW",
-                    "name": "Lowe’s"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "85.13",
-            "change": "-0.93%",
-            "change_pct": -0.93,
-            "tone": "down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.34)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.222
-        },
-        {
-            "symbol": "XLRE",
-            "name": "房地产",
-            "full_name": "Real Estate",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "43.37",
-            "change": "-1.97%",
-            "change_pct": -1.97,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.53)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.479
-        },
-        {
-            "symbol": "ITA",
-            "name": "航空航天防务",
-            "full_name": "Aerospace & Defense",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "GE",
-                    "name": "GE Aerospace"
-                },
-                {
-                    "symbol": "RTX",
-                    "name": "RTX"
-                },
-                {
-                    "symbol": "LMT",
-                    "name": "Lockheed Martin"
-                },
-                {
-                    "symbol": "NOC",
-                    "name": "Northrop Grumman"
-                },
-                {
-                    "symbol": "GD",
-                    "name": "General Dynamics"
-                },
-                {
-                    "symbol": "BA",
-                    "name": "Boeing"
-                },
-                {
-                    "symbol": "TDG",
-                    "name": "TransDigm"
-                },
-                {
-                    "symbol": "HWM",
-                    "name": "Howmet Aerospace"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "72.42",
-            "change": "-2.14%",
-            "change_pct": -2.14,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.55)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.512
-        },
-        {
-            "symbol": "IYT",
-            "name": "运输",
-            "full_name": "Transportation",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "UBER",
-                    "name": "Uber"
-                },
-                {
-                    "symbol": "UNP",
-                    "name": "Union Pacific"
-                },
-                {
-                    "symbol": "UPS",
-                    "name": "UPS"
-                },
-                {
-                    "symbol": "FDX",
-                    "name": "FedEx"
-                },
-                {
-                    "symbol": "CSX",
-                    "name": "CSX"
-                },
-                {
-                    "symbol": "NSC",
-                    "name": "Norfolk Southern"
-                },
-                {
-                    "symbol": "DAL",
-                    "name": "Delta Air Lines"
-                },
-                {
-                    "symbol": "LUV",
-                    "name": "Southwest Airlines"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "78.58",
-            "change": "-3.25%",
-            "change_pct": -3.25,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.74)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.778
-        },
-        {
-            "symbol": "XHB",
-            "name": "住宅建筑",
-            "full_name": "Homebuilders",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "DHI",
-                    "name": "D.R. Horton"
-                },
-                {
-                    "symbol": "LEN",
-                    "name": "Lennar"
-                },
-                {
-                    "symbol": "PHM",
-                    "name": "PulteGroup"
-                },
-                {
-                    "symbol": "NVR",
-                    "name": "NVR"
-                },
-                {
-                    "symbol": "TOL",
-                    "name": "Toll Brothers"
-                },
-                {
-                    "symbol": "HD",
-                    "name": "Home Depot"
-                },
-                {
-                    "symbol": "LOW",
-                    "name": "Lowe’s"
-                },
-                {
-                    "symbol": "BLD",
-                    "name": "TopBuild"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "99.78",
-            "change": "-3.78%",
-            "change_pct": -3.78,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.83)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.904
-        },
-        {
-            "symbol": "SKYY",
-            "name": "云计算",
-            "full_name": "Cloud Computing",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "MSFT",
-                    "name": "Microsoft"
-                },
-                {
-                    "symbol": "ORCL",
-                    "name": "Oracle"
-                },
-                {
-                    "symbol": "AMZN",
-                    "name": "Amazon"
-                },
-                {
-                    "symbol": "GOOGL",
-                    "name": "Alphabet"
-                },
-                {
-                    "symbol": "IBM",
-                    "name": "IBM"
-                },
-                {
-                    "symbol": "SNOW",
-                    "name": "Snowflake"
-                },
-                {
-                    "symbol": "NET",
-                    "name": "Cloudflare"
-                },
-                {
-                    "symbol": "DDOG",
-                    "name": "Datadog"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "148.39",
-            "change": "-3.92%",
-            "change_pct": -3.92,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.86)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.938
-        },
-        {
-            "symbol": "XLB",
-            "name": "材料",
-            "full_name": "Materials",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "49.75",
-            "change": "-4.11%",
-            "change_pct": -4.11,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.90)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 1.0
+            "heatmap_intensity": 0.367
         },
         {
             "symbol": "TAN",
@@ -938,244 +317,869 @@
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "36.18",
-            "change": "-4.18%",
-            "change_pct": -4.18,
+            "price": "36.58",
+            "change": "+1.61%",
+            "change_pct": 1.61,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.48)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.417
+        },
+        {
+            "symbol": "IYT",
+            "name": "运输",
+            "full_name": "Transportation",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "UBER",
+                    "name": "Uber"
+                },
+                {
+                    "symbol": "UNP",
+                    "name": "Union Pacific"
+                },
+                {
+                    "symbol": "UPS",
+                    "name": "UPS"
+                },
+                {
+                    "symbol": "FDX",
+                    "name": "FedEx"
+                },
+                {
+                    "symbol": "CSX",
+                    "name": "CSX"
+                },
+                {
+                    "symbol": "NSC",
+                    "name": "Norfolk Southern"
+                },
+                {
+                    "symbol": "DAL",
+                    "name": "Delta Air Lines"
+                },
+                {
+                    "symbol": "LUV",
+                    "name": "Southwest Airlines"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "79.83",
+            "change": "+1.59%",
+            "change_pct": 1.59,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.48)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.412
+        },
+        {
+            "symbol": "ITA",
+            "name": "航空航天防务",
+            "full_name": "Aerospace & Defense",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "GE",
+                    "name": "GE Aerospace"
+                },
+                {
+                    "symbol": "RTX",
+                    "name": "RTX"
+                },
+                {
+                    "symbol": "LMT",
+                    "name": "Lockheed Martin"
+                },
+                {
+                    "symbol": "NOC",
+                    "name": "Northrop Grumman"
+                },
+                {
+                    "symbol": "GD",
+                    "name": "General Dynamics"
+                },
+                {
+                    "symbol": "BA",
+                    "name": "Boeing"
+                },
+                {
+                    "symbol": "TDG",
+                    "name": "TransDigm"
+                },
+                {
+                    "symbol": "HWM",
+                    "name": "Howmet Aerospace"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "73.34",
+            "change": "+1.27%",
+            "change_pct": 1.27,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.42)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.329
+        },
+        {
+            "symbol": "XRT",
+            "name": "零售",
+            "full_name": "Retail",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "ANF",
+                    "name": "Abercrombie & Fitch"
+                },
+                {
+                    "symbol": "GPS",
+                    "name": "Gap"
+                },
+                {
+                    "symbol": "COST",
+                    "name": "Costco"
+                },
+                {
+                    "symbol": "WMT",
+                    "name": "Walmart"
+                },
+                {
+                    "symbol": "TGT",
+                    "name": "Target"
+                },
+                {
+                    "symbol": "TJX",
+                    "name": "TJX"
+                },
+                {
+                    "symbol": "HD",
+                    "name": "Home Depot"
+                },
+                {
+                    "symbol": "LOW",
+                    "name": "Lowe’s"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "86.15",
+            "change": "+1.20%",
+            "change_pct": 1.2,
+            "tone": "strong_up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.40)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.311
+        },
+        {
+            "symbol": "XLY",
+            "name": "可选消费",
+            "full_name": "Consumer Discretionary",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "115.27",
+            "change": "+1.06%",
+            "change_pct": 1.06,
+            "tone": "strong_up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.34)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.22
+        },
+        {
+            "symbol": "XLI",
+            "name": "工业",
+            "full_name": "Industrials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "163.53",
+            "change": "+0.83%",
+            "change_pct": 0.83,
+            "tone": "up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.30)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.172
+        },
+        {
+            "symbol": "IGV",
+            "name": "软件",
+            "full_name": "Software",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "MSFT",
+                    "name": "Microsoft"
+                },
+                {
+                    "symbol": "CRM",
+                    "name": "Salesforce"
+                },
+                {
+                    "symbol": "ORCL",
+                    "name": "Oracle"
+                },
+                {
+                    "symbol": "ADBE",
+                    "name": "Adobe"
+                },
+                {
+                    "symbol": "NOW",
+                    "name": "ServiceNow"
+                },
+                {
+                    "symbol": "INTU",
+                    "name": "Intuit"
+                },
+                {
+                    "symbol": "PANW",
+                    "name": "Palo Alto Networks"
+                },
+                {
+                    "symbol": "CRWD",
+                    "name": "CrowdStrike"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "97.09",
+            "change": "+0.46%",
+            "change_pct": 0.46,
+            "tone": "up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.27)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.119
+        },
+        {
+            "symbol": "XLRE",
+            "name": "房地产",
+            "full_name": "Real Estate",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "43.57",
+            "change": "+0.44%",
+            "change_pct": 0.44,
+            "tone": "up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.25)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.091
+        },
+        {
+            "symbol": "HACK",
+            "name": "网络安全",
+            "full_name": "Cybersecurity",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "PANW",
+                    "name": "Palo Alto Networks"
+                },
+                {
+                    "symbol": "CRWD",
+                    "name": "CrowdStrike"
+                },
+                {
+                    "symbol": "FTNT",
+                    "name": "Fortinet"
+                },
+                {
+                    "symbol": "ZS",
+                    "name": "Zscaler"
+                },
+                {
+                    "symbol": "OKTA",
+                    "name": "Okta"
+                },
+                {
+                    "symbol": "GEN",
+                    "name": "Gen Digital"
+                },
+                {
+                    "symbol": "CHKP",
+                    "name": "Check Point"
+                },
+                {
+                    "symbol": "CYBR",
+                    "name": "CyberArk"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "135.53",
+            "change": "+0.39%",
+            "change_pct": 0.39,
+            "tone": "up",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.25)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.101
+        },
+        {
+            "symbol": "XBI",
+            "name": "生物科技",
+            "full_name": "Biotech",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "VRTX",
+                    "name": "Vertex"
+                },
+                {
+                    "symbol": "REGN",
+                    "name": "Regeneron"
+                },
+                {
+                    "symbol": "MRNA",
+                    "name": "Moderna"
+                },
+                {
+                    "symbol": "BIIB",
+                    "name": "Biogen"
+                },
+                {
+                    "symbol": "GILD",
+                    "name": "Gilead"
+                },
+                {
+                    "symbol": "ALNY",
+                    "name": "Alnylam"
+                },
+                {
+                    "symbol": "INCY",
+                    "name": "Incyte"
+                },
+                {
+                    "symbol": "EXEL",
+                    "name": "Exelixis"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "156.33",
+            "change": "+0.24%",
+            "change_pct": 0.24,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.22)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.062
+        },
+        {
+            "symbol": "XHB",
+            "name": "住宅建筑",
+            "full_name": "Homebuilders",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "DHI",
+                    "name": "D.R. Horton"
+                },
+                {
+                    "symbol": "LEN",
+                    "name": "Lennar"
+                },
+                {
+                    "symbol": "PHM",
+                    "name": "PulteGroup"
+                },
+                {
+                    "symbol": "NVR",
+                    "name": "NVR"
+                },
+                {
+                    "symbol": "TOL",
+                    "name": "Toll Brothers"
+                },
+                {
+                    "symbol": "HD",
+                    "name": "Home Depot"
+                },
+                {
+                    "symbol": "LOW",
+                    "name": "Lowe’s"
+                },
+                {
+                    "symbol": "BLD",
+                    "name": "TopBuild"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "100.66",
+            "change": "+0.24%",
+            "change_pct": 0.24,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(22, 163, 74, 0.22)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.062
+        },
+        {
+            "symbol": "XLB",
+            "name": "材料",
+            "full_name": "Materials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "49.86",
+            "change": "+0.22%",
+            "change_pct": 0.22,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.21)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.046
+        },
+        {
+            "symbol": "XLV",
+            "name": "医疗保健",
+            "full_name": "Health Care",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "179.46",
+            "change": "-0.04%",
+            "change_pct": -0.04,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.19)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.008
+        },
+        {
+            "symbol": "XLP",
+            "name": "必需消费",
+            "full_name": "Consumer Staples",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "89.28",
+            "change": "-0.69%",
+            "change_pct": -0.69,
+            "tone": "down",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.28)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.143
+        },
+        {
+            "symbol": "XLF",
+            "name": "金融",
+            "full_name": "Financials",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "54.31",
+            "change": "-0.79%",
+            "change_pct": -0.79,
+            "tone": "down",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.30)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.164
+        },
+        {
+            "symbol": "SKYY",
+            "name": "云计算",
+            "full_name": "Cloud Computing",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "MSFT",
+                    "name": "Microsoft"
+                },
+                {
+                    "symbol": "ORCL",
+                    "name": "Oracle"
+                },
+                {
+                    "symbol": "AMZN",
+                    "name": "Amazon"
+                },
+                {
+                    "symbol": "GOOGL",
+                    "name": "Alphabet"
+                },
+                {
+                    "symbol": "IBM",
+                    "name": "IBM"
+                },
+                {
+                    "symbol": "SNOW",
+                    "name": "Snowflake"
+                },
+                {
+                    "symbol": "NET",
+                    "name": "Cloudflare"
+                },
+                {
+                    "symbol": "DDOG",
+                    "name": "Datadog"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "145.82",
+            "change": "-1.73%",
+            "change_pct": -1.73,
             "tone": "strong_down",
             "heatmap_scale": "industry",
+            "heatmap_color": "rgba(220, 38, 38, 0.50)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.448
+        },
+        {
+            "symbol": "KRE",
+            "name": "区域银行",
+            "full_name": "Regional Banks",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "HBAN",
+                    "name": "Huntington Bancshares"
+                },
+                {
+                    "symbol": "RF",
+                    "name": "Regions Financial"
+                },
+                {
+                    "symbol": "CFG",
+                    "name": "Citizens Financial"
+                },
+                {
+                    "symbol": "KEY",
+                    "name": "KeyCorp"
+                },
+                {
+                    "symbol": "FITB",
+                    "name": "Fifth Third Bancorp"
+                },
+                {
+                    "symbol": "MTB",
+                    "name": "M&T Bank"
+                },
+                {
+                    "symbol": "ZION",
+                    "name": "Zions Bancorp"
+                },
+                {
+                    "symbol": "WAL",
+                    "name": "Western Alliance"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "62.54",
+            "change": "-1.76%",
+            "change_pct": -1.76,
+            "tone": "strong_down",
+            "heatmap_scale": "industry",
+            "heatmap_color": "rgba(220, 38, 38, 0.51)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.456
+        },
+        {
+            "symbol": "XLU",
+            "name": "公用事业",
+            "full_name": "Utilities",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "41.81",
+            "change": "-2.63%",
+            "change_pct": -2.63,
+            "tone": "strong_down",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.57)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.546
+        },
+        {
+            "symbol": "XLE",
+            "name": "能源",
+            "full_name": "Energy",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "58.82",
+            "change": "-4.82%",
+            "change_pct": -4.82,
+            "tone": "strong_down",
+            "heatmap_scale": "sector",
             "heatmap_color": "rgba(220, 38, 38, 0.90)",
             "heatmap_text_color": "#ffffff",
             "heatmap_intensity": 1.0
         }
     ],
     "market_breadth": {
-        "overall": "宽度中性",
+        "overall": "窄幅上涨",
         "items": [
             {
                 "label": "等权标普 vs 标普",
                 "symbols": "RSP/SPY",
-                "left_change": "-0.08%",
-                "right_change": "+0.10%",
-                "spread": "-0.18%",
-                "tone": "neutral",
-                "note": "差异不大，市场内部扩散程度中性。"
+                "left_change": "-0.24%",
+                "right_change": "+0.52%",
+                "spread": "-0.76%",
+                "tone": "negative",
+                "note": "市值加权跑赢，说明行情更集中在大市值权重。"
             },
             {
                 "label": "等权纳指 vs 纳指",
                 "symbols": "QQQE/QQQ",
-                "left_change": "-3.31%",
-                "right_change": "+0.39%",
-                "spread": "-3.70%",
+                "left_change": "+1.46%",
+                "right_change": "+1.92%",
+                "spread": "-0.46%",
                 "tone": "negative",
                 "note": "纳指上涨集中在少数大权重科技股。"
             },
             {
                 "label": "小盘股 vs 标普",
                 "symbols": "IWM/SPY",
-                "left_change": "+0.09%",
-                "right_change": "+0.10%",
-                "spread": "-0.01%",
-                "tone": "neutral",
-                "note": "差异不大，市场内部扩散程度中性。"
+                "left_change": "-0.14%",
+                "right_change": "+0.52%",
+                "spread": "-0.66%",
+                "tone": "negative",
+                "note": "小盘落后，资金仍偏向大盘核心资产。"
             }
         ],
-        "summary": "内部宽度信号混合，暂不能确认全面扩散。"
+        "summary": "上涨主要集中在大权重或少数主题，追高要更克制。"
     },
     "style_factors": {
         "items": [
             {
-                "symbol": "MTUM",
-                "name": "动量",
-                "change": "+0.10%",
-                "change_pct": 0.1,
-                "tone": "flat"
-            },
-            {
-                "symbol": "IWM",
-                "name": "小盘",
-                "change": "+0.09%",
-                "change_pct": 0.09,
-                "tone": "flat"
-            },
-            {
-                "symbol": "USMV",
-                "name": "低波动",
-                "change": "-1.95%",
-                "change_pct": -1.95,
-                "tone": "strong_down"
-            },
-            {
-                "symbol": "IWD",
-                "name": "价值",
-                "change": "-2.65%",
-                "change_pct": -2.65,
-                "tone": "strong_down"
-            },
-            {
-                "symbol": "VYM",
-                "name": "高股息",
-                "change": "-2.71%",
-                "change_pct": -2.71,
-                "tone": "strong_down"
+                "symbol": "IWF",
+                "name": "成长",
+                "change": "+1.17%",
+                "change_pct": 1.17,
+                "tone": "strong_up"
             },
             {
                 "symbol": "QUAL",
                 "name": "质量",
-                "change": "-3.18%",
-                "change_pct": -3.18,
-                "tone": "strong_down"
-            },
-            {
-                "symbol": "IWF",
-                "name": "成长",
-                "change": "-3.99%",
-                "change_pct": -3.99,
-                "tone": "strong_down"
-            }
-        ],
-        "leaders": [
-            {
-                "symbol": "MTUM",
-                "name": "动量",
-                "change": "+0.10%",
-                "change_pct": 0.1,
-                "tone": "flat"
+                "change": "+0.69%",
+                "change_pct": 0.69,
+                "tone": "up"
             },
             {
                 "symbol": "IWM",
                 "name": "小盘",
-                "change": "+0.09%",
-                "change_pct": 0.09,
+                "change": "-0.14%",
+                "change_pct": -0.14,
                 "tone": "flat"
+            },
+            {
+                "symbol": "MTUM",
+                "name": "动量",
+                "change": "-0.15%",
+                "change_pct": -0.15,
+                "tone": "flat"
+            },
+            {
+                "symbol": "VYM",
+                "name": "高股息",
+                "change": "-0.37%",
+                "change_pct": -0.37,
+                "tone": "down"
             },
             {
                 "symbol": "USMV",
                 "name": "低波动",
-                "change": "-1.95%",
-                "change_pct": -1.95,
-                "tone": "strong_down"
+                "change": "-0.42%",
+                "change_pct": -0.42,
+                "tone": "down"
+            },
+            {
+                "symbol": "IWD",
+                "name": "价值",
+                "change": "-0.50%",
+                "change_pct": -0.5,
+                "tone": "down"
+            }
+        ],
+        "leaders": [
+            {
+                "symbol": "IWF",
+                "name": "成长",
+                "change": "+1.17%",
+                "change_pct": 1.17,
+                "tone": "strong_up"
+            },
+            {
+                "symbol": "QUAL",
+                "name": "质量",
+                "change": "+0.69%",
+                "change_pct": 0.69,
+                "tone": "up"
+            },
+            {
+                "symbol": "IWM",
+                "name": "小盘",
+                "change": "-0.14%",
+                "change_pct": -0.14,
+                "tone": "flat"
             }
         ],
         "leadership": "成长/动量占优",
         "interpretation": "资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
     },
     "trend_state": {
-        "overall": "空头趋势",
+        "overall": "震荡偏空",
         "items": [
             {
                 "key": "SP500",
                 "label": "标普500",
-                "state": "空头趋势",
-                "today": "-2.91%",
-                "five_day": "-3.94%",
-                "one_month": "-7.52%",
+                "state": "震荡偏空",
+                "today": "+0.29%",
+                "five_day": "-2.49%",
+                "one_month": "-6.93%",
                 "momentum": "decelerating"
             },
             {
                 "key": "NASDAQ",
                 "label": "纳斯达克",
-                "state": "空头趋势",
-                "today": "-3.03%",
-                "five_day": "-3.93%",
-                "one_month": "-8.37%",
+                "state": "震荡偏空",
+                "today": "+1.06%",
+                "five_day": "-1.21%",
+                "one_month": "-7.01%",
                 "momentum": "decelerating"
             }
         ],
         "summary": "指数趋势偏弱，优先控制回撤。"
     },
     "risk_score_breakdown": {
-        "total": 3.6,
+        "total": 4.6,
         "components": [
             {
                 "name": "大盘趋势",
-                "score": 0,
+                "score": 1.0,
                 "max": 2.5,
-                "detail": "趋势状态：空头趋势；标普 -2.91%、纳指 -3.03%。"
+                "detail": "趋势状态：震荡偏空；标普 +0.29%、纳指 +1.06%。"
             },
             {
                 "name": "情绪/VIX",
-                "score": 0.5,
+                "score": 1.0,
                 "max": 2.0,
-                "detail": "VIX 25.8，恐惧贪婪 24。"
+                "detail": "VIX 23.2，恐惧贪婪 24。"
             },
             {
                 "name": "信用环境",
                 "score": 1.5,
                 "max": 2.0,
-                "detail": "HYG/JNK 平均 -0.01%。"
+                "detail": "HYG/JNK 平均 +0.18%。"
             },
             {
                 "name": "利率美元",
                 "score": 0.8,
                 "max": 1.5,
-                "detail": "TNX 4.93%，DXY -0.48%。"
+                "detail": "TNX 4.88%，DXY -0.12%。"
             },
             {
                 "name": "市场宽度",
-                "score": 0.8,
+                "score": 0.3,
                 "max": 1.5,
-                "detail": "宽度判断：宽度中性。"
+                "detail": "宽度判断：窄幅上涨。"
             }
         ],
-        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 3.6/10。"
+        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 4.6/10。"
     },
     "strategy_guide": {
         "verdict": {
-            "bias": "强烈偏空",
-            "score": "2.0",
-            "allocation": "现金为主",
-            "summary": "清仓或接近清仓，全部转为现金或短期美债。极端恐慌阶段不排除出现情绪性超跌——若 VIX 短期内冲高至 40 以上后快速回落，且信用市场企稳，可以小仓（5-10%）试探性做多，并严格设定止损。保护现有资产比追求潜在收益更重要。"
+            "bias": "中性震荡",
+            "score": "5.0",
+            "allocation": "3-4成",
+            "summary": "维持三至四成防御性仓位，以现金和短债为主。等待明确的方向性突破信号再行动——具体而言，若标普500站稳近期高点且 VIX 持续回落，则加仓；若信用利差走阔且大盘破位下行，则进一步减仓。当前不宜新建大仓位。"
         },
         "evidence": [
             {
                 "group": "大盘趋势",
-                "stance": "空头趋势",
+                "stance": "震荡偏空",
                 "detail": "指数趋势偏弱，优先控制回撤。"
             },
             {
                 "group": "市场宽度",
-                "stance": "宽度中性",
-                "detail": "内部宽度信号混合，暂不能确认全面扩散。"
+                "stance": "窄幅上涨",
+                "detail": "上涨主要集中在大权重或少数主题，追高要更克制。"
             },
             {
                 "group": "风格因子",
                 "stance": "成长/动量占优",
-                "detail": "领涨风格：动量(MTUM) +0.10%、小盘(IWM) +0.09%、低波动(USMV) -1.95%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
+                "detail": "领涨风格：成长(IWF) +1.17%、质量(QUAL) +0.69%、小盘(IWM) -0.14%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
             },
             {
                 "group": "板块/行业轮动",
                 "stance": "轮动观察",
-                "detail": "板块：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；行业：网络安全(HACK) +1.45%、软件(IGV) +1.23%、半导体(SMH) +0.36%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
+                "detail": "板块：科技(XLK) +1.85%、通信服务(XLC) +1.77%、可选消费(XLY) +1.06%；行业：半导体(SMH) +3.86%、太阳能(TAN) +1.61%、运输(IYT) +1.59%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
             },
             {
                 "group": "风险触发",
-                "stance": "高",
-                "detail": "当前触发 4 项观察阈值；主要关注 VIX 上破 20、TNX 上破 4.7%、大盘指数同步走弱。"
+                "stance": "偏高",
+                "detail": "当前触发 3 项观察阈值；主要关注 VIX 上破 20、TNX 上破 4.7%、黄金避险走强。"
             },
             {
                 "group": "评分拆解",
-                "stance": "3.6/10",
-                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 3.6/10。"
+                "stance": "4.6/10",
+                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 4.6/10。"
             }
         ],
         "allocation_plan": [
             {
                 "title": "核心配置",
-                "detail": "按 现金为主 执行，以 SPY/VOO 这类标普500宽基作为压舱石，避免单一个股过度集中。"
+                "detail": "按 3-4成 执行，以 SPY/VOO 这类标普500宽基作为压舱石，避免单一个股过度集中。"
             },
             {
                 "title": "进攻配置",
-                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：通信服务(XLC) +0.44%、科技(XLK) +0.33%、可选消费(XLY) +0.26%；细分行业重点观察 网络安全(HACK) +1.45%、软件(IGV) +1.23%、半导体(SMH) +0.36%；风格上参考 动量(MTUM) +0.10%、小盘(IWM) +0.09%、低波动(USMV) -1.95%。"
+                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：科技(XLK) +1.85%、通信服务(XLC) +1.77%、可选消费(XLY) +1.06%；细分行业重点观察 半导体(SMH) +3.86%、太阳能(TAN) +1.61%、运输(IYT) +1.59%；风格上参考 成长(IWF) +1.17%、质量(QUAL) +0.69%、小盘(IWM) -0.14%。"
             },
             {
                 "title": "防御配置",
                 "detail": "保留现金/短债机动仓；若市场宽度继续窄、利率美元压制增强，降低高估值和高波动敞口。"
+            },
+            {
+                "title": "追高限制",
+                "detail": "市场宽度偏窄时，不把少数权重股上涨误判为全面牛市；新增仓位采用回调分批。"
             }
         ],
         "risk_controls": [
             {
                 "title": "已触发风险",
-                "detail": "VIX 上破 20：观察用风险阈值：代表市场波动预期升温，不等于必须卖出；若同时信用债转弱，应降低追高和高杠杆。；TNX 上破 4.7%：利率对成长股估值形成更强压制。；大盘指数同步走弱：标普与纳指同时回落，说明风险偏好从局部扩散到大盘层面。；黄金避险走强：黄金明显走强通常代表避险或实际利率预期变化，需要和美元、利率一起看。"
+                "detail": "VIX 上破 20：观察用风险阈值：代表市场波动预期升温，不等于必须卖出；若同时信用债转弱，应降低追高和高杠杆。；TNX 上破 4.7%：利率对成长股估值形成更强压制。；黄金避险走强：黄金明显走强通常代表避险或实际利率预期变化，需要和美元、利率一起看。"
             },
             {
                 "title": "加仓条件",
@@ -1199,11 +1203,6 @@
         ]
     },
     "score_history": [
-        {
-            "date": "2026-10-28",
-            "score": 6.5,
-            "bias": "偏多"
-        },
         {
             "date": "2026-10-29",
             "score": 5.5,
@@ -1348,385 +1347,338 @@
             "date": "2026-12-10",
             "score": 2.0,
             "bias": "强烈偏空"
+        },
+        {
+            "date": "2026-12-11",
+            "score": 5.0,
+            "bias": "中性震荡"
         }
     ],
     "strategies": [
-        "📊 大盘走势：今日收跌 2.91%，五日跌 3.9%，月内跌 7.5%，三周期空头排列，趋势性下行压力较大，应控制仓位。",
-        "😰 情绪研判（VIX + F&G）：VIX 25.8，市场进入高恐慌区间。历史数据显示，VIX 25-35 区间往往对应阶段性底部附近，此时反向布局的胜率显著提升。 近五日 VIX 变动 +16.1%，情绪整体稳定。 恐惧贪婪指数极低至 24（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
-        "💧 信用市场（中性）：高收益债 HYG（-0.04%）/ JNK（+0.01%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 1.3%，信用环境持续收紧，需保持谨慎。",
-        "🏦 利率环境（TNX 4.929%）：十年期美债收益率高企于 4.929%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期下跌 1.9%，月内 近期下跌 1.1%，利率处于区间震荡状态。",
-        "🥇 跨资产信号（黄金 + 美元）：今日黄金上涨 2.28% 而股市下跌，经典的'避险流入'结构。资金正在离开风险资产寻求安全港，市场对宏观不确定性的担忧在升温。 月内黄金跌 6.1%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY -0.48%），对跨资产影响中性。 月内美元走强 2.2%，美元震荡，跨资产影响有限。",
-        "🔴 综合研判（评分 2.0/10 · 强烈偏空）：综合评分 2.0/10，市场处于明显的风险释放阶段，多个预警信号同时亮起。历史上相似的信号组合往往对应较大幅度的下跌过程。 操作建议：清仓或接近清仓，全部转为现金或短期美债。极端恐慌阶段不排除出现情绪性超跌——若 VIX 短期内冲高至 40 以上后快速回落，且信用市场企稳，可以小仓（5-10%）试探性做多，并严格设定止损。保护现有资产比追求潜在收益更重要。"
+        "📊 大盘走势：今日收涨 0.29%，但五日维度仍下跌 2.5%，属于下跌趋势中的技术性反弹，需警惕反弹高度有限。",
+        "😰 情绪研判（VIX + F&G）：VIX 23.2，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 今日单日大幅回落 11.4%，市场压力快速缓解，做多窗口打开。 恐惧贪婪指数极低至 24（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
+        "💧 信用市场（中性）：高收益债 HYG（+0.15%）/ JNK（+0.22%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 0.6%，信用环境持续收紧，需保持谨慎。",
+        "🏦 利率环境（TNX 4.883%）：十年期美债收益率高企于 4.883%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期下跌 2.5%，月内 近期下跌 2.3%，利率处于区间震荡状态。",
+        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（+1.94%），避险情绪无明显异动。 月内黄金跌 3.6%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY -0.12%），对跨资产影响中性。 月内美元走强 2.3%，美元震荡，跨资产影响有限。",
+        "⚪ 综合研判（评分 5.0/10 · 中性震荡）：综合评分 5.0/10，多空信号相互抵消，市场方向不明朗，处于震荡寻方向阶段。贸然追涨追跌均风险较大。 操作建议：维持三至四成防御性仓位，以现金和短债为主。等待明确的方向性突破信号再行动——具体而言，若标普500站稳近期高点且 VIX 持续回落，则加仓；若信用利差走阔且大盘破位下行，则进一步减仓。当前不宜新建大仓位。"
     ],
     "charts": {
         "SP500": {
             "intraday": [
                 {
                     "t": "09:30",
-                    "v": 7221.7598
+                    "v": 7060.3599
                 },
                 {
                     "t": "09:35",
-                    "v": 7244.79
+                    "v": 7048.8398
                 },
                 {
                     "t": "09:40",
-                    "v": 7246.0498
+                    "v": 7044.98
                 },
                 {
                     "t": "09:45",
-                    "v": 7234.2798
+                    "v": 7043.1802
                 },
                 {
                     "t": "09:50",
-                    "v": 7237.6602
+                    "v": 7051.2402
                 },
                 {
                     "t": "09:55",
-                    "v": 7230.2202
+                    "v": 7033.9399
                 },
                 {
                     "t": "10:00",
-                    "v": 7195.6499
+                    "v": 7044.2002
                 },
                 {
                     "t": "10:05",
-                    "v": 7198.3501
+                    "v": 7048.6001
                 },
                 {
                     "t": "10:10",
-                    "v": 7190.46
+                    "v": 7049.27
                 },
                 {
                     "t": "10:15",
-                    "v": 7171.3101
+                    "v": 7041.7402
                 },
                 {
                     "t": "10:20",
-                    "v": 7150.9302
+                    "v": 7064.5801
                 },
                 {
                     "t": "10:25",
-                    "v": 7158.4399
+                    "v": 7064.1699
                 },
                 {
                     "t": "10:30",
-                    "v": 7142.5498
+                    "v": 7078.1602
                 },
                 {
                     "t": "10:35",
-                    "v": 7152.23
+                    "v": 7074.6299
                 },
                 {
                     "t": "10:40",
-                    "v": 7167.4302
+                    "v": 7075.25
                 },
                 {
                     "t": "10:45",
-                    "v": 7164.6001
+                    "v": 7077.6099
                 },
                 {
                     "t": "10:50",
-                    "v": 7156.9199
+                    "v": 7087.8701
                 },
                 {
                     "t": "10:55",
-                    "v": 7127.9302
+                    "v": 7090.1602
                 },
                 {
                     "t": "11:00",
-                    "v": 7126.9302
+                    "v": 7079.98
                 },
                 {
                     "t": "11:05",
-                    "v": 7134.25
+                    "v": 7093.4702
                 },
                 {
                     "t": "11:10",
-                    "v": 7141.4199
+                    "v": 7087.4702
                 },
                 {
                     "t": "11:15",
-                    "v": 7138.75
+                    "v": 7098.1201
                 },
                 {
                     "t": "11:20",
-                    "v": 7127.9502
+                    "v": 7108.1001
                 },
                 {
                     "t": "11:25",
-                    "v": 7130.5698
+                    "v": 7111.3301
                 },
                 {
                     "t": "11:30",
-                    "v": 7129.6001
+                    "v": 7119.8398
                 },
                 {
                     "t": "11:35",
-                    "v": 7122.7998
+                    "v": 7111.2598
                 },
                 {
                     "t": "11:40",
-                    "v": 7111.5498
+                    "v": 7105.77
                 },
                 {
                     "t": "11:45",
-                    "v": 7107.29
+                    "v": 7098.1602
                 },
                 {
                     "t": "11:50",
-                    "v": 7123.2798
+                    "v": 7101.2202
                 },
                 {
                     "t": "11:55",
-                    "v": 7118.1899
+                    "v": 7104.2598
                 },
                 {
                     "t": "12:00",
-                    "v": 7123.9102
+                    "v": 7100.0698
                 },
                 {
                     "t": "12:05",
-                    "v": 7114.2598
+                    "v": 7111.2598
                 },
                 {
                     "t": "12:10",
-                    "v": 7108.6802
+                    "v": 7107.52
                 },
                 {
                     "t": "12:15",
-                    "v": 7108.6802
+                    "v": 7103.1099
                 },
                 {
                     "t": "12:20",
-                    "v": 7108.21
+                    "v": 7095.8301
                 },
                 {
                     "t": "12:25",
-                    "v": 7103.3701
+                    "v": 7098.0
                 },
                 {
                     "t": "12:30",
-                    "v": 7109.2002
+                    "v": 7099.4102
                 },
                 {
                     "t": "12:35",
-                    "v": 7102.5498
+                    "v": 7098.6099
                 },
                 {
                     "t": "12:40",
-                    "v": 7101.3901
+                    "v": 7104.8398
                 },
                 {
                     "t": "12:45",
-                    "v": 7092.2002
+                    "v": 7102.0498
                 },
                 {
                     "t": "12:50",
-                    "v": 7093.8901
+                    "v": 7108.25
                 },
                 {
                     "t": "12:55",
-                    "v": 7083.8799
+                    "v": 7106.79
                 },
                 {
                     "t": "13:00",
-                    "v": 7075.3501
+                    "v": 7105.02
                 },
                 {
                     "t": "13:05",
-                    "v": 7088.6899
+                    "v": 7107.75
                 },
                 {
                     "t": "13:10",
-                    "v": 7074.27
+                    "v": 7111.1499
                 },
                 {
                     "t": "13:15",
-                    "v": 7082.3999
+                    "v": 7103.79
                 },
                 {
                     "t": "13:20",
-                    "v": 7078.1699
+                    "v": 7105.3198
                 },
                 {
                     "t": "13:25",
-                    "v": 7068.8701
+                    "v": 7104.3501
                 },
                 {
                     "t": "13:30",
-                    "v": 7064.4502
+                    "v": 7109.1099
                 },
                 {
                     "t": "13:35",
-                    "v": 7064.9399
+                    "v": 7108.1699
                 },
                 {
                     "t": "13:40",
-                    "v": 7069.2002
+                    "v": 7110.5801
                 },
                 {
                     "t": "13:45",
-                    "v": 7069.96
+                    "v": 7110.4399
                 },
                 {
                     "t": "13:50",
-                    "v": 7075.3101
+                    "v": 7105.3101
                 },
                 {
                     "t": "13:55",
-                    "v": 7074.23
+                    "v": 7103.9702
                 },
                 {
                     "t": "14:00",
-                    "v": 7069.5498
+                    "v": 7098.1699
                 },
                 {
                     "t": "14:05",
-                    "v": 7070.21
+                    "v": 7093.77
                 },
                 {
                     "t": "14:10",
-                    "v": 7062.2998
+                    "v": 7094.0698
                 },
                 {
                     "t": "14:15",
-                    "v": 7064.2998
+                    "v": 7092.5698
                 },
                 {
                     "t": "14:20",
-                    "v": 7074.9399
+                    "v": 7085.3398
                 },
                 {
                     "t": "14:25",
-                    "v": 7077.0601
+                    "v": 7091.3901
                 },
                 {
                     "t": "14:30",
-                    "v": 7085.5498
+                    "v": 7093.8901
                 },
                 {
                     "t": "14:35",
-                    "v": 7081.3101
+                    "v": 7090.8599
                 },
                 {
                     "t": "14:40",
-                    "v": 7071.1499
+                    "v": 7089.9302
                 },
                 {
                     "t": "14:45",
-                    "v": 7071.8599
+                    "v": 7087.4102
                 },
                 {
                     "t": "14:50",
-                    "v": 7071.6699
+                    "v": 7084.02
                 },
                 {
                     "t": "14:55",
-                    "v": 7064.4102
+                    "v": 7083.46
                 },
                 {
                     "t": "15:00",
-                    "v": 7063.75
+                    "v": 7076.54
                 },
                 {
                     "t": "15:05",
-                    "v": 7062.8901
+                    "v": 7075.0298
                 },
                 {
                     "t": "15:10",
-                    "v": 7061.6401
+                    "v": 7065.4399
                 },
                 {
                     "t": "15:15",
-                    "v": 7060.98
+                    "v": 7070.1699
                 },
                 {
                     "t": "15:20",
-                    "v": 7054.3599
+                    "v": 7068.04
                 },
                 {
                     "t": "15:25",
-                    "v": 7056.0601
+                    "v": 7064.6401
                 },
                 {
                     "t": "15:30",
-                    "v": 7068.3999
+                    "v": 7074.46
                 },
                 {
                     "t": "15:35",
-                    "v": 7071.6299
+                    "v": 7080.02
                 },
                 {
                     "t": "15:40",
-                    "v": 7067.29
+                    "v": 7081.27
                 },
                 {
                     "t": "15:45",
-                    "v": 7063.6201
+                    "v": 7076.3301
                 },
                 {
                     "t": "15:50",
-                    "v": 7051.27
+                    "v": 7066.8701
                 },
                 {
                     "t": "15:55",
-                    "v": 7045.79
+                    "v": 7065.27
                 }
             ],
             "5d": [
-                {
-                    "t": "12/04 09:30",
-                    "v": 7335.1001
-                },
-                {
-                    "t": "12/04 10:00",
-                    "v": 7312.9702
-                },
-                {
-                    "t": "12/04 10:30",
-                    "v": 7312.9399
-                },
-                {
-                    "t": "12/04 11:00",
-                    "v": 7326.8101
-                },
-                {
-                    "t": "12/04 11:30",
-                    "v": 7334.6499
-                },
-                {
-                    "t": "12/04 12:00",
-                    "v": 7321.9199
-                },
-                {
-                    "t": "12/04 12:30",
-                    "v": 7301.0801
-                },
-                {
-                    "t": "12/04 13:00",
-                    "v": 7299.4399
-                },
-                {
-                    "t": "12/04 13:30",
-                    "v": 7296.98
-                },
-                {
-                    "t": "12/04 14:00",
-                    "v": 7305.7998
-                },
-                {
-                    "t": "12/04 14:30",
-                    "v": 7296.3901
-                },
-                {
-                    "t": "12/04 15:00",
-                    "v": 7275.6201
-                },
-                {
-                    "t": "12/04 15:30",
-                    "v": 7297.0698
-                },
                 {
                     "t": "12/07 09:30",
                     "v": 7245.4502
@@ -1934,13 +1886,61 @@
                 {
                     "t": "12/10 15:30",
                     "v": 7045.79
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 7033.9399
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 7064.1699
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 7090.1602
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 7111.3301
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 7104.2598
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 7098.0
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 7106.79
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 7104.3501
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 7103.9702
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 7091.3901
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 7083.46
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 7064.6401
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 7065.27
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 7619.3799
-                },
                 {
                     "t": "11/12",
                     "v": 7592.3999
@@ -2020,6 +2020,10 @@
                 {
                     "t": "12/10",
                     "v": 7046.5698
+                },
+                {
+                    "t": "12/11",
+                    "v": 7066.1699
                 }
             ]
         },
@@ -2027,370 +2031,318 @@
             "intraday": [
                 {
                     "t": "09:30",
-                    "v": 23993.4512
+                    "v": 23428.6621
                 },
                 {
                     "t": "09:35",
-                    "v": 24093.7305
+                    "v": 23341.9082
                 },
                 {
                     "t": "09:40",
-                    "v": 24117.8652
+                    "v": 23320.0488
                 },
                 {
                     "t": "09:45",
-                    "v": 24087.3809
+                    "v": 23352.3418
                 },
                 {
                     "t": "09:50",
-                    "v": 24121.3887
+                    "v": 23394.2734
                 },
                 {
                     "t": "09:55",
-                    "v": 24110.4473
+                    "v": 23298.8906
                 },
                 {
                     "t": "10:00",
-                    "v": 23967.9004
+                    "v": 23367.7363
                 },
                 {
                     "t": "10:05",
-                    "v": 23965.082
+                    "v": 23385.8789
                 },
                 {
                     "t": "10:10",
-                    "v": 23931.4414
+                    "v": 23388.3887
                 },
                 {
                     "t": "10:15",
-                    "v": 23830.6465
+                    "v": 23342.7168
                 },
                 {
                     "t": "10:20",
-                    "v": 23759.8262
+                    "v": 23460.5605
                 },
                 {
                     "t": "10:25",
-                    "v": 23791.6094
+                    "v": 23452.7051
                 },
                 {
                     "t": "10:30",
-                    "v": 23710.2227
+                    "v": 23508.4473
                 },
                 {
                     "t": "10:35",
-                    "v": 23750.3281
+                    "v": 23485.8398
                 },
                 {
                     "t": "10:40",
-                    "v": 23802.3203
+                    "v": 23491.1543
                 },
                 {
                     "t": "10:45",
-                    "v": 23798.7285
+                    "v": 23512.2559
                 },
                 {
                     "t": "10:50",
-                    "v": 23768.1426
+                    "v": 23561.6777
                 },
                 {
                     "t": "10:55",
-                    "v": 23635.7832
+                    "v": 23570.7129
                 },
                 {
                     "t": "11:00",
-                    "v": 23630.9941
+                    "v": 23529.5078
                 },
                 {
                     "t": "11:05",
-                    "v": 23674.1953
+                    "v": 23579.6875
                 },
                 {
                     "t": "11:10",
-                    "v": 23709.0684
+                    "v": 23550.832
                 },
                 {
                     "t": "11:15",
-                    "v": 23687.7734
+                    "v": 23596.1621
                 },
                 {
                     "t": "11:20",
-                    "v": 23651.6855
+                    "v": 23649.6367
                 },
                 {
                     "t": "11:25",
-                    "v": 23664.916
+                    "v": 23665.0879
                 },
                 {
                     "t": "11:30",
-                    "v": 23656.0684
+                    "v": 23696.9863
                 },
                 {
                     "t": "11:35",
-                    "v": 23639.3828
+                    "v": 23656.125
                 },
                 {
                     "t": "11:40",
-                    "v": 23597.3926
+                    "v": 23613.332
                 },
                 {
                     "t": "11:45",
-                    "v": 23578.1816
+                    "v": 23573.3164
                 },
                 {
                     "t": "11:50",
-                    "v": 23639.252
+                    "v": 23604.9414
                 },
                 {
                     "t": "11:55",
-                    "v": 23603.7832
+                    "v": 23606.4492
                 },
                 {
                     "t": "12:00",
-                    "v": 23633.3555
+                    "v": 23606.5469
                 },
                 {
                     "t": "12:05",
-                    "v": 23603.3027
+                    "v": 23658.3027
                 },
                 {
                     "t": "12:10",
-                    "v": 23578.5449
+                    "v": 23645.0527
                 },
                 {
                     "t": "12:15",
-                    "v": 23585.5469
+                    "v": 23621.2617
                 },
                 {
                     "t": "12:20",
-                    "v": 23586.5
+                    "v": 23594.0547
                 },
                 {
                     "t": "12:25",
-                    "v": 23569.5215
+                    "v": 23608.584
                 },
                 {
                     "t": "12:30",
-                    "v": 23588.6133
+                    "v": 23615.0
                 },
                 {
                     "t": "12:35",
-                    "v": 23553.5137
+                    "v": 23615.7227
                 },
                 {
                     "t": "12:40",
-                    "v": 23557.1504
+                    "v": 23640.9023
                 },
                 {
                     "t": "12:45",
-                    "v": 23524.1855
+                    "v": 23627.5312
                 },
                 {
                     "t": "12:50",
-                    "v": 23528.0508
+                    "v": 23658.3184
                 },
                 {
                     "t": "12:55",
-                    "v": 23490.9941
+                    "v": 23647.7285
                 },
                 {
                     "t": "13:00",
-                    "v": 23455.541
+                    "v": 23639.8691
                 },
                 {
                     "t": "13:05",
-                    "v": 23503.5801
+                    "v": 23654.7051
                 },
                 {
                     "t": "13:10",
-                    "v": 23439.7051
+                    "v": 23676.6348
                 },
                 {
                     "t": "13:15",
-                    "v": 23471.5957
+                    "v": 23648.0723
                 },
                 {
                     "t": "13:20",
-                    "v": 23454.0488
+                    "v": 23657.1074
                 },
                 {
                     "t": "13:25",
-                    "v": 23406.5312
+                    "v": 23652.9707
                 },
                 {
                     "t": "13:30",
-                    "v": 23389.3926
+                    "v": 23679.0391
                 },
                 {
                     "t": "13:35",
-                    "v": 23389.1758
+                    "v": 23672.2324
                 },
                 {
                     "t": "13:40",
-                    "v": 23407.4434
+                    "v": 23683.6309
                 },
                 {
                     "t": "13:45",
-                    "v": 23401.7988
+                    "v": 23685.5879
                 },
                 {
                     "t": "13:50",
-                    "v": 23440.8086
+                    "v": 23668.9492
                 },
                 {
                     "t": "13:55",
-                    "v": 23419.2969
+                    "v": 23654.377
                 },
                 {
                     "t": "14:00",
-                    "v": 23403.582
+                    "v": 23641.5352
                 },
                 {
                     "t": "14:05",
-                    "v": 23411.8516
+                    "v": 23621.8164
                 },
                 {
                     "t": "14:10",
-                    "v": 23380.5254
+                    "v": 23624.2695
                 },
                 {
                     "t": "14:15",
-                    "v": 23391.0273
+                    "v": 23621.5977
                 },
                 {
                     "t": "14:20",
-                    "v": 23429.4023
+                    "v": 23586.7715
                 },
                 {
                     "t": "14:25",
-                    "v": 23437.5898
+                    "v": 23618.7734
                 },
                 {
                     "t": "14:30",
-                    "v": 23468.8828
+                    "v": 23635.9785
                 },
                 {
                     "t": "14:35",
-                    "v": 23452.4844
+                    "v": 23624.9746
                 },
                 {
                     "t": "14:40",
-                    "v": 23414.2266
+                    "v": 23628.7012
                 },
                 {
                     "t": "14:45",
-                    "v": 23421.8398
+                    "v": 23617.4707
                 },
                 {
                     "t": "14:50",
-                    "v": 23425.9199
+                    "v": 23606.1543
                 },
                 {
                     "t": "14:55",
-                    "v": 23384.9199
+                    "v": 23602.0645
                 },
                 {
                     "t": "15:00",
-                    "v": 23389.0918
+                    "v": 23582.959
                 },
                 {
                     "t": "15:05",
-                    "v": 23389.959
+                    "v": 23581.1934
                 },
                 {
                     "t": "15:10",
-                    "v": 23380.6055
+                    "v": 23539.7852
                 },
                 {
                     "t": "15:15",
-                    "v": 23381.2148
+                    "v": 23560.6406
                 },
                 {
                     "t": "15:20",
-                    "v": 23359.6016
+                    "v": 23549.8867
                 },
                 {
                     "t": "15:25",
-                    "v": 23370.9766
+                    "v": 23525.3828
                 },
                 {
                     "t": "15:30",
-                    "v": 23420.832
+                    "v": 23569.1895
                 },
                 {
                     "t": "15:35",
-                    "v": 23434.4336
+                    "v": 23584.6074
                 },
                 {
                     "t": "15:40",
-                    "v": 23414.0176
+                    "v": 23586.6504
                 },
                 {
                     "t": "15:45",
-                    "v": 23406.4277
+                    "v": 23577.7754
                 },
                 {
                     "t": "15:50",
-                    "v": 23359.3633
+                    "v": 23552.7949
                 },
                 {
                     "t": "15:55",
-                    "v": 23339.9375
+                    "v": 23584.2812
                 }
             ],
             "5d": [
-                {
-                    "t": "12/04 09:30",
-                    "v": 24293.9375
-                },
-                {
-                    "t": "12/04 10:00",
-                    "v": 24164.125
-                },
-                {
-                    "t": "12/04 10:30",
-                    "v": 24177.1035
-                },
-                {
-                    "t": "12/04 11:00",
-                    "v": 24282.5859
-                },
-                {
-                    "t": "12/04 11:30",
-                    "v": 24323.9805
-                },
-                {
-                    "t": "12/04 12:00",
-                    "v": 24278.1855
-                },
-                {
-                    "t": "12/04 12:30",
-                    "v": 24192.3984
-                },
-                {
-                    "t": "12/04 13:00",
-                    "v": 24198.6699
-                },
-                {
-                    "t": "12/04 13:30",
-                    "v": 24175.9941
-                },
-                {
-                    "t": "12/04 14:00",
-                    "v": 24224.8066
-                },
-                {
-                    "t": "12/04 14:30",
-                    "v": 24164.2773
-                },
-                {
-                    "t": "12/04 15:00",
-                    "v": 24084.918
-                },
-                {
-                    "t": "12/04 15:30",
-                    "v": 24192.2852
-                },
                 {
                     "t": "12/07 09:30",
                     "v": 23874.1094
@@ -2598,13 +2550,61 @@
                 {
                     "t": "12/10 15:30",
                     "v": 23339.9375
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 23298.8906
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 23452.7051
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 23570.7129
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 23665.0879
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 23606.4492
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 23608.584
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 23647.7285
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 23652.9707
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 23654.377
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 23618.7734
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 23602.0645
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 23525.3828
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 23584.2812
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 25466.1895
-                },
                 {
                     "t": "11/12",
                     "v": 25366.0898
@@ -2684,6 +2684,10 @@
                 {
                     "t": "12/10",
                     "v": 23334.3398
+                },
+                {
+                    "t": "12/11",
+                    "v": 23587.9609
                 }
             ]
         },
@@ -2827,7 +2831,491 @@
                 },
                 {
                     "t": "06:05",
+                    "v": 25.75
+                },
+                {
+                    "t": "06:10",
+                    "v": 25.69
+                },
+                {
+                    "t": "06:15",
+                    "v": 25.54
+                },
+                {
+                    "t": "06:20",
+                    "v": 25.65
+                },
+                {
+                    "t": "06:25",
+                    "v": 25.66
+                },
+                {
+                    "t": "06:30",
+                    "v": 25.57
+                },
+                {
+                    "t": "06:35",
+                    "v": 25.42
+                },
+                {
+                    "t": "06:40",
+                    "v": 25.38
+                },
+                {
+                    "t": "06:45",
+                    "v": 25.25
+                },
+                {
+                    "t": "06:50",
+                    "v": 25.06
+                },
+                {
+                    "t": "06:55",
+                    "v": 25.05
+                },
+                {
+                    "t": "07:00",
+                    "v": 25.07
+                },
+                {
+                    "t": "07:05",
+                    "v": 25.11
+                },
+                {
+                    "t": "07:10",
+                    "v": 25.15
+                },
+                {
+                    "t": "07:15",
+                    "v": 25.05
+                },
+                {
+                    "t": "07:20",
+                    "v": 25.25
+                },
+                {
+                    "t": "07:25",
+                    "v": 25.28
+                },
+                {
+                    "t": "07:30",
+                    "v": 25.47
+                },
+                {
+                    "t": "07:35",
+                    "v": 25.48
+                },
+                {
+                    "t": "07:40",
+                    "v": 25.78
+                },
+                {
+                    "t": "07:45",
+                    "v": 25.78
+                },
+                {
+                    "t": "07:50",
+                    "v": 25.69
+                },
+                {
+                    "t": "07:55",
                     "v": 25.79
+                },
+                {
+                    "t": "08:00",
+                    "v": 26.17
+                },
+                {
+                    "t": "08:05",
+                    "v": 26.22
+                },
+                {
+                    "t": "08:10",
+                    "v": 26.03
+                },
+                {
+                    "t": "08:15",
+                    "v": 25.89
+                },
+                {
+                    "t": "08:20",
+                    "v": 25.8
+                },
+                {
+                    "t": "08:25",
+                    "v": 25.77
+                },
+                {
+                    "t": "08:30",
+                    "v": 25.97
+                },
+                {
+                    "t": "08:35",
+                    "v": 25.96
+                },
+                {
+                    "t": "08:40",
+                    "v": 26.08
+                },
+                {
+                    "t": "08:45",
+                    "v": 26.1
+                },
+                {
+                    "t": "08:50",
+                    "v": 26.1
+                },
+                {
+                    "t": "08:55",
+                    "v": 26.09
+                },
+                {
+                    "t": "09:00",
+                    "v": 26.24
+                },
+                {
+                    "t": "09:05",
+                    "v": 26.31
+                },
+                {
+                    "t": "09:10",
+                    "v": 26.11
+                },
+                {
+                    "t": "09:15",
+                    "v": 26.01
+                },
+                {
+                    "t": "09:20",
+                    "v": 26.04
+                },
+                {
+                    "t": "09:25",
+                    "v": 26.06
+                },
+                {
+                    "t": "09:30",
+                    "v": 25.18
+                },
+                {
+                    "t": "09:35",
+                    "v": 25.84
+                },
+                {
+                    "t": "09:40",
+                    "v": 25.87
+                },
+                {
+                    "t": "09:45",
+                    "v": 25.8
+                },
+                {
+                    "t": "09:50",
+                    "v": 25.42
+                },
+                {
+                    "t": "09:55",
+                    "v": 26.07
+                },
+                {
+                    "t": "10:00",
+                    "v": 25.58
+                },
+                {
+                    "t": "10:05",
+                    "v": 25.52
+                },
+                {
+                    "t": "10:10",
+                    "v": 25.32
+                },
+                {
+                    "t": "10:15",
+                    "v": 25.6
+                },
+                {
+                    "t": "10:20",
+                    "v": 24.86
+                },
+                {
+                    "t": "10:25",
+                    "v": 24.86
+                },
+                {
+                    "t": "10:30",
+                    "v": 24.39
+                },
+                {
+                    "t": "10:35",
+                    "v": 24.44
+                },
+                {
+                    "t": "10:40",
+                    "v": 24.26
+                },
+                {
+                    "t": "10:45",
+                    "v": 24.2
+                },
+                {
+                    "t": "10:50",
+                    "v": 23.93
+                },
+                {
+                    "t": "10:55",
+                    "v": 23.88
+                },
+                {
+                    "t": "11:00",
+                    "v": 24.07
+                },
+                {
+                    "t": "11:05",
+                    "v": 23.84
+                },
+                {
+                    "t": "11:10",
+                    "v": 23.89
+                },
+                {
+                    "t": "11:15",
+                    "v": 23.7
+                },
+                {
+                    "t": "11:20",
+                    "v": 23.36
+                },
+                {
+                    "t": "11:25",
+                    "v": 23.33
+                },
+                {
+                    "t": "11:30",
+                    "v": 23.1
+                },
+                {
+                    "t": "11:35",
+                    "v": 23.25
+                },
+                {
+                    "t": "11:40",
+                    "v": 23.52
+                },
+                {
+                    "t": "11:45",
+                    "v": 23.81
+                },
+                {
+                    "t": "11:50",
+                    "v": 23.68
+                },
+                {
+                    "t": "11:55",
+                    "v": 23.55
+                },
+                {
+                    "t": "12:00",
+                    "v": 23.55
+                },
+                {
+                    "t": "12:05",
+                    "v": 23.29
+                },
+                {
+                    "t": "12:10",
+                    "v": 23.25
+                },
+                {
+                    "t": "12:15",
+                    "v": 23.42
+                },
+                {
+                    "t": "12:20",
+                    "v": 23.52
+                },
+                {
+                    "t": "12:25",
+                    "v": 23.54
+                },
+                {
+                    "t": "12:30",
+                    "v": 23.41
+                },
+                {
+                    "t": "12:35",
+                    "v": 23.34
+                },
+                {
+                    "t": "12:40",
+                    "v": 23.19
+                },
+                {
+                    "t": "12:45",
+                    "v": 23.22
+                },
+                {
+                    "t": "12:50",
+                    "v": 23.11
+                },
+                {
+                    "t": "12:55",
+                    "v": 23.11
+                },
+                {
+                    "t": "13:00",
+                    "v": 23.11
+                },
+                {
+                    "t": "13:05",
+                    "v": 23.01
+                },
+                {
+                    "t": "13:10",
+                    "v": 22.92
+                },
+                {
+                    "t": "13:15",
+                    "v": 23.08
+                },
+                {
+                    "t": "13:20",
+                    "v": 23.03
+                },
+                {
+                    "t": "13:25",
+                    "v": 23.0
+                },
+                {
+                    "t": "13:30",
+                    "v": 22.86
+                },
+                {
+                    "t": "13:35",
+                    "v": 22.85
+                },
+                {
+                    "t": "13:40",
+                    "v": 22.78
+                },
+                {
+                    "t": "13:45",
+                    "v": 22.72
+                },
+                {
+                    "t": "13:50",
+                    "v": 22.79
+                },
+                {
+                    "t": "13:55",
+                    "v": 22.83
+                },
+                {
+                    "t": "14:00",
+                    "v": 22.99
+                },
+                {
+                    "t": "14:05",
+                    "v": 23.24
+                },
+                {
+                    "t": "14:10",
+                    "v": 23.25
+                },
+                {
+                    "t": "14:15",
+                    "v": 23.32
+                },
+                {
+                    "t": "14:20",
+                    "v": 23.55
+                },
+                {
+                    "t": "14:25",
+                    "v": 23.38
+                },
+                {
+                    "t": "14:30",
+                    "v": 23.23
+                },
+                {
+                    "t": "14:35",
+                    "v": 23.19
+                },
+                {
+                    "t": "14:40",
+                    "v": 23.26
+                },
+                {
+                    "t": "14:45",
+                    "v": 23.22
+                },
+                {
+                    "t": "14:50",
+                    "v": 23.3
+                },
+                {
+                    "t": "14:55",
+                    "v": 23.47
+                },
+                {
+                    "t": "15:00",
+                    "v": 23.8
+                },
+                {
+                    "t": "15:05",
+                    "v": 23.82
+                },
+                {
+                    "t": "15:10",
+                    "v": 23.99
+                },
+                {
+                    "t": "15:15",
+                    "v": 23.87
+                },
+                {
+                    "t": "15:20",
+                    "v": 23.95
+                },
+                {
+                    "t": "15:25",
+                    "v": 24.06
+                },
+                {
+                    "t": "15:30",
+                    "v": 23.8
+                },
+                {
+                    "t": "15:35",
+                    "v": 23.59
+                },
+                {
+                    "t": "15:40",
+                    "v": 23.43
+                },
+                {
+                    "t": "15:45",
+                    "v": 23.48
+                },
+                {
+                    "t": "15:50",
+                    "v": 23.62
+                },
+                {
+                    "t": "15:55",
+                    "v": 23.62
+                },
+                {
+                    "t": "16:00",
+                    "v": 23.56
+                },
+                {
+                    "t": "16:05",
+                    "v": 23.35
+                },
+                {
+                    "t": "16:10",
+                    "v": 23.25
                 }
             ],
             "5d": [
@@ -3289,7 +3777,87 @@
                 },
                 {
                     "t": "12/11 06:00",
+                    "v": 25.66
+                },
+                {
+                    "t": "12/11 06:30",
+                    "v": 25.05
+                },
+                {
+                    "t": "12/11 07:00",
+                    "v": 25.28
+                },
+                {
+                    "t": "12/11 07:30",
                     "v": 25.79
+                },
+                {
+                    "t": "12/11 08:00",
+                    "v": 25.77
+                },
+                {
+                    "t": "12/11 08:30",
+                    "v": 26.09
+                },
+                {
+                    "t": "12/11 09:00",
+                    "v": 26.06
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 26.07
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 24.86
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 23.88
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 23.33
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 23.55
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 23.54
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 23.11
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 23.0
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 22.83
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 23.38
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 23.47
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 24.06
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 23.62
+                },
+                {
+                    "t": "12/11 16:00",
+                    "v": 23.25
                 }
             ],
             "1mo": [
@@ -3383,7 +3951,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 25.79
+                    "v": 23.25
                 }
             ]
         },
@@ -3391,107 +3959,107 @@
             "intraday": [
                 {
                     "t": "09:30",
-                    "v": 76.315
+                    "v": 76.04
                 },
                 {
                     "t": "09:35",
-                    "v": 76.33
+                    "v": 76.05
                 },
                 {
                     "t": "09:40",
-                    "v": 76.335
+                    "v": 76.04
                 },
                 {
                     "t": "09:45",
-                    "v": 76.32
+                    "v": 76.025
                 },
                 {
                     "t": "09:50",
-                    "v": 76.285
+                    "v": 76.035
                 },
                 {
                     "t": "09:55",
-                    "v": 76.265
+                    "v": 76.025
                 },
                 {
                     "t": "10:00",
-                    "v": 76.275
+                    "v": 76.05
                 },
                 {
                     "t": "10:05",
-                    "v": 76.275
+                    "v": 76.06
                 },
                 {
                     "t": "10:10",
-                    "v": 76.275
+                    "v": 76.045
                 },
                 {
                     "t": "10:15",
-                    "v": 76.29
+                    "v": 76.045
                 },
                 {
                     "t": "10:20",
-                    "v": 76.225
+                    "v": 76.05
                 },
                 {
                     "t": "10:25",
-                    "v": 76.235
+                    "v": 76.05
                 },
                 {
                     "t": "10:30",
-                    "v": 76.24
+                    "v": 76.085
                 },
                 {
                     "t": "10:35",
-                    "v": 76.245
+                    "v": 76.075
                 },
                 {
                     "t": "10:40",
-                    "v": 76.255
+                    "v": 76.075
                 },
                 {
                     "t": "10:45",
-                    "v": 76.245
+                    "v": 76.075
                 },
                 {
                     "t": "10:50",
-                    "v": 76.245
+                    "v": 76.075
                 },
                 {
                     "t": "10:55",
-                    "v": 76.19
+                    "v": 76.12
                 },
                 {
                     "t": "11:00",
-                    "v": 76.18
+                    "v": 76.13
                 },
                 {
                     "t": "11:05",
-                    "v": 76.185
+                    "v": 76.14
                 },
                 {
                     "t": "11:10",
-                    "v": 76.2
+                    "v": 76.135
                 },
                 {
                     "t": "11:15",
-                    "v": 76.205
+                    "v": 76.125
                 },
                 {
                     "t": "11:20",
-                    "v": 76.154
+                    "v": 76.145
                 },
                 {
                     "t": "11:25",
-                    "v": 76.155
+                    "v": 76.16
                 },
                 {
                     "t": "11:30",
-                    "v": 76.15
+                    "v": 76.14
                 },
                 {
                     "t": "11:35",
-                    "v": 76.17
+                    "v": 76.155
                 },
                 {
                     "t": "11:40",
@@ -3499,11 +4067,11 @@
                 },
                 {
                     "t": "11:45",
-                    "v": 76.125
+                    "v": 76.135
                 },
                 {
                     "t": "11:50",
-                    "v": 76.14
+                    "v": 76.145
                 },
                 {
                     "t": "11:55",
@@ -3511,103 +4079,103 @@
                 },
                 {
                     "t": "12:00",
-                    "v": 76.135
+                    "v": 76.16
                 },
                 {
                     "t": "12:05",
-                    "v": 76.135
+                    "v": 76.165
                 },
                 {
                     "t": "12:10",
-                    "v": 76.1201
+                    "v": 76.17
                 },
                 {
                     "t": "12:15",
-                    "v": 76.13
+                    "v": 76.1531
                 },
                 {
                     "t": "12:20",
-                    "v": 76.135
+                    "v": 76.16
                 },
                 {
                     "t": "12:25",
-                    "v": 76.125
+                    "v": 76.165
                 },
                 {
                     "t": "12:30",
-                    "v": 76.14
+                    "v": 76.185
                 },
                 {
                     "t": "12:35",
-                    "v": 76.125
+                    "v": 76.155
                 },
                 {
                     "t": "12:40",
-                    "v": 76.105
+                    "v": 76.155
                 },
                 {
                     "t": "12:45",
-                    "v": 76.09
+                    "v": 76.155
                 },
                 {
                     "t": "12:50",
-                    "v": 76.095
+                    "v": 76.165
                 },
                 {
                     "t": "12:55",
-                    "v": 76.115
+                    "v": 76.16
                 },
                 {
                     "t": "13:00",
-                    "v": 76.095
+                    "v": 76.16
                 },
                 {
                     "t": "13:05",
-                    "v": 76.105
+                    "v": 76.165
                 },
                 {
                     "t": "13:10",
-                    "v": 76.12
+                    "v": 76.16
                 },
                 {
                     "t": "13:15",
-                    "v": 76.12
+                    "v": 76.145
                 },
                 {
                     "t": "13:20",
-                    "v": 76.12
+                    "v": 76.145
                 },
                 {
                     "t": "13:25",
-                    "v": 76.085
+                    "v": 76.13
                 },
                 {
                     "t": "13:30",
-                    "v": 76.085
+                    "v": 76.135
                 },
                 {
                     "t": "13:35",
-                    "v": 76.085
+                    "v": 76.135
                 },
                 {
                     "t": "13:40",
-                    "v": 76.085
+                    "v": 76.1303
                 },
                 {
                     "t": "13:45",
-                    "v": 76.095
+                    "v": 76.13
                 },
                 {
                     "t": "13:50",
-                    "v": 76.11
-                },
-                {
-                    "t": "13:55",
                     "v": 76.115
                 },
                 {
+                    "t": "13:55",
+                    "v": 76.12
+                },
+                {
                     "t": "14:00",
-                    "v": 76.125
+                    "v": 76.115
                 },
                 {
                     "t": "14:05",
@@ -3615,19 +4183,19 @@
                 },
                 {
                     "t": "14:10",
-                    "v": 76.1
+                    "v": 76.115
                 },
                 {
                     "t": "14:15",
-                    "v": 76.095
+                    "v": 76.12
                 },
                 {
                     "t": "14:20",
-                    "v": 76.095
+                    "v": 76.13
                 },
                 {
                     "t": "14:25",
-                    "v": 76.1
+                    "v": 76.125
                 },
                 {
                     "t": "14:30",
@@ -3635,126 +4203,74 @@
                 },
                 {
                     "t": "14:35",
-                    "v": 76.095
+                    "v": 76.115
                 },
                 {
                     "t": "14:40",
-                    "v": 76.055
+                    "v": 76.115
                 },
                 {
                     "t": "14:45",
-                    "v": 76.055
+                    "v": 76.115
                 },
                 {
                     "t": "14:50",
-                    "v": 76.065
+                    "v": 76.0901
                 },
                 {
                     "t": "14:55",
-                    "v": 76.045
+                    "v": 76.1
                 },
                 {
                     "t": "15:00",
-                    "v": 76.065
+                    "v": 76.075
                 },
                 {
                     "t": "15:05",
-                    "v": 76.055
+                    "v": 76.075
                 },
                 {
                     "t": "15:10",
-                    "v": 76.05
+                    "v": 76.075
                 },
                 {
                     "t": "15:15",
-                    "v": 76.045
+                    "v": 76.085
                 },
                 {
                     "t": "15:20",
-                    "v": 76.035
+                    "v": 76.095
                 },
                 {
                     "t": "15:25",
-                    "v": 76.025
+                    "v": 76.0801
                 },
                 {
                     "t": "15:30",
-                    "v": 76.035
+                    "v": 76.085
                 },
                 {
                     "t": "15:35",
-                    "v": 76.055
+                    "v": 76.075
                 },
                 {
                     "t": "15:40",
-                    "v": 76.055
+                    "v": 76.075
                 },
                 {
                     "t": "15:45",
-                    "v": 76.03
+                    "v": 76.125
                 },
                 {
                     "t": "15:50",
-                    "v": 75.97
+                    "v": 76.115
                 },
                 {
                     "t": "15:55",
-                    "v": 75.955
+                    "v": 76.115
                 }
             ],
             "5d": [
-                {
-                    "t": "12/04 09:30",
-                    "v": 76.4
-                },
-                {
-                    "t": "12/04 10:00",
-                    "v": 76.405
-                },
-                {
-                    "t": "12/04 10:30",
-                    "v": 76.385
-                },
-                {
-                    "t": "12/04 11:00",
-                    "v": 76.41
-                },
-                {
-                    "t": "12/04 11:30",
-                    "v": 76.405
-                },
-                {
-                    "t": "12/04 12:00",
-                    "v": 76.38
-                },
-                {
-                    "t": "12/04 12:30",
-                    "v": 76.365
-                },
-                {
-                    "t": "12/04 13:00",
-                    "v": 76.375
-                },
-                {
-                    "t": "12/04 13:30",
-                    "v": 76.394
-                },
-                {
-                    "t": "12/04 14:00",
-                    "v": 76.395
-                },
-                {
-                    "t": "12/04 14:30",
-                    "v": 76.39
-                },
-                {
-                    "t": "12/04 15:00",
-                    "v": 76.335
-                },
-                {
-                    "t": "12/04 15:30",
-                    "v": 76.35
-                },
                 {
                     "t": "12/07 09:30",
                     "v": 76.315
@@ -3962,13 +4478,61 @@
                 {
                     "t": "12/10 15:30",
                     "v": 75.955
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 76.025
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 76.05
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 76.12
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 76.16
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 76.15
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 76.165
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 76.16
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 76.13
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 76.12
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 76.125
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 76.1
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 76.0801
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 76.115
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 76.9512
-                },
                 {
                     "t": "11/12",
                     "v": 76.5831
@@ -4048,6 +4612,10 @@
                 {
                     "t": "12/10",
                     "v": 75.95
+                },
+                {
+                    "t": "12/11",
+                    "v": 76.12
                 }
             ]
         },
@@ -4055,111 +4623,111 @@
             "intraday": [
                 {
                     "t": "09:30",
-                    "v": 91.445
+                    "v": 91.04
                 },
                 {
                     "t": "09:35",
-                    "v": 91.455
+                    "v": 91.065
                 },
                 {
                     "t": "09:40",
-                    "v": 91.46
+                    "v": 91.045
                 },
                 {
                     "t": "09:45",
-                    "v": 91.46
+                    "v": 91.035
                 },
                 {
                     "t": "09:50",
-                    "v": 91.405
+                    "v": 91.04
                 },
                 {
                     "t": "09:55",
-                    "v": 91.39
+                    "v": 91.04
                 },
                 {
                     "t": "10:00",
-                    "v": 91.385
+                    "v": 91.08
                 },
                 {
                     "t": "10:05",
-                    "v": 91.41
+                    "v": 91.08
                 },
                 {
                     "t": "10:10",
-                    "v": 91.4
+                    "v": 91.06
                 },
                 {
                     "t": "10:15",
-                    "v": 91.41
+                    "v": 91.07
                 },
                 {
                     "t": "10:20",
-                    "v": 91.33
+                    "v": 91.085
                 },
                 {
                     "t": "10:25",
-                    "v": 91.36
+                    "v": 91.075
                 },
                 {
                     "t": "10:30",
-                    "v": 91.345
+                    "v": 91.115
                 },
                 {
                     "t": "10:35",
-                    "v": 91.35
+                    "v": 91.1043
                 },
                 {
                     "t": "10:40",
-                    "v": 91.355
+                    "v": 91.1
                 },
                 {
                     "t": "10:45",
-                    "v": 91.33
+                    "v": 91.11
                 },
                 {
                     "t": "10:50",
-                    "v": 91.335
+                    "v": 91.125
                 },
                 {
                     "t": "10:55",
-                    "v": 91.28
+                    "v": 91.16
                 },
                 {
                     "t": "11:00",
-                    "v": 91.28
+                    "v": 91.18
                 },
                 {
                     "t": "11:05",
-                    "v": 91.275
+                    "v": 91.2
                 },
                 {
                     "t": "11:10",
-                    "v": 91.285
+                    "v": 91.185
                 },
                 {
                     "t": "11:15",
-                    "v": 91.2851
+                    "v": 91.175
                 },
                 {
                     "t": "11:20",
-                    "v": 91.23
+                    "v": 91.185
                 },
                 {
                     "t": "11:25",
-                    "v": 91.225
+                    "v": 91.21
                 },
                 {
                     "t": "11:30",
-                    "v": 91.22
+                    "v": 91.2
                 },
                 {
                     "t": "11:35",
-                    "v": 91.24
+                    "v": 91.22
                 },
                 {
                     "t": "11:40",
-                    "v": 91.205
+                    "v": 91.21
                 },
                 {
                     "t": "11:45",
@@ -4167,258 +4735,206 @@
                 },
                 {
                     "t": "11:50",
-                    "v": 91.21
-                },
-                {
-                    "t": "11:55",
                     "v": 91.215
                 },
                 {
+                    "t": "11:55",
+                    "v": 91.21
+                },
+                {
                     "t": "12:00",
-                    "v": 91.195
+                    "v": 91.23
                 },
                 {
                     "t": "12:05",
-                    "v": 91.1899
+                    "v": 91.235
                 },
                 {
                     "t": "12:10",
-                    "v": 91.19
+                    "v": 91.235
                 },
                 {
                     "t": "12:15",
-                    "v": 91.1847
+                    "v": 91.225
                 },
                 {
                     "t": "12:20",
-                    "v": 91.19
+                    "v": 91.225
                 },
                 {
                     "t": "12:25",
-                    "v": 91.1799
+                    "v": 91.235
                 },
                 {
                     "t": "12:30",
-                    "v": 91.19
+                    "v": 91.25
                 },
                 {
                     "t": "12:35",
-                    "v": 91.18
+                    "v": 91.225
                 },
                 {
                     "t": "12:40",
-                    "v": 91.155
+                    "v": 91.22
                 },
                 {
                     "t": "12:45",
-                    "v": 91.13
+                    "v": 91.215
                 },
                 {
                     "t": "12:50",
-                    "v": 91.145
+                    "v": 91.225
                 },
                 {
                     "t": "12:55",
-                    "v": 91.165
+                    "v": 91.225
                 },
                 {
                     "t": "13:00",
-                    "v": 91.13
+                    "v": 91.2101
                 },
                 {
                     "t": "13:05",
-                    "v": 91.155
+                    "v": 91.22
                 },
                 {
                     "t": "13:10",
-                    "v": 91.164
+                    "v": 91.22
                 },
                 {
                     "t": "13:15",
-                    "v": 91.165
+                    "v": 91.205
                 },
                 {
                     "t": "13:20",
-                    "v": 91.165
+                    "v": 91.195
                 },
                 {
                     "t": "13:25",
-                    "v": 91.125
+                    "v": 91.185
                 },
                 {
                     "t": "13:30",
-                    "v": 91.12
+                    "v": 91.185
                 },
                 {
                     "t": "13:35",
-                    "v": 91.125
+                    "v": 91.175
                 },
                 {
                     "t": "13:40",
-                    "v": 91.115
+                    "v": 91.175
                 },
                 {
                     "t": "13:45",
-                    "v": 91.13
+                    "v": 91.1657
                 },
                 {
                     "t": "13:50",
-                    "v": 91.14
-                },
-                {
-                    "t": "13:55",
-                    "v": 91.14
-                },
-                {
-                    "t": "14:00",
-                    "v": 91.16
-                },
-                {
-                    "t": "14:05",
                     "v": 91.15
                 },
                 {
-                    "t": "14:10",
-                    "v": 91.135
-                },
-                {
-                    "t": "14:15",
-                    "v": 91.115
-                },
-                {
-                    "t": "14:20",
-                    "v": 91.125
-                },
-                {
-                    "t": "14:25",
-                    "v": 91.13
-                },
-                {
-                    "t": "14:30",
+                    "t": "13:55",
                     "v": 91.155
                 },
                 {
+                    "t": "14:00",
+                    "v": 91.155
+                },
+                {
+                    "t": "14:05",
+                    "v": 91.16
+                },
+                {
+                    "t": "14:10",
+                    "v": 91.16
+                },
+                {
+                    "t": "14:15",
+                    "v": 91.165
+                },
+                {
+                    "t": "14:20",
+                    "v": 91.175
+                },
+                {
+                    "t": "14:25",
+                    "v": 91.175
+                },
+                {
+                    "t": "14:30",
+                    "v": 91.18
+                },
+                {
                     "t": "14:35",
-                    "v": 91.1175
+                    "v": 91.165
                 },
                 {
                     "t": "14:40",
-                    "v": 91.075
+                    "v": 91.1558
                 },
                 {
                     "t": "14:45",
-                    "v": 91.065
+                    "v": 91.16
                 },
                 {
                     "t": "14:50",
-                    "v": 91.08
+                    "v": 91.145
                 },
                 {
                     "t": "14:55",
-                    "v": 91.07
+                    "v": 91.155
                 },
                 {
                     "t": "15:00",
-                    "v": 91.08
+                    "v": 91.105
                 },
                 {
                     "t": "15:05",
-                    "v": 91.065
+                    "v": 91.1115
                 },
                 {
                     "t": "15:10",
-                    "v": 91.065
+                    "v": 91.105
                 },
                 {
                     "t": "15:15",
-                    "v": 91.065
+                    "v": 91.12
                 },
                 {
                     "t": "15:20",
-                    "v": 91.0506
+                    "v": 91.12
                 },
                 {
                     "t": "15:25",
-                    "v": 91.035
+                    "v": 91.115
                 },
                 {
                     "t": "15:30",
-                    "v": 91.05
+                    "v": 91.11
                 },
                 {
                     "t": "15:35",
-                    "v": 91.055
+                    "v": 91.105
                 },
                 {
                     "t": "15:40",
-                    "v": 91.0501
+                    "v": 91.104
                 },
                 {
                     "t": "15:45",
-                    "v": 91.035
+                    "v": 91.15
                 },
                 {
                     "t": "15:50",
-                    "v": 90.97
+                    "v": 91.14
                 },
                 {
                     "t": "15:55",
-                    "v": 90.925
+                    "v": 91.12
                 }
             ],
             "5d": [
-                {
-                    "t": "12/04 09:30",
-                    "v": 91.62
-                },
-                {
-                    "t": "12/04 10:00",
-                    "v": 91.615
-                },
-                {
-                    "t": "12/04 10:30",
-                    "v": 91.61
-                },
-                {
-                    "t": "12/04 11:00",
-                    "v": 91.625
-                },
-                {
-                    "t": "12/04 11:30",
-                    "v": 91.62
-                },
-                {
-                    "t": "12/04 12:00",
-                    "v": 91.59
-                },
-                {
-                    "t": "12/04 12:30",
-                    "v": 91.55
-                },
-                {
-                    "t": "12/04 13:00",
-                    "v": 91.56
-                },
-                {
-                    "t": "12/04 13:30",
-                    "v": 91.6
-                },
-                {
-                    "t": "12/04 14:00",
-                    "v": 91.59
-                },
-                {
-                    "t": "12/04 14:30",
-                    "v": 91.575
-                },
-                {
-                    "t": "12/04 15:00",
-                    "v": 91.515
-                },
-                {
-                    "t": "12/04 15:30",
-                    "v": 91.52
-                },
                 {
                     "t": "12/07 09:30",
                     "v": 91.49
@@ -4626,13 +5142,61 @@
                 {
                     "t": "12/10 15:30",
                     "v": 90.925
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 91.04
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 91.075
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 91.16
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 91.21
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 91.21
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 91.235
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 91.225
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 91.185
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 91.155
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 91.175
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 91.155
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 91.115
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 91.12
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 92.2717
-                },
                 {
                     "t": "11/12",
                     "v": 91.8641
@@ -4712,6 +5276,10 @@
                 {
                     "t": "12/10",
                     "v": 90.92
+                },
+                {
+                    "t": "12/11",
+                    "v": 91.11
                 }
             ]
         },
@@ -4719,382 +5287,326 @@
             "intraday": [
                 {
                     "t": "08:20",
-                    "v": 4.955
+                    "v": 4.905
                 },
                 {
                     "t": "08:25",
-                    "v": 4.955
+                    "v": 4.905
                 },
                 {
                     "t": "08:30",
-                    "v": 4.969
+                    "v": 4.897
                 },
                 {
                     "t": "08:35",
-                    "v": 4.953
+                    "v": 4.899
                 },
                 {
                     "t": "08:40",
-                    "v": 4.949
+                    "v": 4.895
                 },
                 {
                     "t": "08:45",
-                    "v": 4.939
+                    "v": 4.895
                 },
                 {
                     "t": "08:50",
-                    "v": 4.945
+                    "v": 4.895
                 },
                 {
                     "t": "08:55",
-                    "v": 4.953
+                    "v": 4.895
                 },
                 {
                     "t": "09:00",
-                    "v": 4.967
+                    "v": 4.889
                 },
                 {
                     "t": "09:05",
-                    "v": 4.963
+                    "v": 4.883
                 },
                 {
                     "t": "09:10",
-                    "v": 4.951
+                    "v": 4.885
                 },
                 {
                     "t": "09:15",
-                    "v": 4.947
+                    "v": 4.879
                 },
                 {
                     "t": "09:20",
-                    "v": 4.953
+                    "v": 4.875
                 },
                 {
                     "t": "09:25",
-                    "v": 4.967
+                    "v": 4.875
                 },
                 {
                     "t": "09:30",
-                    "v": 4.973
+                    "v": 4.887
                 },
                 {
                     "t": "09:35",
-                    "v": 4.985
+                    "v": 4.883
                 },
                 {
                     "t": "09:40",
-                    "v": 4.979
+                    "v": 4.881
                 },
                 {
                     "t": "09:45",
-                    "v": 4.979
+                    "v": 4.879
                 },
                 {
                     "t": "09:50",
-                    "v": 4.985
+                    "v": 4.879
                 },
                 {
                     "t": "09:55",
-                    "v": 4.973
+                    "v": 4.867
                 },
                 {
                     "t": "10:00",
-                    "v": 4.957
+                    "v": 4.859
                 },
                 {
                     "t": "10:05",
-                    "v": 4.957
+                    "v": 4.865
                 },
                 {
                     "t": "10:10",
-                    "v": 4.953
+                    "v": 4.867
                 },
                 {
                     "t": "10:15",
-                    "v": 4.943
+                    "v": 4.855
                 },
                 {
                     "t": "10:20",
-                    "v": 4.943
+                    "v": 4.863
                 },
                 {
                     "t": "10:25",
-                    "v": 4.943
+                    "v": 4.861
                 },
                 {
                     "t": "10:30",
-                    "v": 4.935
+                    "v": 4.861
                 },
                 {
                     "t": "10:35",
-                    "v": 4.943
+                    "v": 4.863
                 },
                 {
                     "t": "10:40",
-                    "v": 4.951
+                    "v": 4.865
                 },
                 {
                     "t": "10:45",
-                    "v": 4.947
+                    "v": 4.867
                 },
                 {
                     "t": "10:50",
-                    "v": 4.945
+                    "v": 4.875
                 },
                 {
                     "t": "10:55",
-                    "v": 4.935
+                    "v": 4.873
                 },
                 {
                     "t": "11:00",
-                    "v": 4.929
+                    "v": 4.863
                 },
                 {
                     "t": "11:05",
-                    "v": 4.931
+                    "v": 4.867
                 },
                 {
                     "t": "11:10",
-                    "v": 4.935
+                    "v": 4.863
                 },
                 {
                     "t": "11:15",
-                    "v": 4.935
+                    "v": 4.871
                 },
                 {
                     "t": "11:20",
-                    "v": 4.933
+                    "v": 4.875
                 },
                 {
                     "t": "11:25",
-                    "v": 4.937
+                    "v": 4.877
                 },
                 {
                     "t": "11:30",
-                    "v": 4.933
+                    "v": 4.883
                 },
                 {
                     "t": "11:35",
-                    "v": 4.917
+                    "v": 4.875
                 },
                 {
                     "t": "11:40",
-                    "v": 4.913
+                    "v": 4.875
                 },
                 {
                     "t": "11:45",
-                    "v": 4.913
+                    "v": 4.871
                 },
                 {
                     "t": "11:50",
-                    "v": 4.919
+                    "v": 4.871
                 },
                 {
                     "t": "11:55",
-                    "v": 4.915
+                    "v": 4.873
                 },
                 {
                     "t": "12:00",
-                    "v": 4.923
+                    "v": 4.871
                 },
                 {
                     "t": "12:05",
-                    "v": 4.919
+                    "v": 4.875
                 },
                 {
                     "t": "12:10",
-                    "v": 4.917
+                    "v": 4.877
                 },
                 {
                     "t": "12:15",
-                    "v": 4.917
+                    "v": 4.877
                 },
                 {
                     "t": "12:20",
-                    "v": 4.917
+                    "v": 4.875
                 },
                 {
                     "t": "12:25",
-                    "v": 4.919
+                    "v": 4.875
                 },
                 {
                     "t": "12:30",
-                    "v": 4.919
+                    "v": 4.873
                 },
                 {
                     "t": "12:35",
-                    "v": 4.919
+                    "v": 4.873
                 },
                 {
                     "t": "12:40",
-                    "v": 4.919
+                    "v": 4.877
                 },
                 {
                     "t": "12:45",
-                    "v": 4.919
+                    "v": 4.877
                 },
                 {
                     "t": "12:50",
-                    "v": 4.917
+                    "v": 4.881
                 },
                 {
                     "t": "12:55",
-                    "v": 4.915
+                    "v": 4.881
                 },
                 {
                     "t": "13:00",
-                    "v": 4.917
+                    "v": 4.883
                 },
                 {
                     "t": "13:05",
-                    "v": 4.927
+                    "v": 4.883
                 },
                 {
                     "t": "13:10",
-                    "v": 4.917
+                    "v": 4.885
                 },
                 {
                     "t": "13:15",
-                    "v": 4.919
+                    "v": 4.883
                 },
                 {
                     "t": "13:20",
-                    "v": 4.913
+                    "v": 4.887
                 },
                 {
                     "t": "13:25",
-                    "v": 4.915
+                    "v": 4.887
                 },
                 {
                     "t": "13:30",
-                    "v": 4.915
+                    "v": 4.887
                 },
                 {
                     "t": "13:35",
-                    "v": 4.917
+                    "v": 4.887
                 },
                 {
                     "t": "13:40",
-                    "v": 4.921
+                    "v": 4.891
                 },
                 {
                     "t": "13:45",
-                    "v": 4.919
+                    "v": 4.893
                 },
                 {
                     "t": "13:50",
-                    "v": 4.921
+                    "v": 4.895
                 },
                 {
                     "t": "13:55",
-                    "v": 4.919
+                    "v": 4.899
                 },
                 {
                     "t": "14:00",
-                    "v": 4.917
+                    "v": 4.897
                 },
                 {
                     "t": "14:05",
-                    "v": 4.923
+                    "v": 4.891
                 },
                 {
                     "t": "14:10",
-                    "v": 4.919
+                    "v": 4.891
                 },
                 {
                     "t": "14:15",
-                    "v": 4.921
+                    "v": 4.891
                 },
                 {
                     "t": "14:20",
-                    "v": 4.923
+                    "v": 4.879
                 },
                 {
                     "t": "14:25",
-                    "v": 4.925
+                    "v": 4.881
                 },
                 {
                     "t": "14:30",
-                    "v": 4.925
+                    "v": 4.887
                 },
                 {
                     "t": "14:35",
-                    "v": 4.923
+                    "v": 4.887
                 },
                 {
                     "t": "14:40",
-                    "v": 4.923
+                    "v": 4.887
                 },
                 {
                     "t": "14:45",
-                    "v": 4.927
+                    "v": 4.887
                 },
                 {
                     "t": "14:50",
-                    "v": 4.927
+                    "v": 4.887
                 },
                 {
                     "t": "14:55",
-                    "v": 4.929
+                    "v": 4.883
                 }
             ],
             "5d": [
-                {
-                    "t": "12/04 08:00",
-                    "v": 5.026
-                },
-                {
-                    "t": "12/04 08:30",
-                    "v": 5.046
-                },
-                {
-                    "t": "12/04 09:00",
-                    "v": 5.042
-                },
-                {
-                    "t": "12/04 09:30",
-                    "v": 5.008
-                },
-                {
-                    "t": "12/04 10:00",
-                    "v": 5.0
-                },
-                {
-                    "t": "12/04 10:30",
-                    "v": 5.0
-                },
-                {
-                    "t": "12/04 11:00",
-                    "v": 5.0
-                },
-                {
-                    "t": "12/04 11:30",
-                    "v": 5.012
-                },
-                {
-                    "t": "12/04 12:00",
-                    "v": 5.008
-                },
-                {
-                    "t": "12/04 12:30",
-                    "v": 5.008
-                },
-                {
-                    "t": "12/04 13:00",
-                    "v": 5.014
-                },
-                {
-                    "t": "12/04 13:30",
-                    "v": 5.014
-                },
-                {
-                    "t": "12/04 14:00",
-                    "v": 5.024
-                },
-                {
-                    "t": "12/04 14:30",
-                    "v": 5.022
-                },
                 {
                     "t": "12/07 08:00",
                     "v": 5.008
@@ -5318,13 +5830,65 @@
                 {
                     "t": "12/10 14:30",
                     "v": 4.929
+                },
+                {
+                    "t": "12/11 08:00",
+                    "v": 4.897
+                },
+                {
+                    "t": "12/11 08:30",
+                    "v": 4.889
+                },
+                {
+                    "t": "12/11 09:00",
+                    "v": 4.887
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 4.859
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 4.861
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 4.863
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 4.883
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 4.871
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 4.873
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 4.883
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 4.887
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 4.897
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 4.887
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 4.883
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/10",
-                    "v": 4.983
-                },
                 {
                     "t": "11/11",
                     "v": 4.998
@@ -5408,6 +5972,10 @@
                 {
                     "t": "12/10",
                     "v": 4.929
+                },
+                {
+                    "t": "12/11",
+                    "v": 4.883
                 }
             ]
         },
@@ -5487,7 +6055,7 @@
                 },
                 {
                     "t": "01:30",
-                    "v": 3677.6001
+                    "v": 3677.3999
                 },
                 {
                     "t": "01:35",
@@ -5523,7 +6091,7 @@
                 },
                 {
                     "t": "02:15",
-                    "v": 3695.0
+                    "v": 3695.1001
                 },
                 {
                     "t": "02:20",
@@ -5611,11 +6179,11 @@
                 },
                 {
                     "t": "04:05",
-                    "v": 3744.2
+                    "v": 3744.1001
                 },
                 {
                     "t": "04:10",
-                    "v": 3750.3
+                    "v": 3750.5
                 },
                 {
                     "t": "04:15",
@@ -5675,7 +6243,7 @@
                 },
                 {
                     "t": "05:25",
-                    "v": 3744.6001
+                    "v": 3744.2
                 },
                 {
                     "t": "05:30",
@@ -5703,7 +6271,7 @@
                 },
                 {
                     "t": "06:00",
-                    "v": 3755.6001
+                    "v": 3755.3999
                 },
                 {
                     "t": "06:05",
@@ -5711,7 +6279,523 @@
                 },
                 {
                     "t": "06:10",
+                    "v": 3756.3
+                },
+                {
+                    "t": "06:15",
+                    "v": 3757.3999
+                },
+                {
+                    "t": "06:20",
+                    "v": 3751.5
+                },
+                {
+                    "t": "06:25",
+                    "v": 3752.7
+                },
+                {
+                    "t": "06:30",
+                    "v": 3755.0
+                },
+                {
+                    "t": "06:35",
                     "v": 3756.6001
+                },
+                {
+                    "t": "06:40",
+                    "v": 3758.3
+                },
+                {
+                    "t": "06:45",
+                    "v": 3760.8
+                },
+                {
+                    "t": "06:50",
+                    "v": 3759.0
+                },
+                {
+                    "t": "06:55",
+                    "v": 3760.3999
+                },
+                {
+                    "t": "07:00",
+                    "v": 3755.3999
+                },
+                {
+                    "t": "07:05",
+                    "v": 3756.2
+                },
+                {
+                    "t": "07:10",
+                    "v": 3754.6001
+                },
+                {
+                    "t": "07:15",
+                    "v": 3752.8
+                },
+                {
+                    "t": "07:20",
+                    "v": 3751.0
+                },
+                {
+                    "t": "07:25",
+                    "v": 3749.5
+                },
+                {
+                    "t": "07:30",
+                    "v": 3751.5
+                },
+                {
+                    "t": "07:35",
+                    "v": 3749.5
+                },
+                {
+                    "t": "07:40",
+                    "v": 3743.3
+                },
+                {
+                    "t": "07:45",
+                    "v": 3745.3
+                },
+                {
+                    "t": "07:50",
+                    "v": 3741.1001
+                },
+                {
+                    "t": "07:55",
+                    "v": 3737.7
+                },
+                {
+                    "t": "08:00",
+                    "v": 3741.7
+                },
+                {
+                    "t": "08:05",
+                    "v": 3740.3
+                },
+                {
+                    "t": "08:10",
+                    "v": 3746.3
+                },
+                {
+                    "t": "08:15",
+                    "v": 3746.8999
+                },
+                {
+                    "t": "08:20",
+                    "v": 3747.8999
+                },
+                {
+                    "t": "08:25",
+                    "v": 3751.0
+                },
+                {
+                    "t": "08:30",
+                    "v": 3753.3999
+                },
+                {
+                    "t": "08:35",
+                    "v": 3748.7
+                },
+                {
+                    "t": "08:40",
+                    "v": 3745.7
+                },
+                {
+                    "t": "08:45",
+                    "v": 3745.0
+                },
+                {
+                    "t": "08:50",
+                    "v": 3745.6001
+                },
+                {
+                    "t": "08:55",
+                    "v": 3742.3
+                },
+                {
+                    "t": "09:00",
+                    "v": 3740.8
+                },
+                {
+                    "t": "09:05",
+                    "v": 3738.0
+                },
+                {
+                    "t": "09:10",
+                    "v": 3740.7
+                },
+                {
+                    "t": "09:15",
+                    "v": 3750.0
+                },
+                {
+                    "t": "09:20",
+                    "v": 3751.3999
+                },
+                {
+                    "t": "09:25",
+                    "v": 3749.5
+                },
+                {
+                    "t": "09:30",
+                    "v": 3742.5
+                },
+                {
+                    "t": "09:35",
+                    "v": 3741.8
+                },
+                {
+                    "t": "09:40",
+                    "v": 3737.6001
+                },
+                {
+                    "t": "09:45",
+                    "v": 3728.1001
+                },
+                {
+                    "t": "09:50",
+                    "v": 3717.3999
+                },
+                {
+                    "t": "09:55",
+                    "v": 3710.6001
+                },
+                {
+                    "t": "10:00",
+                    "v": 3717.1001
+                },
+                {
+                    "t": "10:05",
+                    "v": 3714.2
+                },
+                {
+                    "t": "10:10",
+                    "v": 3713.0
+                },
+                {
+                    "t": "10:15",
+                    "v": 3708.3
+                },
+                {
+                    "t": "10:20",
+                    "v": 3716.3
+                },
+                {
+                    "t": "10:25",
+                    "v": 3719.8
+                },
+                {
+                    "t": "10:30",
+                    "v": 3728.3
+                },
+                {
+                    "t": "10:35",
+                    "v": 3721.5
+                },
+                {
+                    "t": "10:40",
+                    "v": 3718.5
+                },
+                {
+                    "t": "10:45",
+                    "v": 3715.3999
+                },
+                {
+                    "t": "10:50",
+                    "v": 3721.5
+                },
+                {
+                    "t": "10:55",
+                    "v": 3715.7
+                },
+                {
+                    "t": "11:00",
+                    "v": 3715.3
+                },
+                {
+                    "t": "11:05",
+                    "v": 3721.3999
+                },
+                {
+                    "t": "11:10",
+                    "v": 3727.8
+                },
+                {
+                    "t": "11:15",
+                    "v": 3731.6001
+                },
+                {
+                    "t": "11:20",
+                    "v": 3740.0
+                },
+                {
+                    "t": "11:25",
+                    "v": 3733.8
+                },
+                {
+                    "t": "11:30",
+                    "v": 3733.5
+                },
+                {
+                    "t": "11:35",
+                    "v": 3736.3
+                },
+                {
+                    "t": "11:40",
+                    "v": 3733.2
+                },
+                {
+                    "t": "11:45",
+                    "v": 3730.5
+                },
+                {
+                    "t": "11:50",
+                    "v": 3733.3
+                },
+                {
+                    "t": "11:55",
+                    "v": 3743.0
+                },
+                {
+                    "t": "12:00",
+                    "v": 3743.3
+                },
+                {
+                    "t": "12:05",
+                    "v": 3741.7
+                },
+                {
+                    "t": "12:10",
+                    "v": 3738.3999
+                },
+                {
+                    "t": "12:15",
+                    "v": 3736.3999
+                },
+                {
+                    "t": "12:20",
+                    "v": 3735.6001
+                },
+                {
+                    "t": "12:25",
+                    "v": 3735.8
+                },
+                {
+                    "t": "12:30",
+                    "v": 3734.8999
+                },
+                {
+                    "t": "12:35",
+                    "v": 3732.2
+                },
+                {
+                    "t": "12:40",
+                    "v": 3738.8
+                },
+                {
+                    "t": "12:45",
+                    "v": 3737.7
+                },
+                {
+                    "t": "12:50",
+                    "v": 3740.8
+                },
+                {
+                    "t": "12:55",
+                    "v": 3741.8
+                },
+                {
+                    "t": "13:00",
+                    "v": 3747.5
+                },
+                {
+                    "t": "13:05",
+                    "v": 3746.8999
+                },
+                {
+                    "t": "13:10",
+                    "v": 3744.3
+                },
+                {
+                    "t": "13:15",
+                    "v": 3744.3999
+                },
+                {
+                    "t": "13:20",
+                    "v": 3743.7
+                },
+                {
+                    "t": "13:25",
+                    "v": 3743.2
+                },
+                {
+                    "t": "13:30",
+                    "v": 3747.1001
+                },
+                {
+                    "t": "13:35",
+                    "v": 3746.7
+                },
+                {
+                    "t": "13:40",
+                    "v": 3748.3999
+                },
+                {
+                    "t": "13:45",
+                    "v": 3746.5
+                },
+                {
+                    "t": "13:50",
+                    "v": 3745.5
+                },
+                {
+                    "t": "13:55",
+                    "v": 3749.0
+                },
+                {
+                    "t": "14:00",
+                    "v": 3749.0
+                },
+                {
+                    "t": "14:05",
+                    "v": 3746.7
+                },
+                {
+                    "t": "14:10",
+                    "v": 3745.0
+                },
+                {
+                    "t": "14:15",
+                    "v": 3742.8
+                },
+                {
+                    "t": "14:20",
+                    "v": 3739.1001
+                },
+                {
+                    "t": "14:25",
+                    "v": 3744.3
+                },
+                {
+                    "t": "14:30",
+                    "v": 3743.2
+                },
+                {
+                    "t": "14:35",
+                    "v": 3739.2
+                },
+                {
+                    "t": "14:40",
+                    "v": 3739.1001
+                },
+                {
+                    "t": "14:45",
+                    "v": 3743.1001
+                },
+                {
+                    "t": "14:50",
+                    "v": 3742.5
+                },
+                {
+                    "t": "14:55",
+                    "v": 3743.8999
+                },
+                {
+                    "t": "15:00",
+                    "v": 3741.8
+                },
+                {
+                    "t": "15:05",
+                    "v": 3741.8
+                },
+                {
+                    "t": "15:10",
+                    "v": 3740.0
+                },
+                {
+                    "t": "15:15",
+                    "v": 3741.8999
+                },
+                {
+                    "t": "15:20",
+                    "v": 3743.7
+                },
+                {
+                    "t": "15:25",
+                    "v": 3742.3999
+                },
+                {
+                    "t": "15:30",
+                    "v": 3744.6001
+                },
+                {
+                    "t": "15:35",
+                    "v": 3743.1001
+                },
+                {
+                    "t": "15:40",
+                    "v": 3742.8
+                },
+                {
+                    "t": "15:45",
+                    "v": 3743.6001
+                },
+                {
+                    "t": "15:50",
+                    "v": 3741.8
+                },
+                {
+                    "t": "15:55",
+                    "v": 3742.8999
+                },
+                {
+                    "t": "16:00",
+                    "v": 3744.0
+                },
+                {
+                    "t": "16:05",
+                    "v": 3746.7
+                },
+                {
+                    "t": "16:10",
+                    "v": 3748.3999
+                },
+                {
+                    "t": "16:15",
+                    "v": 3749.0
+                },
+                {
+                    "t": "16:20",
+                    "v": 3748.6001
+                },
+                {
+                    "t": "16:25",
+                    "v": 3748.8
+                },
+                {
+                    "t": "16:30",
+                    "v": 3750.8
+                },
+                {
+                    "t": "16:35",
+                    "v": 3751.3999
+                },
+                {
+                    "t": "16:40",
+                    "v": 3751.8
+                },
+                {
+                    "t": "16:45",
+                    "v": 3753.0
+                },
+                {
+                    "t": "16:50",
+                    "v": 3752.2
+                },
+                {
+                    "t": "16:55",
+                    "v": 3743.7
                 }
             ],
             "5d": [
@@ -5729,7 +6813,7 @@
                 },
                 {
                     "t": "12/07 01:30",
-                    "v": 3789.7
+                    "v": 3789.3999
                 },
                 {
                     "t": "12/07 02:00",
@@ -5773,7 +6857,7 @@
                 },
                 {
                     "t": "12/07 07:00",
-                    "v": 3781.6001
+                    "v": 3781.7
                 },
                 {
                     "t": "12/07 07:30",
@@ -5793,7 +6877,7 @@
                 },
                 {
                     "t": "12/07 09:30",
-                    "v": 3808.3
+                    "v": 3808.2
                 },
                 {
                     "t": "12/07 10:00",
@@ -5801,7 +6885,7 @@
                 },
                 {
                     "t": "12/07 10:30",
-                    "v": 3781.8
+                    "v": 3781.7
                 },
                 {
                     "t": "12/07 11:00",
@@ -5877,7 +6961,7 @@
                 },
                 {
                     "t": "12/07 21:00",
-                    "v": 3805.6001
+                    "v": 3805.5
                 },
                 {
                     "t": "12/07 21:30",
@@ -5885,7 +6969,7 @@
                 },
                 {
                     "t": "12/07 22:00",
-                    "v": 3811.8999
+                    "v": 3812.0
                 },
                 {
                     "t": "12/07 22:30",
@@ -6025,7 +7109,7 @@
                 },
                 {
                     "t": "12/08 15:30",
-                    "v": 3786.3999
+                    "v": 3786.8
                 },
                 {
                     "t": "12/08 16:00",
@@ -6053,11 +7137,11 @@
                 },
                 {
                     "t": "12/08 20:00",
-                    "v": 3779.2
+                    "v": 3778.6001
                 },
                 {
                     "t": "12/08 20:30",
-                    "v": 3770.0
+                    "v": 3769.6001
                 },
                 {
                     "t": "12/08 21:00",
@@ -6141,7 +7225,7 @@
                 },
                 {
                     "t": "12/09 07:00",
-                    "v": 3794.3999
+                    "v": 3794.7
                 },
                 {
                     "t": "12/09 07:30",
@@ -6153,7 +7237,7 @@
                 },
                 {
                     "t": "12/09 08:30",
-                    "v": 3804.0
+                    "v": 3803.8999
                 },
                 {
                     "t": "12/09 09:00",
@@ -6161,11 +7245,11 @@
                 },
                 {
                     "t": "12/09 09:30",
-                    "v": 3817.7
+                    "v": 3817.6001
                 },
                 {
                     "t": "12/09 10:00",
-                    "v": 3820.8999
+                    "v": 3821.0
                 },
                 {
                     "t": "12/09 10:30",
@@ -6173,7 +7257,7 @@
                 },
                 {
                     "t": "12/09 11:00",
-                    "v": 3807.6001
+                    "v": 3807.7
                 },
                 {
                     "t": "12/09 11:30",
@@ -6193,7 +7277,7 @@
                 },
                 {
                     "t": "12/09 13:30",
-                    "v": 3810.2
+                    "v": 3810.7
                 },
                 {
                     "t": "12/09 14:00",
@@ -6205,11 +7289,11 @@
                 },
                 {
                     "t": "12/09 15:00",
-                    "v": 3793.8999
+                    "v": 3793.8
                 },
                 {
                     "t": "12/09 15:30",
-                    "v": 3876.2
+                    "v": 3876.7
                 },
                 {
                     "t": "12/09 16:00",
@@ -6233,7 +7317,7 @@
                 },
                 {
                     "t": "12/09 19:30",
-                    "v": 3840.2
+                    "v": 3840.0
                 },
                 {
                     "t": "12/09 20:00",
@@ -6337,7 +7421,7 @@
                 },
                 {
                     "t": "12/10 08:30",
-                    "v": 3806.1001
+                    "v": 3806.2
                 },
                 {
                     "t": "12/10 09:00",
@@ -6357,11 +7441,11 @@
                 },
                 {
                     "t": "12/10 11:00",
-                    "v": 3760.7
+                    "v": 3760.6001
                 },
                 {
                     "t": "12/10 11:30",
-                    "v": 3758.7
+                    "v": 3758.2
                 },
                 {
                     "t": "12/10 12:00",
@@ -6373,11 +7457,11 @@
                 },
                 {
                     "t": "12/10 13:00",
-                    "v": 3745.3999
+                    "v": 3745.6001
                 },
                 {
                     "t": "12/10 13:30",
-                    "v": 3736.1001
+                    "v": 3736.2
                 },
                 {
                     "t": "12/10 14:00",
@@ -6397,7 +7481,7 @@
                 },
                 {
                     "t": "12/10 16:00",
-                    "v": 3707.3999
+                    "v": 3707.2
                 },
                 {
                     "t": "12/10 16:30",
@@ -6493,7 +7577,7 @@
                 },
                 {
                     "t": "12/11 05:00",
-                    "v": 3744.6001
+                    "v": 3744.2
                 },
                 {
                     "t": "12/11 05:30",
@@ -6501,14 +7585,94 @@
                 },
                 {
                     "t": "12/11 06:00",
-                    "v": 3756.6001
+                    "v": 3752.7
+                },
+                {
+                    "t": "12/11 06:30",
+                    "v": 3760.3999
+                },
+                {
+                    "t": "12/11 07:00",
+                    "v": 3749.5
+                },
+                {
+                    "t": "12/11 07:30",
+                    "v": 3737.7
+                },
+                {
+                    "t": "12/11 08:00",
+                    "v": 3751.0
+                },
+                {
+                    "t": "12/11 08:30",
+                    "v": 3742.3
+                },
+                {
+                    "t": "12/11 09:00",
+                    "v": 3749.5
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 3710.6001
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 3719.8
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 3715.7
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 3733.8
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 3743.0
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 3735.8
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 3741.8
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 3743.2
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 3749.0
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 3744.3
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 3743.8999
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 3742.3999
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 3742.8999
+                },
+                {
+                    "t": "12/11 16:00",
+                    "v": 3748.8
+                },
+                {
+                    "t": "12/11 16:30",
+                    "v": 3743.7
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 4000.5
-                },
                 {
                     "t": "11/12",
                     "v": 3885.3
@@ -6591,7 +7755,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 3756.6001
+                    "v": 3743.7
                 }
             ]
         },
@@ -6895,7 +8059,523 @@
                 },
                 {
                     "t": "06:10",
-                    "v": 105.131
+                    "v": 105.15
+                },
+                {
+                    "t": "06:15",
+                    "v": 105.119
+                },
+                {
+                    "t": "06:20",
+                    "v": 105.142
+                },
+                {
+                    "t": "06:25",
+                    "v": 105.145
+                },
+                {
+                    "t": "06:30",
+                    "v": 105.147
+                },
+                {
+                    "t": "06:35",
+                    "v": 105.133
+                },
+                {
+                    "t": "06:40",
+                    "v": 105.122
+                },
+                {
+                    "t": "06:45",
+                    "v": 105.154
+                },
+                {
+                    "t": "06:50",
+                    "v": 105.144
+                },
+                {
+                    "t": "06:55",
+                    "v": 105.168
+                },
+                {
+                    "t": "07:00",
+                    "v": 105.159
+                },
+                {
+                    "t": "07:05",
+                    "v": 105.132
+                },
+                {
+                    "t": "07:10",
+                    "v": 105.149
+                },
+                {
+                    "t": "07:15",
+                    "v": 105.112
+                },
+                {
+                    "t": "07:20",
+                    "v": 105.117
+                },
+                {
+                    "t": "07:25",
+                    "v": 105.156
+                },
+                {
+                    "t": "07:30",
+                    "v": 105.163
+                },
+                {
+                    "t": "07:35",
+                    "v": 105.176
+                },
+                {
+                    "t": "07:40",
+                    "v": 105.179
+                },
+                {
+                    "t": "07:45",
+                    "v": 105.164
+                },
+                {
+                    "t": "07:50",
+                    "v": 105.142
+                },
+                {
+                    "t": "07:55",
+                    "v": 105.126
+                },
+                {
+                    "t": "08:00",
+                    "v": 105.161
+                },
+                {
+                    "t": "08:05",
+                    "v": 105.187
+                },
+                {
+                    "t": "08:10",
+                    "v": 105.221
+                },
+                {
+                    "t": "08:15",
+                    "v": 105.222
+                },
+                {
+                    "t": "08:20",
+                    "v": 105.239
+                },
+                {
+                    "t": "08:25",
+                    "v": 105.23
+                },
+                {
+                    "t": "08:30",
+                    "v": 105.241
+                },
+                {
+                    "t": "08:35",
+                    "v": 105.265
+                },
+                {
+                    "t": "08:40",
+                    "v": 105.264
+                },
+                {
+                    "t": "08:45",
+                    "v": 105.251
+                },
+                {
+                    "t": "08:50",
+                    "v": 105.269
+                },
+                {
+                    "t": "08:55",
+                    "v": 105.294
+                },
+                {
+                    "t": "09:00",
+                    "v": 105.301
+                },
+                {
+                    "t": "09:05",
+                    "v": 105.312
+                },
+                {
+                    "t": "09:10",
+                    "v": 105.313
+                },
+                {
+                    "t": "09:15",
+                    "v": 105.263
+                },
+                {
+                    "t": "09:20",
+                    "v": 105.3
+                },
+                {
+                    "t": "09:25",
+                    "v": 105.318
+                },
+                {
+                    "t": "09:30",
+                    "v": 105.326
+                },
+                {
+                    "t": "09:35",
+                    "v": 105.334
+                },
+                {
+                    "t": "09:40",
+                    "v": 105.345
+                },
+                {
+                    "t": "09:45",
+                    "v": 105.389
+                },
+                {
+                    "t": "09:50",
+                    "v": 105.441
+                },
+                {
+                    "t": "09:55",
+                    "v": 105.461
+                },
+                {
+                    "t": "10:00",
+                    "v": 105.421
+                },
+                {
+                    "t": "10:05",
+                    "v": 105.432
+                },
+                {
+                    "t": "10:10",
+                    "v": 105.403
+                },
+                {
+                    "t": "10:15",
+                    "v": 105.433
+                },
+                {
+                    "t": "10:20",
+                    "v": 105.425
+                },
+                {
+                    "t": "10:25",
+                    "v": 105.394
+                },
+                {
+                    "t": "10:30",
+                    "v": 105.38
+                },
+                {
+                    "t": "10:35",
+                    "v": 105.418
+                },
+                {
+                    "t": "10:40",
+                    "v": 105.428
+                },
+                {
+                    "t": "10:45",
+                    "v": 105.436
+                },
+                {
+                    "t": "10:50",
+                    "v": 105.447
+                },
+                {
+                    "t": "10:55",
+                    "v": 105.454
+                },
+                {
+                    "t": "11:00",
+                    "v": 105.438
+                },
+                {
+                    "t": "11:05",
+                    "v": 105.451
+                },
+                {
+                    "t": "11:10",
+                    "v": 105.457
+                },
+                {
+                    "t": "11:15",
+                    "v": 105.464
+                },
+                {
+                    "t": "11:20",
+                    "v": 105.402
+                },
+                {
+                    "t": "11:25",
+                    "v": 105.475
+                },
+                {
+                    "t": "11:30",
+                    "v": 105.476
+                },
+                {
+                    "t": "11:35",
+                    "v": 105.441
+                },
+                {
+                    "t": "11:40",
+                    "v": 105.447
+                },
+                {
+                    "t": "11:45",
+                    "v": 105.462
+                },
+                {
+                    "t": "11:50",
+                    "v": 105.435
+                },
+                {
+                    "t": "11:55",
+                    "v": 105.442
+                },
+                {
+                    "t": "12:00",
+                    "v": 105.458
+                },
+                {
+                    "t": "12:05",
+                    "v": 105.473
+                },
+                {
+                    "t": "12:10",
+                    "v": 105.476
+                },
+                {
+                    "t": "12:15",
+                    "v": 105.534
+                },
+                {
+                    "t": "12:20",
+                    "v": 105.552
+                },
+                {
+                    "t": "12:25",
+                    "v": 105.573
+                },
+                {
+                    "t": "12:30",
+                    "v": 105.561
+                },
+                {
+                    "t": "12:35",
+                    "v": 105.571
+                },
+                {
+                    "t": "12:40",
+                    "v": 105.53
+                },
+                {
+                    "t": "12:45",
+                    "v": 105.535
+                },
+                {
+                    "t": "12:50",
+                    "v": 105.545
+                },
+                {
+                    "t": "12:55",
+                    "v": 105.569
+                },
+                {
+                    "t": "13:00",
+                    "v": 105.543
+                },
+                {
+                    "t": "13:05",
+                    "v": 105.537
+                },
+                {
+                    "t": "13:10",
+                    "v": 105.531
+                },
+                {
+                    "t": "13:15",
+                    "v": 105.542
+                },
+                {
+                    "t": "13:20",
+                    "v": 105.555
+                },
+                {
+                    "t": "13:25",
+                    "v": 105.549
+                },
+                {
+                    "t": "13:30",
+                    "v": 105.529
+                },
+                {
+                    "t": "13:35",
+                    "v": 105.533
+                },
+                {
+                    "t": "13:40",
+                    "v": 105.527
+                },
+                {
+                    "t": "13:45",
+                    "v": 105.536
+                },
+                {
+                    "t": "13:50",
+                    "v": 105.534
+                },
+                {
+                    "t": "13:55",
+                    "v": 105.512
+                },
+                {
+                    "t": "14:00",
+                    "v": 105.502
+                },
+                {
+                    "t": "14:05",
+                    "v": 105.505
+                },
+                {
+                    "t": "14:10",
+                    "v": 105.519
+                },
+                {
+                    "t": "14:15",
+                    "v": 105.528
+                },
+                {
+                    "t": "14:20",
+                    "v": 105.516
+                },
+                {
+                    "t": "14:25",
+                    "v": 105.512
+                },
+                {
+                    "t": "14:30",
+                    "v": 105.488
+                },
+                {
+                    "t": "14:35",
+                    "v": 105.495
+                },
+                {
+                    "t": "14:40",
+                    "v": 105.496
+                },
+                {
+                    "t": "14:45",
+                    "v": 105.503
+                },
+                {
+                    "t": "14:50",
+                    "v": 105.52
+                },
+                {
+                    "t": "14:55",
+                    "v": 105.506
+                },
+                {
+                    "t": "15:00",
+                    "v": 105.505
+                },
+                {
+                    "t": "15:05",
+                    "v": 105.51
+                },
+                {
+                    "t": "15:10",
+                    "v": 105.502
+                },
+                {
+                    "t": "15:15",
+                    "v": 105.485
+                },
+                {
+                    "t": "15:20",
+                    "v": 105.477
+                },
+                {
+                    "t": "15:25",
+                    "v": 105.481
+                },
+                {
+                    "t": "15:30",
+                    "v": 105.481
+                },
+                {
+                    "t": "15:35",
+                    "v": 105.491
+                },
+                {
+                    "t": "15:40",
+                    "v": 105.494
+                },
+                {
+                    "t": "15:45",
+                    "v": 105.485
+                },
+                {
+                    "t": "15:50",
+                    "v": 105.51
+                },
+                {
+                    "t": "15:55",
+                    "v": 105.509
+                },
+                {
+                    "t": "16:00",
+                    "v": 105.506
+                },
+                {
+                    "t": "16:05",
+                    "v": 105.5
+                },
+                {
+                    "t": "16:10",
+                    "v": 105.489
+                },
+                {
+                    "t": "16:15",
+                    "v": 105.478
+                },
+                {
+                    "t": "16:20",
+                    "v": 105.482
+                },
+                {
+                    "t": "16:25",
+                    "v": 105.479
+                },
+                {
+                    "t": "16:30",
+                    "v": 105.488
+                },
+                {
+                    "t": "16:35",
+                    "v": 105.488
+                },
+                {
+                    "t": "16:40",
+                    "v": 105.493
+                },
+                {
+                    "t": "16:45",
+                    "v": 105.496
+                },
+                {
+                    "t": "16:50",
+                    "v": 105.507
+                },
+                {
+                    "t": "16:55",
+                    "v": 105.493
                 }
             ],
             "5d": [
@@ -7685,14 +9365,94 @@
                 },
                 {
                     "t": "12/11 06:00",
-                    "v": 105.131
+                    "v": 105.145
+                },
+                {
+                    "t": "12/11 06:30",
+                    "v": 105.168
+                },
+                {
+                    "t": "12/11 07:00",
+                    "v": 105.156
+                },
+                {
+                    "t": "12/11 07:30",
+                    "v": 105.126
+                },
+                {
+                    "t": "12/11 08:00",
+                    "v": 105.23
+                },
+                {
+                    "t": "12/11 08:30",
+                    "v": 105.294
+                },
+                {
+                    "t": "12/11 09:00",
+                    "v": 105.318
+                },
+                {
+                    "t": "12/11 09:30",
+                    "v": 105.461
+                },
+                {
+                    "t": "12/11 10:00",
+                    "v": 105.394
+                },
+                {
+                    "t": "12/11 10:30",
+                    "v": 105.454
+                },
+                {
+                    "t": "12/11 11:00",
+                    "v": 105.475
+                },
+                {
+                    "t": "12/11 11:30",
+                    "v": 105.442
+                },
+                {
+                    "t": "12/11 12:00",
+                    "v": 105.573
+                },
+                {
+                    "t": "12/11 12:30",
+                    "v": 105.569
+                },
+                {
+                    "t": "12/11 13:00",
+                    "v": 105.549
+                },
+                {
+                    "t": "12/11 13:30",
+                    "v": 105.512
+                },
+                {
+                    "t": "12/11 14:00",
+                    "v": 105.512
+                },
+                {
+                    "t": "12/11 14:30",
+                    "v": 105.506
+                },
+                {
+                    "t": "12/11 15:00",
+                    "v": 105.481
+                },
+                {
+                    "t": "12/11 15:30",
+                    "v": 105.509
+                },
+                {
+                    "t": "12/11 16:00",
+                    "v": 105.479
+                },
+                {
+                    "t": "12/11 16:30",
+                    "v": 105.493
                 }
             ],
             "1mo": [
-                {
-                    "t": "11/11",
-                    "v": 102.91
-                },
                 {
                     "t": "11/12",
                     "v": 103.17
@@ -7775,7 +9535,7 @@
                 },
                 {
                     "t": "12/11",
-                    "v": 105.131
+                    "v": 105.51
                 }
             ]
         }
