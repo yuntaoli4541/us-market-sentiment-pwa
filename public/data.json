@@ -5,8 +5,8 @@
     "SP500_change": "-1.30",
     "NASDAQ_price": "23106.43",
     "NASDAQ_change": "-0.86",
-    "VIX_price": "24.39",
-    "VIX_change": "-3.90",
+    "VIX_price": "24.24",
+    "VIX_change": "-4.49",
     "VIX_Status": "恐惧上升",
     "VIX_Tip": "加大定投，分批建仓",
     "FG_Score": "22",
@@ -17,23 +17,23 @@
     "JNK_change": "-0.02",
     "TNX_price": "4.839%",
     "TNX_change": "-0.41",
-    "GOLD_price": "3685.00",
-    "GOLD_change": "-0.65",
-    "DXY_price": "106.23",
-    "DXY_change": "0.22",
+    "GOLD_price": "3680.60",
+    "GOLD_change": "-0.77",
+    "DXY_price": "106.26",
+    "DXY_change": "0.24",
     "decision_summary": {
         "headline": "偏空防守，优先控制回撤和流动性风险",
         "score": "2.5",
         "bias": "偏空",
         "allocation": "2成以内",
         "primary_driver": "暂无明显单一驱动，等待更多确认",
-        "primary_risk": "标普当日回落 -1.30%；VIX 24.4 上破 20，恐慌升温",
+        "primary_risk": "标普当日回落 -1.30%；VIX 24.2 上破 20，恐慌升温",
         "logic_breakdown": [
             "指数：标普 -1.30%、纳指 -0.86%，成长相对占优。",
-            "波动率：VIX 24.4，高于 20，波动风险需要提高警惕。",
+            "波动率：VIX 24.2，高于 20，波动风险需要提高警惕。",
             "信用：HYG/JNK 平均 -0.03%，信用环境暂未恶化。",
             "利率：十年期美债 4.84%，仍在中高位，对成长估值有压制。",
-            "美元/黄金：美元 +0.22%、黄金 -0.65%，用于观察避险与宏观压力是否升温。"
+            "美元/黄金：美元 +0.24%、黄金 -0.77%，用于观察避险与宏观压力是否升温。"
         ],
         "risk_summary": {
             "level": "偏高",
@@ -43,6 +43,11 @@
         "rotation_summary": {
             "sector_leaders": [
                 {
+                    "symbol": "XLK",
+                    "name": "科技",
+                    "change": "+0.42%"
+                },
+                {
                     "symbol": "XLRE",
                     "name": "房地产",
                     "change": "-0.01%"
@@ -50,12 +55,7 @@
                 {
                     "symbol": "XLU",
                     "name": "公用事业",
-                    "change": "-0.69%"
-                },
-                {
-                    "symbol": "XLC",
-                    "name": "通信服务",
-                    "change": "-0.77%"
+                    "change": "-0.02%"
                 }
             ],
             "industry_leaders": [
@@ -65,9 +65,9 @@
                     "change": "+1.60%"
                 },
                 {
-                    "symbol": "SKYY",
-                    "name": "云计算",
-                    "change": "+0.80%"
+                    "symbol": "SMH",
+                    "name": "半导体",
+                    "change": "+0.58%"
                 },
                 {
                     "symbol": "IGV",
@@ -75,7 +75,7 @@
                     "change": "+0.10%"
                 }
             ],
-            "interpretation": "防御板块靠前，说明资金更偏谨慎。"
+            "interpretation": "强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
         },
         "tomorrow_watchlist": [
             "VIX 是否继续低于 20，确认波动风险没有扩散。",
@@ -94,29 +94,29 @@
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
-            "previous": "6951.06",
+            "previous": "6893.46",
             "current": "6893.46",
-            "delta": "-57.60",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
-            "previous": "23304.01",
+            "previous": "23106.43",
             "current": "23106.43",
-            "delta": "-197.58",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "25.18",
-            "current": "24.39",
-            "delta": "-0.79",
+            "previous": "24.39",
+            "current": "24.24",
+            "delta": "-0.15",
             "direction": "down",
             "tone": "positive"
         },
@@ -124,21 +124,21 @@
             "key": "FG_Score",
             "label": "恐惧贪婪",
             "unit": "情绪分数",
-            "previous": "23.00",
+            "previous": "22.00",
             "current": "22.00",
-            "delta": "-1.00",
-            "direction": "down",
+            "delta": "+0.00",
+            "direction": "flat",
             "tone": "negative"
         },
         {
             "key": "TNX_price",
             "label": "十年期美债",
             "unit": "收益率",
-            "previous": "4.86",
+            "previous": "4.84",
             "current": "4.84",
-            "delta": "-0.02",
-            "direction": "down",
-            "tone": "positive"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         }
     ],
     "watchlist_triggers": [
@@ -240,55 +240,73 @@
             "heatmap_intensity": 0.565
         },
         {
-            "symbol": "SKYY",
-            "name": "云计算",
-            "full_name": "Cloud Computing",
+            "symbol": "SMH",
+            "name": "半导体",
+            "full_name": "Semiconductors",
             "category": "行业",
             "group": "industry",
             "holdings": [
                 {
-                    "symbol": "MSFT",
-                    "name": "Microsoft"
+                    "symbol": "NVDA",
+                    "name": "NVIDIA"
                 },
                 {
-                    "symbol": "ORCL",
-                    "name": "Oracle"
+                    "symbol": "TSM",
+                    "name": "Taiwan Semiconductor"
                 },
                 {
-                    "symbol": "AMZN",
-                    "name": "Amazon"
+                    "symbol": "AVGO",
+                    "name": "Broadcom"
                 },
                 {
-                    "symbol": "GOOGL",
-                    "name": "Alphabet"
+                    "symbol": "ASML",
+                    "name": "ASML"
                 },
                 {
-                    "symbol": "IBM",
-                    "name": "IBM"
+                    "symbol": "AMD",
+                    "name": "AMD"
                 },
                 {
-                    "symbol": "SNOW",
-                    "name": "Snowflake"
+                    "symbol": "QCOM",
+                    "name": "Qualcomm"
                 },
                 {
-                    "symbol": "NET",
-                    "name": "Cloudflare"
+                    "symbol": "TXN",
+                    "name": "Texas Instruments"
                 },
                 {
-                    "symbol": "DDOG",
-                    "name": "Datadog"
+                    "symbol": "MU",
+                    "name": "Micron"
                 }
             ],
             "holding_scope": "top10_yfinance",
             "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "146.62",
-            "change": "+0.80%",
-            "change_pct": 0.8,
+            "price": "409.58",
+            "change": "+0.58%",
+            "change_pct": 0.58,
             "tone": "up",
             "heatmap_scale": "industry",
-            "heatmap_color": "rgba(22, 163, 74, 0.38)",
+            "heatmap_color": "rgba(22, 163, 74, 0.33)",
             "heatmap_text_color": "#166534",
-            "heatmap_intensity": 0.283
+            "heatmap_intensity": 0.205
+        },
+        {
+            "symbol": "XLK",
+            "name": "科技",
+            "full_name": "Technology",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "152.00",
+            "change": "+0.42%",
+            "change_pct": 0.42,
+            "tone": "up",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(22, 163, 74, 0.31)",
+            "heatmap_text_color": "#166534",
+            "heatmap_intensity": 0.179
         },
         {
             "symbol": "IGV",
@@ -342,6 +360,108 @@
             "heatmap_intensity": 0.035
         },
         {
+            "symbol": "SKYY",
+            "name": "云计算",
+            "full_name": "Cloud Computing",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "MSFT",
+                    "name": "Microsoft"
+                },
+                {
+                    "symbol": "ORCL",
+                    "name": "Oracle"
+                },
+                {
+                    "symbol": "AMZN",
+                    "name": "Amazon"
+                },
+                {
+                    "symbol": "GOOGL",
+                    "name": "Alphabet"
+                },
+                {
+                    "symbol": "IBM",
+                    "name": "IBM"
+                },
+                {
+                    "symbol": "SNOW",
+                    "name": "Snowflake"
+                },
+                {
+                    "symbol": "NET",
+                    "name": "Cloudflare"
+                },
+                {
+                    "symbol": "DDOG",
+                    "name": "Datadog"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "146.62",
+            "change": "+0.00%",
+            "change_pct": 0.0,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "#f1f5f9",
+            "heatmap_text_color": "#334155",
+            "heatmap_intensity": 0.0
+        },
+        {
+            "symbol": "KRE",
+            "name": "区域银行",
+            "full_name": "Regional Banks",
+            "category": "行业",
+            "group": "industry",
+            "holdings": [
+                {
+                    "symbol": "HBAN",
+                    "name": "Huntington Bancshares"
+                },
+                {
+                    "symbol": "RF",
+                    "name": "Regions Financial"
+                },
+                {
+                    "symbol": "CFG",
+                    "name": "Citizens Financial"
+                },
+                {
+                    "symbol": "KEY",
+                    "name": "KeyCorp"
+                },
+                {
+                    "symbol": "FITB",
+                    "name": "Fifth Third Bancorp"
+                },
+                {
+                    "symbol": "MTB",
+                    "name": "M&T Bank"
+                },
+                {
+                    "symbol": "ZION",
+                    "name": "Zions Bancorp"
+                },
+                {
+                    "symbol": "WAL",
+                    "name": "Western Alliance"
+                }
+            ],
+            "holding_scope": "top10_yfinance",
+            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
+            "price": "60.24",
+            "change": "+0.00%",
+            "change_pct": 0.0,
+            "tone": "flat",
+            "heatmap_scale": "industry",
+            "heatmap_color": "#f1f5f9",
+            "heatmap_text_color": "#334155",
+            "heatmap_intensity": 0.0
+        },
+        {
             "symbol": "XLRE",
             "name": "房地产",
             "full_name": "Real Estate",
@@ -369,13 +489,31 @@
             "holding_scope": "none",
             "holding_note": "",
             "price": "41.89",
-            "change": "-0.69%",
-            "change_pct": -0.69,
-            "tone": "down",
+            "change": "-0.02%",
+            "change_pct": -0.02,
+            "tone": "flat",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.38)",
+            "heatmap_color": "rgba(220, 38, 38, 0.19)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.279
+            "heatmap_intensity": 0.009
+        },
+        {
+            "symbol": "XLE",
+            "name": "能源",
+            "full_name": "Energy",
+            "category": "板块",
+            "group": "sector",
+            "holdings": [],
+            "holding_scope": "none",
+            "holding_note": "",
+            "price": "56.96",
+            "change": "-0.04%",
+            "change_pct": -0.04,
+            "tone": "flat",
+            "heatmap_scale": "sector",
+            "heatmap_color": "rgba(220, 38, 38, 0.19)",
+            "heatmap_text_color": "#991b1b",
+            "heatmap_intensity": 0.017
         },
         {
             "symbol": "XBI",
@@ -442,9 +580,9 @@
             "change_pct": -0.77,
             "tone": "down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.40)",
+            "heatmap_color": "rgba(220, 38, 38, 0.42)",
             "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.312
+            "heatmap_intensity": 0.329
         },
         {
             "symbol": "TAN",
@@ -498,24 +636,6 @@
             "heatmap_intensity": 0.297
         },
         {
-            "symbol": "XLK",
-            "name": "科技",
-            "full_name": "Technology",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "152.00",
-            "change": "-1.31%",
-            "change_pct": -1.31,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.56)",
-            "heatmap_text_color": "#991b1b",
-            "heatmap_intensity": 0.53
-        },
-        {
             "symbol": "XLP",
             "name": "必需消费",
             "full_name": "Consumer Staples",
@@ -529,9 +649,9 @@
             "change_pct": -1.51,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.62)",
+            "heatmap_color": "rgba(220, 38, 38, 0.64)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.611
+            "heatmap_intensity": 0.645
         },
         {
             "symbol": "XLY",
@@ -547,9 +667,9 @@
             "change_pct": -1.53,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.63)",
+            "heatmap_color": "rgba(220, 38, 38, 0.65)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.619
+            "heatmap_intensity": 0.654
         },
         {
             "symbol": "XLV",
@@ -565,9 +685,9 @@
             "change_pct": -1.76,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.69)",
+            "heatmap_color": "rgba(220, 38, 38, 0.72)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.713
+            "heatmap_intensity": 0.752
         },
         {
             "symbol": "XLI",
@@ -583,9 +703,9 @@
             "change_pct": -1.83,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.71)",
+            "heatmap_color": "rgba(220, 38, 38, 0.74)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.741
+            "heatmap_intensity": 0.782
         },
         {
             "symbol": "XLF",
@@ -601,60 +721,9 @@
             "change_pct": -1.99,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.76)",
+            "heatmap_color": "rgba(220, 38, 38, 0.79)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.806
-        },
-        {
-            "symbol": "SMH",
-            "name": "半导体",
-            "full_name": "Semiconductors",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "NVDA",
-                    "name": "NVIDIA"
-                },
-                {
-                    "symbol": "TSM",
-                    "name": "Taiwan Semiconductor"
-                },
-                {
-                    "symbol": "AVGO",
-                    "name": "Broadcom"
-                },
-                {
-                    "symbol": "ASML",
-                    "name": "ASML"
-                },
-                {
-                    "symbol": "AMD",
-                    "name": "AMD"
-                },
-                {
-                    "symbol": "QCOM",
-                    "name": "Qualcomm"
-                },
-                {
-                    "symbol": "TXN",
-                    "name": "Texas Instruments"
-                },
-                {
-                    "symbol": "MU",
-                    "name": "Micron"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "409.58",
-            "change": "-2.12%",
-            "change_pct": -2.12,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.72)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.749
+            "heatmap_intensity": 0.85
         },
         {
             "symbol": "XLB",
@@ -670,9 +739,9 @@
             "change_pct": -2.34,
             "tone": "strong_down",
             "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.86)",
+            "heatmap_color": "rgba(220, 38, 38, 0.90)",
             "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.947
+            "heatmap_intensity": 1.0
         },
         {
             "symbol": "IYT",
@@ -726,57 +795,6 @@
             "heatmap_intensity": 0.841
         },
         {
-            "symbol": "KRE",
-            "name": "区域银行",
-            "full_name": "Regional Banks",
-            "category": "行业",
-            "group": "industry",
-            "holdings": [
-                {
-                    "symbol": "HBAN",
-                    "name": "Huntington Bancshares"
-                },
-                {
-                    "symbol": "RF",
-                    "name": "Regions Financial"
-                },
-                {
-                    "symbol": "CFG",
-                    "name": "Citizens Financial"
-                },
-                {
-                    "symbol": "KEY",
-                    "name": "KeyCorp"
-                },
-                {
-                    "symbol": "FITB",
-                    "name": "Fifth Third Bancorp"
-                },
-                {
-                    "symbol": "MTB",
-                    "name": "M&T Bank"
-                },
-                {
-                    "symbol": "ZION",
-                    "name": "Zions Bancorp"
-                },
-                {
-                    "symbol": "WAL",
-                    "name": "Western Alliance"
-                }
-            ],
-            "holding_scope": "top10_yfinance",
-            "holding_note": "当前显示 yfinance 可稳定提供的前十大持仓；不是 ETF 全部持仓。",
-            "price": "60.24",
-            "change": "-2.41%",
-            "change_pct": -2.41,
-            "tone": "strong_down",
-            "heatmap_scale": "industry",
-            "heatmap_color": "rgba(220, 38, 38, 0.79)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 0.852
-        },
-        {
             "symbol": "ITA",
             "name": "航空航天防务",
             "full_name": "Aerospace & Defense",
@@ -826,24 +844,6 @@
             "heatmap_color": "rgba(220, 38, 38, 0.80)",
             "heatmap_text_color": "#ffffff",
             "heatmap_intensity": 0.859
-        },
-        {
-            "symbol": "XLE",
-            "name": "能源",
-            "full_name": "Energy",
-            "category": "板块",
-            "group": "sector",
-            "holdings": [],
-            "holding_scope": "none",
-            "holding_note": "",
-            "price": "56.96",
-            "change": "-2.47%",
-            "change_pct": -2.47,
-            "tone": "strong_down",
-            "heatmap_scale": "sector",
-            "heatmap_color": "rgba(220, 38, 38, 0.90)",
-            "heatmap_text_color": "#ffffff",
-            "heatmap_intensity": 1.0
         },
         {
             "symbol": "XHB",
@@ -949,16 +949,16 @@
         }
     ],
     "market_breadth": {
-        "overall": "窄幅上涨",
+        "overall": "宽度中性",
         "items": [
             {
                 "label": "等权标普 vs 标普",
                 "symbols": "RSP/SPY",
-                "left_change": "-1.80%",
+                "left_change": "+0.16%",
                 "right_change": "+0.13%",
-                "spread": "-1.93%",
-                "tone": "negative",
-                "note": "市值加权跑赢，说明行情更集中在大市值权重。"
+                "spread": "+0.04%",
+                "tone": "neutral",
+                "note": "差异不大，市场内部扩散程度中性。"
             },
             {
                 "label": "等权纳指 vs 纳指",
@@ -972,17 +972,31 @@
             {
                 "label": "小盘股 vs 标普",
                 "symbols": "IWM/SPY",
-                "left_change": "-2.03%",
+                "left_change": "+0.09%",
                 "right_change": "+0.13%",
-                "spread": "-2.15%",
-                "tone": "negative",
-                "note": "小盘落后，资金仍偏向大盘核心资产。"
+                "spread": "-0.03%",
+                "tone": "neutral",
+                "note": "差异不大，市场内部扩散程度中性。"
             }
         ],
-        "summary": "上涨主要集中在大权重或少数主题，追高要更克制。"
+        "summary": "内部宽度信号混合，暂不能确认全面扩散。"
     },
     "style_factors": {
         "items": [
+            {
+                "symbol": "IWM",
+                "name": "小盘",
+                "change": "+0.09%",
+                "change_pct": 0.09,
+                "tone": "flat"
+            },
+            {
+                "symbol": "IWD",
+                "name": "价值",
+                "change": "+0.00%",
+                "change_pct": 0.0,
+                "tone": "flat"
+            },
             {
                 "symbol": "IWF",
                 "name": "成长",
@@ -1012,20 +1026,6 @@
                 "tone": "strong_down"
             },
             {
-                "symbol": "IWD",
-                "name": "价值",
-                "change": "-1.91%",
-                "change_pct": -1.91,
-                "tone": "strong_down"
-            },
-            {
-                "symbol": "IWM",
-                "name": "小盘",
-                "change": "-2.03%",
-                "change_pct": -2.03,
-                "tone": "strong_down"
-            },
-            {
                 "symbol": "QUAL",
                 "name": "质量",
                 "change": "-3.04%",
@@ -1035,29 +1035,29 @@
         ],
         "leaders": [
             {
+                "symbol": "IWM",
+                "name": "小盘",
+                "change": "+0.09%",
+                "change_pct": 0.09,
+                "tone": "flat"
+            },
+            {
+                "symbol": "IWD",
+                "name": "价值",
+                "change": "+0.00%",
+                "change_pct": 0.0,
+                "tone": "flat"
+            },
+            {
                 "symbol": "IWF",
                 "name": "成长",
                 "change": "-1.09%",
                 "change_pct": -1.09,
                 "tone": "strong_down"
-            },
-            {
-                "symbol": "USMV",
-                "name": "低波动",
-                "change": "-1.74%",
-                "change_pct": -1.74,
-                "tone": "strong_down"
-            },
-            {
-                "symbol": "VYM",
-                "name": "高股息",
-                "change": "-1.85%",
-                "change_pct": -1.85,
-                "tone": "strong_down"
             }
         ],
-        "leadership": "成长/动量占优",
-        "interpretation": "资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
+        "leadership": "价值/防御占优",
+        "interpretation": "资金更偏防守或估值安全边际，追逐高估值成长需谨慎。"
     },
     "trend_state": {
         "overall": "空头趋势",
@@ -1084,7 +1084,7 @@
         "summary": "指数趋势偏弱，优先控制回撤。"
     },
     "risk_score_breakdown": {
-        "total": 3.6,
+        "total": 4.1,
         "components": [
             {
                 "name": "大盘趋势",
@@ -1096,7 +1096,7 @@
                 "name": "情绪/VIX",
                 "score": 1.0,
                 "max": 2.0,
-                "detail": "VIX 24.4，恐惧贪婪 22。"
+                "detail": "VIX 24.2，恐惧贪婪 22。"
             },
             {
                 "name": "信用环境",
@@ -1108,16 +1108,16 @@
                 "name": "利率美元",
                 "score": 0.8,
                 "max": 1.5,
-                "detail": "TNX 4.84%，DXY +0.22%。"
+                "detail": "TNX 4.84%，DXY +0.24%。"
             },
             {
                 "name": "市场宽度",
-                "score": 0.3,
+                "score": 0.8,
                 "max": 1.5,
-                "detail": "宽度判断：窄幅上涨。"
+                "detail": "宽度判断：宽度中性。"
             }
         ],
-        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 3.6/10。"
+        "summary": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 4.1/10。"
     },
     "strategy_guide": {
         "verdict": {
@@ -1134,18 +1134,18 @@
             },
             {
                 "group": "市场宽度",
-                "stance": "窄幅上涨",
-                "detail": "上涨主要集中在大权重或少数主题，追高要更克制。"
+                "stance": "宽度中性",
+                "detail": "内部宽度信号混合，暂不能确认全面扩散。"
             },
             {
                 "group": "风格因子",
-                "stance": "成长/动量占优",
-                "detail": "领涨风格：成长(IWF) -1.09%、低波动(USMV) -1.74%、高股息(VYM) -1.85%。资金偏向进攻型资产，适合重点观察科技、软件、半导体延续性。"
+                "stance": "价值/防御占优",
+                "detail": "领涨风格：小盘(IWM) +0.09%、价值(IWD) +0.00%、成长(IWF) -1.09%。资金更偏防守或估值安全边际，追逐高估值成长需谨慎。"
             },
             {
                 "group": "板块/行业轮动",
                 "stance": "轮动观察",
-                "detail": "板块：房地产(XLRE) -0.01%、公用事业(XLU) -0.69%、通信服务(XLC) -0.77%；行业：网络安全(HACK) +1.60%、云计算(SKYY) +0.80%、软件(IGV) +0.10%。防御板块靠前，说明资金更偏谨慎。"
+                "detail": "板块：科技(XLK) +0.42%、房地产(XLRE) -0.01%、公用事业(XLU) -0.02%；行业：网络安全(HACK) +1.60%、半导体(SMH) +0.58%、软件(IGV) +0.10%。强势主要来自成长/周期/主题方向，风险偏好仍有延续基础。"
             },
             {
                 "group": "风险触发",
@@ -1154,8 +1154,8 @@
             },
             {
                 "group": "评分拆解",
-                "stance": "3.6/10",
-                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 3.6/10。"
+                "stance": "4.1/10",
+                "detail": "评分由趋势、情绪、信用、宏观阻力和市场宽度拆解而来；当前为 4.1/10。"
             }
         ],
         "allocation_plan": [
@@ -1165,15 +1165,11 @@
             },
             {
                 "title": "进攻配置",
-                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：房地产(XLRE) -0.01%、公用事业(XLU) -0.69%、通信服务(XLC) -0.77%；细分行业重点观察 网络安全(HACK) +1.60%、云计算(SKYY) +0.80%、软件(IGV) +0.10%；风格上参考 成长(IWF) -1.09%、低波动(USMV) -1.74%、高股息(VYM) -1.85%。"
+                "detail": "若趋势和信用保持稳定，进攻仓优先跟随当前强势方向：科技(XLK) +0.42%、房地产(XLRE) -0.01%、公用事业(XLU) -0.02%；细分行业重点观察 网络安全(HACK) +1.60%、半导体(SMH) +0.58%、软件(IGV) +0.10%；风格上参考 小盘(IWM) +0.09%、价值(IWD) +0.00%、成长(IWF) -1.09%。"
             },
             {
                 "title": "防御配置",
                 "detail": "保留现金/短债机动仓；若市场宽度继续窄、利率美元压制增强，降低高估值和高波动敞口。"
-            },
-            {
-                "title": "追高限制",
-                "detail": "市场宽度偏窄时，不把少数权重股上涨误判为全面牛市；新增仓位采用回调分批。"
             }
         ],
         "risk_controls": [
@@ -1356,10 +1352,10 @@
     ],
     "strategies": [
         "📊 大盘走势：今日收跌 1.30%，五日跌 5.3%，月内跌 5.8%，三周期空头排列，趋势性下行压力较大，应控制仓位。",
-        "😰 情绪研判（VIX + F&G）：VIX 24.4，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 近五日 VIX 变动 +11.2%，情绪整体稳定。 恐惧贪婪指数极低至 22（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
+        "😰 情绪研判（VIX + F&G）：VIX 24.2，恐慌情绪开始升温，已进入历史均值上方区域，操盘时需适当缩减仓位，增加对冲。 近五日 VIX 变动 +10.5%，情绪整体稳定。 恐惧贪婪指数极低至 22（extreme fear），市场陷入极度恐惧。这种时刻往往让人不敢出手，但恰恰是历史上回报最丰厚的入场时机。华尔街有句老话：'Be greedy when others are fearful.'",
         "💧 信用市场（中性）：高收益债 HYG（-0.04%）/ JNK（-0.02%）变动温和，信用市场流动性状况平稳，对股市既无明显支撑也无拖累。 月内高收益债下跌 0.3%，信用环境持续收紧，需保持谨慎。",
         "🏦 利率环境（TNX 4.839%）：十年期美债收益率高企于 4.839%，处于历史相对高位。在此利率水平下，无风险资产的吸引力大幅提升，成长股的折现估值受到明显压制，尤其是高估值科技股承压显著。  五日 近期下跌 2.7%，月内 近期下跌 5.1%，利率处于区间震荡状态。",
-        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（-0.65%），避险情绪无明显异动。 月内黄金跌 4.4%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY +0.22%），对跨资产影响中性。 月内美元走强 2.6%，美元震荡，跨资产影响有限。",
+        "🥇 跨资产信号（黄金 + 美元）：黄金当日变动平淡（-0.77%），避险情绪无明显异动。 月内黄金跌 4.5%，持续下跌显示风险偏好的中期修复。 美元基本稳定（DXY +0.24%），对跨资产影响中性。 月内美元走强 2.6%，美元震荡，跨资产影响有限。",
         "🟠 综合研判（评分 2.5/10 · 偏空）：综合评分 2.5/10，多项指标偏空，市场下行压力较大。短期内需以保护本金为首要任务。 操作建议：将仓位降低至两成以内，持有现金或短期美债等候机会。已持仓的标普500/纳指 ETF 可考虑持有少量看跌期权对冲（如买入 SPY Put）作为保险。切忌逆势抄底，除非 VIX 出现尖峰并快速回落这一历史上的底部信号。"
     ],
     "charts": {
@@ -2712,6 +2708,26 @@
                 {
                     "t": "03:45",
                     "v": 24.39
+                },
+                {
+                    "t": "03:50",
+                    "v": 24.42
+                },
+                {
+                    "t": "03:55",
+                    "v": 24.43
+                },
+                {
+                    "t": "04:00",
+                    "v": 24.32
+                },
+                {
+                    "t": "04:05",
+                    "v": 24.3
+                },
+                {
+                    "t": "04:10",
+                    "v": 24.24
                 }
             ],
             "5d": [
@@ -3153,7 +3169,11 @@
                 },
                 {
                     "t": "12/16 03:30",
-                    "v": 24.39
+                    "v": 24.43
+                },
+                {
+                    "t": "12/16 04:00",
+                    "v": 24.24
                 }
             ],
             "1mo": [
@@ -3243,7 +3263,7 @@
                 },
                 {
                     "t": "12/16",
-                    "v": 24.39
+                    "v": 24.24
                 }
             ]
         },
@@ -5443,7 +5463,27 @@
                 },
                 {
                     "t": "03:50",
-                    "v": 3684.6001
+                    "v": 3684.0
+                },
+                {
+                    "t": "03:55",
+                    "v": 3685.8
+                },
+                {
+                    "t": "04:00",
+                    "v": 3681.3999
+                },
+                {
+                    "t": "04:05",
+                    "v": 3682.8999
+                },
+                {
+                    "t": "04:10",
+                    "v": 3682.3999
+                },
+                {
+                    "t": "04:15",
+                    "v": 3680.6001
                 }
             ],
             "5d": [
@@ -6029,7 +6069,11 @@
                 },
                 {
                     "t": "12/16 03:30",
-                    "v": 3684.6001
+                    "v": 3685.8
+                },
+                {
+                    "t": "12/16 04:00",
+                    "v": 3680.6001
                 }
             ],
             "1mo": [
@@ -6119,7 +6163,7 @@
                 },
                 {
                     "t": "12/16",
-                    "v": 3684.6001
+                    "v": 3680.6001
                 }
             ]
         },
@@ -6311,7 +6355,27 @@
                 },
                 {
                     "t": "03:50",
-                    "v": 106.233
+                    "v": 106.243
+                },
+                {
+                    "t": "03:55",
+                    "v": 106.222
+                },
+                {
+                    "t": "04:00",
+                    "v": 106.288
+                },
+                {
+                    "t": "04:05",
+                    "v": 106.283
+                },
+                {
+                    "t": "04:10",
+                    "v": 106.265
+                },
+                {
+                    "t": "04:15",
+                    "v": 106.258
                 }
             ],
             "5d": [
@@ -6901,7 +6965,11 @@
                 },
                 {
                     "t": "12/16 03:30",
-                    "v": 106.232
+                    "v": 106.222
+                },
+                {
+                    "t": "12/16 04:00",
+                    "v": 106.257
                 }
             ],
             "1mo": [
@@ -6987,7 +7055,7 @@
                 },
                 {
                     "t": "12/16",
-                    "v": 106.233
+                    "v": 106.257
                 }
             ]
         }
