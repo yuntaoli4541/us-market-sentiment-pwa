@@ -94,51 +94,51 @@
             "key": "SP500_price",
             "label": "标普500",
             "unit": "指数点位",
-            "previous": "7331.44",
+            "previous": "7265.61",
             "current": "7265.61",
-            "delta": "-65.83",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "NASDAQ_price",
             "label": "纳斯达克",
             "unit": "指数点位",
-            "previous": "24729.82",
+            "previous": "24493.17",
             "current": "24493.17",
-            "delta": "-236.65",
-            "direction": "down",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "VIX_price",
             "label": "VIX",
             "unit": "恐慌指数",
-            "previous": "16.82",
+            "previous": "17.69",
             "current": "17.69",
-            "delta": "+0.87",
-            "direction": "up",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         },
         {
             "key": "FG_Score",
             "label": "恐惧贪婪",
             "unit": "情绪分数",
-            "previous": "44.00",
+            "previous": "41.00",
             "current": "41.00",
-            "delta": "-3.00",
-            "direction": "down",
+            "delta": "+0.00",
+            "direction": "flat",
             "tone": "neutral"
         },
         {
             "key": "TNX_price",
             "label": "十年期美债",
             "unit": "收益率",
-            "previous": "5.06",
+            "previous": "5.20",
             "current": "5.20",
-            "delta": "+0.14",
-            "direction": "up",
-            "tone": "negative"
+            "delta": "+0.00",
+            "direction": "flat",
+            "tone": "neutral"
         }
     ],
     "watchlist_triggers": [
@@ -3931,7 +3931,7 @@
                 },
                 {
                     "t": "12:05",
-                    "v": 75.815
+                    "v": 75.82
                 },
                 {
                     "t": "12:10",
